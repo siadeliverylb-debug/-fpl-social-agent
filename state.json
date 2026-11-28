@@ -5411,23 +5411,6 @@
   ],
   "pending": [
     {
-      "key": "status:330:2026-11-28T16:30:05.673310Z",
-      "story": {
-        "type": "status_change",
-        "key": "status:330:2026-11-28T16:30:05.673310Z",
-        "pid": "330",
-        "player": "Bogle",
-        "team": "LEE",
-        "status": "suspended",
-        "news": "Suspended until 5 Dec",
-        "category": "suspension"
-      },
-      "image_path": "assets/generated/status_330_2026-11-28T16_30_05.673310Z.png",
-      "caption": "\ud83d\udfe5 SUSPENDED: Bogle (LEE) is suspended.\n\"Suspended until 5 Dec\"\n\nDoes this change your captaincy plans? #FPL #FantasyPremierLeague #FPLFamily #FPLCommunity\n\nFollow @fantasycoachai so you don't miss the next update.",
-      "created_at": "2026-11-28T20:39:23.340228+00:00",
-      "auto": true
-    },
-    {
       "key": "injury_batch:1:17503a6b2326",
       "story": {
         "type": "injury_batch",
@@ -5724,7 +5707,8 @@
     "deadline:12:24h",
     "injury_batch:1:be2793cdd2af",
     "injury_batch:1:114d4eefde1d",
-    "form_cold:5:badbb34e41fb"
+    "form_cold:5:badbb34e41fb",
+    "status:330:2026-11-28T16:30:05.673310Z"
   ],
   "post_log": [
     {
@@ -7049,6 +7033,13 @@
       "type": "form_cold",
       "posted_at": "2026-11-28T13:08:26.874164+00:00",
       "tweet_id": "2126664515324412177",
+      "ig": "skipped (Instagram not configured)"
+    },
+    {
+      "key": "status:330:2026-11-28T16:30:05.673310Z",
+      "type": "status_change",
+      "posted_at": "2026-11-28T20:54:37.606360+00:00",
+      "tweet_id": "2126781833233015158",
       "ig": "skipped (Instagram not configured)"
     }
   ],
