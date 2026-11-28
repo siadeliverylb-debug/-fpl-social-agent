@@ -918,8 +918,8 @@
       "web_name": "Dasilva",
       "team": "BRE",
       "now_cost": 48,
-      "status": "i",
-      "news": "Lack of match fitness - Expected back 5 Dec",
+      "status": "a",
+      "news": "",
       "news_added": "2026-09-04T13:30:08.371955Z"
     },
     "105": {
@@ -950,9 +950,9 @@
       "web_name": "Wilson",
       "team": "BRE",
       "now_cost": 53,
-      "status": "a",
-      "news": "",
-      "news_added": null
+      "status": "d",
+      "news": "Ankle injury - 75% chance of playing",
+      "news_added": "2026-11-28T16:30:05.448452Z"
     },
     "565": {
       "web_name": "M.Sangar\u00e9",
@@ -1726,8 +1726,8 @@
       "web_name": "Mason-Clark",
       "team": "COV",
       "now_cost": 53,
-      "status": "d",
-      "news": "Knee injury - 75% chance of playing",
+      "status": "a",
+      "news": "",
       "news_added": "2026-11-19T19:00:05.701445Z"
     },
     "187": {
@@ -3262,9 +3262,9 @@
       "web_name": "Bogle",
       "team": "LEE",
       "now_cost": 49,
-      "status": "a",
-      "news": "",
-      "news_added": null
+      "status": "s",
+      "news": "Suspended until 5 Dec",
+      "news_added": "2026-11-28T16:30:05.673310Z"
     },
     "331": {
       "web_name": "Gudmundsson",
@@ -4174,8 +4174,8 @@
       "web_name": "B.Fernandes",
       "team": "MUN",
       "now_cost": 116,
-      "status": "d",
-      "news": "Illness - 75% chance of playing",
+      "status": "a",
+      "news": "",
       "news_added": "2026-11-27T13:00:06.141043Z"
     },
     "427": {
@@ -5395,7 +5395,7 @@
       "news_added": null
     }
   },
-  "last_snapshot_at": "2026-11-28T12:33:14.585113+00:00",
+  "last_snapshot_at": "2026-11-28T20:39:23.295955+00:00",
   "recapped_events": [
     1,
     2,
@@ -5409,7 +5409,46 @@
     10,
     11
   ],
-  "pending": [],
+  "pending": [
+    {
+      "key": "status:330:2026-11-28T16:30:05.673310Z",
+      "story": {
+        "type": "status_change",
+        "key": "status:330:2026-11-28T16:30:05.673310Z",
+        "pid": "330",
+        "player": "Bogle",
+        "team": "LEE",
+        "status": "suspended",
+        "news": "Suspended until 5 Dec",
+        "category": "suspension"
+      },
+      "image_path": "assets/generated/status_330_2026-11-28T16_30_05.673310Z.png",
+      "caption": "\ud83d\udfe5 SUSPENDED: Bogle (LEE) is suspended.\n\"Suspended until 5 Dec\"\n\nDoes this change your captaincy plans? #FPL #FantasyPremierLeague #FPLFamily #FPLCommunity\n\nFollow @fantasycoachai so you don't miss the next update.",
+      "created_at": "2026-11-28T20:39:23.340228+00:00",
+      "auto": true
+    },
+    {
+      "key": "injury_batch:1:17503a6b2326",
+      "story": {
+        "type": "injury_batch",
+        "key": "injury_batch:1:17503a6b2326",
+        "injuries": [
+          {
+            "pid": "108",
+            "player": "Wilson",
+            "team": "BRE",
+            "status": "doubtful",
+            "news": "Ankle injury - 75% chance of playing",
+            "category": "injury"
+          }
+        ]
+      },
+      "image_path": "assets/generated/injury_batch_1_17503a6b2326.png",
+      "caption": "\ud83d\udea8 INJURY UPDATES (1):\n\n\ud83d\udea8 Wilson (BRE) - doubtful: \"Ankle injury - 75% chance of playing\"\n\nTime for a transfer, or riding it out? #FPL #PremierLeague #FPLCommunity #FPLTips\n\nTurn on notifications to catch these as they land.",
+      "created_at": "2026-11-28T20:39:23.373426+00:00",
+      "auto": true
+    }
+  ],
   "handled_keys": [
     "status:269:2026-09-14T11:30:07.403957Z",
     "recap:3",
