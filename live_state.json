@@ -8145,18 +8145,5 @@
       "ig": "skipped (live event)"
     }
   ],
-  "live_queue": [
-    {
-      "key": "kickoff:111",
-      "story": {
-        "type": "kickoff",
-        "key": "kickoff:111",
-        "home": "ARS",
-        "away": "MCI"
-      },
-      "image_path": "assets/generated/live_kickoff_111.png",
-      "caption": "\u26bd KICK-OFF: ARS vs MCI.\n\nWho are you backing for returns? #FPL #PremierLeague #FPLTips #FantasyPremierLeague\n\nFollow @fantasycoachai so you don't miss the next update.",
-      "queued_at": "2026-11-29T16:31:01.339378+00:00"
-    }
-  ]
+  "live_queue": []
 }
