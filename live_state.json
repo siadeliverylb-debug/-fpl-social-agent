@@ -1476,7 +1476,8 @@
       "114:375:yellow_cards": 1,
       "120:541:yellow_cards": 1,
       "112:453:goals_scored": 1,
-      "112:460:assists": 1
+      "112:460:assists": 1,
+      "120:541:red_cards": 1
     },
     "last_goal": {
       "40:h": {
@@ -7948,6 +7949,13 @@
       "type": "goal",
       "posted_at": "2026-11-29T14:18:32.007896+00:00",
       "tweet_id": "2127044540808781850",
+      "ig": "skipped (live event)"
+    },
+    {
+      "key": "red_card:120:541:1",
+      "type": "red_card",
+      "posted_at": "2026-11-29T14:19:56.380247+00:00",
+      "tweet_id": "2127044894661173315",
       "ig": "skipped (live event)"
     }
   ],
