@@ -342,19 +342,19 @@
         "finished_provisional": true
       },
       "112": {
-        "started": false,
+        "started": true,
         "finished_provisional": false
       },
       "113": {
-        "started": false,
+        "started": true,
         "finished_provisional": false
       },
       "115": {
-        "started": false,
+        "started": true,
         "finished_provisional": false
       },
       "120": {
-        "started": false,
+        "started": true,
         "finished_provisional": false
       },
       "111": {
@@ -7904,6 +7904,34 @@
       "type": "bonus_points",
       "posted_at": "2026-11-29T13:54:28.836399+00:00",
       "tweet_id": "2127038487459254720",
+      "ig": "skipped (live event)"
+    },
+    {
+      "key": "kickoff:112",
+      "type": "kickoff",
+      "posted_at": "2026-11-29T14:06:04.745946+00:00",
+      "tweet_id": "2127041406480896468",
+      "ig": "skipped (live event)"
+    },
+    {
+      "key": "kickoff:113",
+      "type": "kickoff",
+      "posted_at": "2026-11-29T14:06:07.596728+00:00",
+      "tweet_id": "2127041418577182722",
+      "ig": "skipped (live event)"
+    },
+    {
+      "key": "kickoff:115",
+      "type": "kickoff",
+      "posted_at": "2026-11-29T14:06:10.472513+00:00",
+      "tweet_id": "2127041430631612707",
+      "ig": "skipped (live event)"
+    },
+    {
+      "key": "kickoff:120",
+      "type": "kickoff",
+      "posted_at": "2026-11-29T14:06:13.337350+00:00",
+      "tweet_id": "2127041442623225865",
       "ig": "skipped (live event)"
     }
   ],
