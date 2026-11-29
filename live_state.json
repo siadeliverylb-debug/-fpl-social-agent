@@ -1487,7 +1487,7 @@
       "115:268:assists": 1,
       "113:638:yellow_cards": 1,
       "115:580:yellow_cards": 1,
-      "120:515:goals_scored": 1,
+      "120:515:goals_scored": 2,
       "120:502:assists": 1,
       "113:295:goals_scored": 1,
       "113:290:assists": 1,
@@ -2148,8 +2148,8 @@
       "120:a": {
         "player": "Maddison",
         "team": "TOT",
-        "assisted_by": "Robertson",
-        "score": "0-1"
+        "assisted_by": null,
+        "score": "0-2"
       },
       "113:a": {
         "player": "Thomas",
@@ -2513,7 +2513,7 @@
       ],
       "120": [
         0,
-        1
+        2
       ],
       "111": [
         0,
@@ -4081,7 +4081,9 @@
       "112:127": true,
       "112:465": true,
       "120:542": true,
-      "112:460": true
+      "112:460": true,
+      "120:401": true,
+      "120:515": true
     },
     "bonus_posted": {
       "31": true,
@@ -4205,11 +4207,6 @@
         "value": 1,
         "since": "2026-11-29T15:18:20.887920+00:00",
         "minute": 49
-      },
-      "120:515:goals_scored": {
-        "value": 2,
-        "since": "2026-11-29T15:36:59.827337+00:00",
-        "minute": 68
       }
     },
     "event_tracking": {
@@ -8115,6 +8112,22 @@
       "image_path": "assets/generated/live_goal_115_70_1.png",
       "caption": "\u26bd GOAL! 62' Kluivert (BOU)! Assisted by Scott. FUL 1-2 BOU.\n\nWho's benefiting from that in FPL? #FPL #FPLFamily #FPLTwitter #FantasyPremierLeague #BOU\n\nRate your FPL team out of 10, free: fantasycoach.org/rate-my-team",
       "queued_at": "2026-11-29T15:33:32.080931+00:00"
+    },
+    {
+      "key": "goal:120:515:2",
+      "story": {
+        "type": "goal",
+        "key": "goal:120:515:2",
+        "player": "Maddison",
+        "team": "TOT",
+        "home": "SUN",
+        "away": "TOT",
+        "minute": 68,
+        "score": "0-2"
+      },
+      "image_path": "assets/generated/live_goal_120_515_2.png",
+      "caption": "\u26bd GOAL! 68' Maddison (TOT)! SUN 0-2 TOT.\n\nWho's benefiting from that in FPL? #FPL #FPLFamily #PremierLeague #FantasyPremierLeague #TOT\n\nFollow for the next one.",
+      "queued_at": "2026-11-29T15:40:29.826152+00:00"
     }
   ]
 }
