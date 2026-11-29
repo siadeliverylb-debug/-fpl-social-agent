@@ -347,7 +347,7 @@
       },
       "113": {
         "started": true,
-        "finished_provisional": false
+        "finished_provisional": true
       },
       "115": {
         "started": true,
@@ -355,7 +355,7 @@
       },
       "120": {
         "started": true,
-        "finished_provisional": false
+        "finished_provisional": true
       },
       "111": {
         "started": false,
@@ -1516,7 +1516,8 @@
       "113:222:goals_scored": 1,
       "113:644:assists": 1,
       "115:70:red_cards": 1,
-      "113:210:goals_scored": 1
+      "113:210:goals_scored": 1,
+      "113:647:assists": 1
     },
     "last_goal": {
       "40:h": {
@@ -2170,7 +2171,7 @@
       "113:h": {
         "player": "Wharton",
         "team": "CRY",
-        "assisted_by": null,
+        "assisted_by": "Osorio",
         "score": "2-3"
       }
     },
@@ -4214,7 +4215,9 @@
       "118": true,
       "116": true,
       "114": true,
-      "112": true
+      "112": true,
+      "113": true,
+      "120": true
     },
     "goal_pending": {
       "44:204:goals_scored": {
@@ -4251,11 +4254,6 @@
         "value": 1,
         "since": "2026-11-29T15:18:20.887920+00:00",
         "minute": 49
-      },
-      "113:647:assists": {
-        "value": 1,
-        "since": "2026-11-29T16:02:46.249971+00:00",
-        "minute": 90
       }
     },
     "event_tracking": {
@@ -8271,6 +8269,105 @@
       "image_path": "assets/generated/live_goal_113_210_1.png",
       "caption": "\u26bd GOAL! 90' Wharton (CRY)! CRY 2-3 HUL.\n\nNailed on captain material? #FPL #FPLTwitter #PremierLeague #FantasyFootball #CRY\n\nMore like this on the feed -- give us a follow.",
       "queued_at": "2026-11-29T16:04:51.347439+00:00"
+    },
+    {
+      "key": "goalupdate:assist:113:647:1",
+      "story": {
+        "type": "goal_update",
+        "key": "goalupdate:assist:113:647:1",
+        "player": "Wharton",
+        "team": "CRY",
+        "assisted_by": "Osorio",
+        "home": "CRY",
+        "away": "HUL",
+        "score": "2-3",
+        "minute": 90
+      },
+      "image_path": "assets/generated/live_goalupdate_assist_113_647_1.png",
+      "caption": "\ud83d\udcdd UPDATE (90'): Wharton's goal (CRY) was assisted by Osorio! CRY 2-3 HUL.\n\n#FPL #PremierLeague #FPLTips #FantasyFootball #CRY\n\nFollow @fantasycoachai so you don't miss the next update.",
+      "queued_at": "2026-11-29T16:06:14.681507+00:00"
+    },
+    {
+      "key": "fulltime:113",
+      "story": {
+        "type": "full_time",
+        "key": "fulltime:113",
+        "home": "CRY",
+        "away": "HUL",
+        "score": "2-3",
+        "minute": 90
+      },
+      "image_path": "assets/generated/live_fulltime_113.png",
+      "caption": "\ud83d\udccb FULL-TIME (90'): CRY 2-3 HUL.\n\nAny big returns from this one? #FPL #FPLCommunity #FPLTips #FPLFamily\n\nIs your team any good? Free AI rating: fantasycoach.org/rate-my-team",
+      "queued_at": "2026-11-29T16:06:14.741700+00:00"
+    },
+    {
+      "key": "bonus:113",
+      "story": {
+        "type": "bonus_points",
+        "key": "bonus:113",
+        "home": "CRY",
+        "away": "HUL",
+        "score": "2-3",
+        "players": [
+          {
+            "name": "McBurnie",
+            "points": 3
+          },
+          {
+            "name": "Slater",
+            "points": 2
+          },
+          {
+            "name": "Wharton",
+            "points": 1
+          }
+        ]
+      },
+      "image_path": "assets/generated/live_bonus_113.png",
+      "caption": "\ud83c\udf81 BONUS POINTS confirmed: CRY 2-3 HUL.\nMcBurnie +3, Slater +2, Wharton +1.\n\n#FPL #PremierLeague #FPLTips #FantasyFootball #CRYvHUL\n\nFollowing along? Hit follow so you don't miss what's next.",
+      "queued_at": "2026-11-29T16:06:14.801128+00:00"
+    },
+    {
+      "key": "fulltime:120",
+      "story": {
+        "type": "full_time",
+        "key": "fulltime:120",
+        "home": "SUN",
+        "away": "TOT",
+        "score": "0-2",
+        "minute": 90
+      },
+      "image_path": "assets/generated/live_fulltime_120.png",
+      "caption": "\ud83d\udccb FULL-TIME (90'): SUN 0-2 TOT.\n\nBonus points still to be confirmed. #FPL #FPLTips #FantasyFootball #FPLCommunity\n\nTurn on notifications to catch these as they land.",
+      "queued_at": "2026-11-29T16:06:14.861049+00:00"
+    },
+    {
+      "key": "bonus:120",
+      "story": {
+        "type": "bonus_points",
+        "key": "bonus:120",
+        "home": "SUN",
+        "away": "TOT",
+        "score": "0-2",
+        "players": [
+          {
+            "name": "Maddison",
+            "points": 3
+          },
+          {
+            "name": "Robertson",
+            "points": 2
+          },
+          {
+            "name": "Van Hecke",
+            "points": 1
+          }
+        ]
+      },
+      "image_path": "assets/generated/live_bonus_120.png",
+      "caption": "\ud83c\udf81 BONUS POINTS confirmed: SUN 0-2 TOT.\nMaddison +3, Robertson +2, Van Hecke +1.\n\n#FPL #FantasyFootball #FPLFamily #FantasyPremierLeague #SUNvTOT\n\nFollow for the next one.",
+      "queued_at": "2026-11-29T16:06:14.920406+00:00"
     }
   ]
 }
