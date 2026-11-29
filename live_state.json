@@ -1468,7 +1468,9 @@
       "116:32:yellow_cards": 1,
       "116:267:yellow_cards": 1,
       "114:368:goals_scored": 1,
-      "114:366:assists": 1
+      "114:366:assists": 1,
+      "114:236:assists": 1,
+      "114:357:own_goals": 1
     },
     "last_goal": {
       "40:h": {
@@ -2428,7 +2430,7 @@
         2
       ],
       "114": [
-        0,
+        1,
         1
       ],
       "112": [
@@ -4031,16 +4033,6 @@
         "value": 1,
         "since": "2026-10-31T15:13:58.265597+00:00",
         "minute": 11
-      },
-      "114:236:assists": {
-        "value": 1,
-        "since": "2026-11-29T12:27:53.056597+00:00",
-        "minute": 25
-      },
-      "114:357:own_goals": {
-        "value": 1,
-        "since": "2026-11-29T12:27:53.056616+00:00",
-        "minute": 25
       }
     },
     "event_tracking": {
@@ -7849,6 +7841,20 @@
       "type": "goal_update",
       "posted_at": "2026-11-29T12:11:34.481650+00:00",
       "tweet_id": "2127012590614147195",
+      "ig": "skipped (live event)"
+    },
+    {
+      "key": "own_goal:114:357:1",
+      "type": "own_goal",
+      "posted_at": "2026-11-29T12:31:19.014745+00:00",
+      "tweet_id": "2127017558922383586",
+      "ig": "skipped (live event)"
+    },
+    {
+      "key": "assist:114:236:1",
+      "type": "assist",
+      "posted_at": "2026-11-29T12:31:21.866764+00:00",
+      "tweet_id": "2127017570842587589",
       "ig": "skipped (live event)"
     }
   ],
