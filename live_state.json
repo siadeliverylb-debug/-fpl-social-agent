@@ -1467,7 +1467,8 @@
       "116:316:yellow_cards": 1,
       "116:32:yellow_cards": 1,
       "116:267:yellow_cards": 1,
-      "114:368:goals_scored": 1
+      "114:368:goals_scored": 1,
+      "114:366:assists": 1
     },
     "last_goal": {
       "40:h": {
@@ -2085,7 +2086,7 @@
       "114:a": {
         "player": "Szoboszlai",
         "team": "LIV",
-        "assisted_by": null,
+        "assisted_by": "Wirtz",
         "score": "0-1"
       }
     },
@@ -4030,11 +4031,6 @@
         "value": 1,
         "since": "2026-10-31T15:13:58.265597+00:00",
         "minute": 11
-      },
-      "114:366:assists": {
-        "value": 1,
-        "since": "2026-11-29T12:08:06.503991+00:00",
-        "minute": 6
       }
     },
     "event_tracking": {
@@ -7836,6 +7832,13 @@
       "type": "goal",
       "posted_at": "2026-11-29T12:10:51.656877+00:00",
       "tweet_id": "2127012410976301166",
+      "ig": "skipped (live event)"
+    },
+    {
+      "key": "goalupdate:assist:114:366:1",
+      "type": "goal_update",
+      "posted_at": "2026-11-29T12:11:34.481650+00:00",
+      "tweet_id": "2127012590614147195",
       "ig": "skipped (live event)"
     }
   ],
