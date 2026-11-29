@@ -910,9 +910,9 @@
       "web_name": "Yarmoliuk",
       "team": "BRE",
       "now_cost": 47,
-      "status": "a",
-      "news": "",
-      "news_added": "2026-10-17T15:00:07.992801Z"
+      "status": "d",
+      "news": "Knock - 75% chance of playing",
+      "news_added": "2026-11-28T21:00:05.558457Z"
     },
     "103": {
       "web_name": "Dasilva",
@@ -1725,7 +1725,7 @@
     "186": {
       "web_name": "Mason-Clark",
       "team": "COV",
-      "now_cost": 53,
+      "now_cost": 52,
       "status": "a",
       "news": "",
       "news_added": "2026-11-19T19:00:05.701445Z"
@@ -2205,7 +2205,7 @@
     "229": {
       "web_name": "Tarkowski",
       "team": "EVE",
-      "now_cost": 62,
+      "now_cost": 61,
       "status": "s",
       "news": "Suspended until 13 Dec",
       "news_added": "2026-11-23T21:00:06.268052Z"
@@ -2462,9 +2462,9 @@
       "web_name": "Bobb",
       "team": "FUL",
       "now_cost": 55,
-      "status": "a",
-      "news": "",
-      "news_added": null
+      "status": "d",
+      "news": "Groin injury - 25% chance of playing",
+      "news_added": "2026-11-28T23:00:06.007355Z"
     },
     "265": {
       "web_name": "Berge",
@@ -3245,7 +3245,7 @@
     "327": {
       "web_name": "Bijol",
       "team": "LEE",
-      "now_cost": 50,
+      "now_cost": 49,
       "status": "a",
       "news": "",
       "news_added": null
@@ -3621,7 +3621,7 @@
     "368": {
       "web_name": "Szoboszlai",
       "team": "LIV",
-      "now_cost": 67,
+      "now_cost": 68,
       "status": "a",
       "news": "",
       "news_added": "2026-10-17T15:00:08.293301Z"
@@ -3765,7 +3765,7 @@
     "155": {
       "web_name": "Enzo",
       "team": "MCI",
-      "now_cost": 69,
+      "now_cost": 68,
       "status": "a",
       "news": "",
       "news_added": null
@@ -4061,7 +4061,7 @@
     "412": {
       "web_name": "Lammens",
       "team": "MUN",
-      "now_cost": 48,
+      "now_cost": 47,
       "status": "a",
       "news": "",
       "news_added": null
@@ -4110,9 +4110,9 @@
       "web_name": "Maguire",
       "team": "MUN",
       "now_cost": 45,
-      "status": "a",
-      "news": "",
-      "news_added": "2026-11-11T01:00:09.173434Z"
+      "status": "s",
+      "news": "Suspended until 5 Dec",
+      "news_added": "2026-11-28T21:00:05.849057Z"
     },
     "419": {
       "web_name": "Martinez",
@@ -4637,7 +4637,7 @@
     "473": {
       "web_name": "Aina",
       "team": "NFO",
-      "now_cost": 42,
+      "now_cost": 41,
       "status": "a",
       "news": "",
       "news_added": null
@@ -5395,7 +5395,7 @@
       "news_added": null
     }
   },
-  "last_snapshot_at": "2026-11-28T20:39:23.295955+00:00",
+  "last_snapshot_at": "2026-11-29T01:44:34.772343+00:00",
   "recapped_events": [
     1,
     2,
@@ -5429,6 +5429,52 @@
       "image_path": "assets/generated/injury_batch_1_17503a6b2326.png",
       "caption": "\ud83d\udea8 INJURY UPDATES (1):\n\n\ud83d\udea8 Wilson (BRE) - doubtful: \"Ankle injury - 75% chance of playing\"\n\nTime for a transfer, or riding it out? #FPL #PremierLeague #FPLCommunity #FPLTips\n\nTurn on notifications to catch these as they land.",
       "created_at": "2026-11-28T20:39:23.373426+00:00",
+      "auto": true
+    },
+    {
+      "key": "status:418:2026-11-28T21:00:05.849057Z",
+      "story": {
+        "type": "status_change",
+        "key": "status:418:2026-11-28T21:00:05.849057Z",
+        "pid": "418",
+        "player": "Maguire",
+        "team": "MUN",
+        "status": "suspended",
+        "news": "Suspended until 5 Dec",
+        "category": "suspension"
+      },
+      "image_path": "assets/generated/status_418_2026-11-28T21_00_05.849057Z.png",
+      "caption": "\ud83d\udfe5 SUSPENDED: Maguire (MUN) is suspended.\n\"Suspended until 5 Dec\"\n\nDoes this change your captaincy plans? #FPL #FantasyPremierLeague #FPLTips #FPLFamily\n\nFollow @fantasycoachai so you don't miss the next update.",
+      "created_at": "2026-11-29T01:44:34.814089+00:00",
+      "auto": true
+    },
+    {
+      "key": "injury_batch:2:7d1a0e8ae174",
+      "story": {
+        "type": "injury_batch",
+        "key": "injury_batch:2:7d1a0e8ae174",
+        "injuries": [
+          {
+            "pid": "264",
+            "player": "Bobb",
+            "team": "FUL",
+            "status": "doubtful",
+            "news": "Groin injury - 25% chance of playing",
+            "category": "injury"
+          },
+          {
+            "pid": "102",
+            "player": "Yarmoliuk",
+            "team": "BRE",
+            "status": "doubtful",
+            "news": "Knock - 75% chance of playing",
+            "category": "injury"
+          }
+        ]
+      },
+      "image_path": "assets/generated/injury_batch_2_7d1a0e8ae174.png",
+      "caption": "\ud83d\udea8 INJURY UPDATES (2):\n\n\ud83d\udea8 Bobb (FUL) - doubtful: \"Groin injury - 25% chance of playing\"\n\ud83d\udea8 Yarmoliuk (BRE) - doubtful: \"Knock - 75% chance of playing\"\n\nBench him or bank on a late fitness call? #FPL #PremierLeague #FPLTwitter #FantasyFootball\n\nTurn on notifications to catch these as they land.",
+      "created_at": "2026-11-29T01:44:34.846022+00:00",
       "auto": true
     }
   ],
