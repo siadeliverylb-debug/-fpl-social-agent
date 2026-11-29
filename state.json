@@ -5411,27 +5411,6 @@
   ],
   "pending": [
     {
-      "key": "injury_batch:1:17503a6b2326",
-      "story": {
-        "type": "injury_batch",
-        "key": "injury_batch:1:17503a6b2326",
-        "injuries": [
-          {
-            "pid": "108",
-            "player": "Wilson",
-            "team": "BRE",
-            "status": "doubtful",
-            "news": "Ankle injury - 75% chance of playing",
-            "category": "injury"
-          }
-        ]
-      },
-      "image_path": "assets/generated/injury_batch_1_17503a6b2326.png",
-      "caption": "\ud83d\udea8 INJURY UPDATES (1):\n\n\ud83d\udea8 Wilson (BRE) - doubtful: \"Ankle injury - 75% chance of playing\"\n\nTime for a transfer, or riding it out? #FPL #PremierLeague #FPLCommunity #FPLTips\n\nTurn on notifications to catch these as they land.",
-      "created_at": "2026-11-28T20:39:23.373426+00:00",
-      "auto": true
-    },
-    {
       "key": "status:418:2026-11-28T21:00:05.849057Z",
       "story": {
         "type": "status_change",
@@ -5754,7 +5733,8 @@
     "injury_batch:1:be2793cdd2af",
     "injury_batch:1:114d4eefde1d",
     "form_cold:5:badbb34e41fb",
-    "status:330:2026-11-28T16:30:05.673310Z"
+    "status:330:2026-11-28T16:30:05.673310Z",
+    "injury_batch:1:17503a6b2326"
   ],
   "post_log": [
     {
@@ -7086,6 +7066,13 @@
       "type": "status_change",
       "posted_at": "2026-11-28T20:54:37.606360+00:00",
       "tweet_id": "2126781833233015158",
+      "ig": "skipped (Instagram not configured)"
+    },
+    {
+      "key": "injury_batch:1:17503a6b2326",
+      "type": "injury_batch",
+      "posted_at": "2026-11-29T02:03:00.338827+00:00",
+      "tweet_id": "2126859439324238122",
       "ig": "skipped (Instagram not configured)"
     }
   ],
