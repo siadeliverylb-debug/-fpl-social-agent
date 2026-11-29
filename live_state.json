@@ -1499,7 +1499,8 @@
       "112:328:yellow_cards": 1,
       "112:456:yellow_cards": 1,
       "113:586:yellow_cards": 1,
-      "120:516:yellow_cards": 1
+      "120:516:yellow_cards": 1,
+      "113:642:yellow_cards": 1
     },
     "last_goal": {
       "40:h": {
@@ -3268,7 +3269,11 @@
       "114:246": true,
       "112:328": true,
       "112:130": true,
-      "113:644": true
+      "113:644": true,
+      "115:69": true,
+      "115:70": true,
+      "115:254": true,
+      "115:635": true
     },
     "subs_baselined": {
       "31": true,
