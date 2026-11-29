@@ -3282,7 +3282,8 @@
       "115:635": true,
       "112:464": true,
       "112:122": true,
-      "112:138": true
+      "112:138": true,
+      "120:548": true
     },
     "subs_baselined": {
       "31": true,
@@ -8090,22 +8091,6 @@
     }
   ],
   "live_queue": [
-    {
-      "key": "goal:113:642:1",
-      "story": {
-        "type": "goal",
-        "key": "goal:113:642:1",
-        "player": "Thomas",
-        "team": "HUL",
-        "home": "CRY",
-        "away": "HUL",
-        "minute": 48,
-        "score": "0-2"
-      },
-      "image_path": "assets/generated/live_goal_113_642_1.png",
-      "caption": "\u26bd GOAL! 48' Thomas (HUL)! CRY 0-2 HUL.\n\nWho's benefiting from that in FPL? #FPL #FPLCommunity #FPLTips #FantasyPremierLeague #HUL\n\nMore like this on the feed -- give us a follow.",
-      "queued_at": "2026-11-29T15:17:38.288416+00:00"
-    },
     {
       "key": "goal:115:70:1",
       "story": {
