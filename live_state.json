@@ -359,7 +359,7 @@
       },
       "111": {
         "started": true,
-        "finished_provisional": false
+        "finished_provisional": true
       }
     },
     "stats": {
@@ -1526,7 +1526,14 @@
       "111:237:yellow_cards": 1,
       "111:26:goals_scored": 1,
       "111:17:assists": 1,
-      "111:452:yellow_cards": 1
+      "111:452:yellow_cards": 1,
+      "111:5:goals_scored": 1,
+      "111:155:goals_scored": 1,
+      "111:14:assists": 1,
+      "111:616:assists": 1,
+      "111:5:yellow_cards": 1,
+      "111:384:yellow_cards": 1,
+      "111:388:yellow_cards": 1
     },
     "last_goal": {
       "40:h": {
@@ -2184,16 +2191,16 @@
         "score": "2-3"
       },
       "111:a": {
-        "player": "Haaland",
+        "player": "Enzo",
         "team": "MCI",
-        "assisted_by": "Gvardiol",
-        "score": "0-1"
+        "assisted_by": "Bouaddi",
+        "score": "2-2"
       },
       "111:h": {
-        "player": "Havertz",
+        "player": "J.Timber",
         "team": "ARS",
-        "assisted_by": "Merino",
-        "score": "1-1"
+        "assisted_by": "Eze",
+        "score": "2-1"
       }
     },
     "posted_score": {
@@ -2554,8 +2561,8 @@
         2
       ],
       "111": [
-        1,
-        1
+        2,
+        2
       ]
     },
     "subs_seen": {
@@ -3348,7 +3355,15 @@
       "113:645": true,
       "115:81": true,
       "120:506": true,
-      "120:525": true
+      "120:525": true,
+      "111:7": true,
+      "111:9": true,
+      "111:14": true,
+      "111:20": true,
+      "111:25": true,
+      "111:387": true,
+      "111:398": true,
+      "111:406": true
     },
     "subs_baselined": {
       "31": true,
@@ -4239,7 +4254,8 @@
       "112": true,
       "113": true,
       "120": true,
-      "115": true
+      "115": true,
+      "111": true
     },
     "goal_pending": {
       "44:204:goals_scored": {
@@ -8166,38 +8182,79 @@
   ],
   "live_queue": [
     {
-      "key": "goal:111:411:1",
+      "key": "goal:111:5:1",
       "story": {
         "type": "goal",
-        "key": "goal:111:411:1",
-        "player": "Haaland",
-        "team": "MCI",
-        "home": "ARS",
-        "away": "MCI",
-        "minute": 34,
-        "score": "0-1",
-        "assisted_by": "Gvardiol"
-      },
-      "image_path": "assets/generated/live_goal_111_411_1.png",
-      "caption": "\u26bd GOAL! 34' Haaland (MCI)! Assisted by Gvardiol. ARS 0-1 MCI.\n\nHave him in your team? #FPL #PremierLeague #FPLTwitter #FantasyPremierLeague #MCI\n\nFollow for the next one.",
-      "queued_at": "2026-11-29T17:09:59.951607+00:00"
-    },
-    {
-      "key": "goal:111:26:1",
-      "story": {
-        "type": "goal",
-        "key": "goal:111:26:1",
-        "player": "Havertz",
+        "key": "goal:111:5:1",
+        "player": "J.Timber",
         "team": "ARS",
         "home": "ARS",
         "away": "MCI",
-        "minute": 40,
-        "score": "1-1",
-        "assisted_by": "Merino"
+        "minute": 90,
+        "score": "2-1",
+        "assisted_by": "Eze"
       },
-      "image_path": "assets/generated/live_goal_111_26_1.png",
-      "caption": "\u26bd GOAL! 40' Havertz (ARS)! Assisted by Merino. ARS 1-1 MCI.\n\nHave him in your team? #FPL #FPLCommunity #FantasyPremierLeague #FPLTwitter #ARS\n\nRate your FPL team out of 10, free: fantasycoach.org/rate-my-team",
-      "queued_at": "2026-11-29T17:16:12.245313+00:00"
+      "image_path": "assets/generated/live_goal_111_5_1.png",
+      "caption": "\u26bd GOAL! 90' J.Timber (ARS)! Assisted by Eze. ARS 2-1 MCI.\n\nHave him in your team? #FPL #PremierLeague #FPLTwitter #FPLFamily #ARS\n\nFree AI advice for your own squad: fantasycoach.org",
+      "queued_at": "2026-11-29T19:35:04.352722+00:00"
+    },
+    {
+      "key": "goal:111:155:1",
+      "story": {
+        "type": "goal",
+        "key": "goal:111:155:1",
+        "player": "Enzo",
+        "team": "MCI",
+        "home": "ARS",
+        "away": "MCI",
+        "minute": 90,
+        "score": "2-2",
+        "assisted_by": "Bouaddi"
+      },
+      "image_path": "assets/generated/live_goal_111_155_1.png",
+      "caption": "\u26bd GOAL! 90' Enzo (MCI)! Assisted by Bouaddi. ARS 2-2 MCI.\n\nBig green arrow incoming for whoever owns him. #FPL #FantasyPremierLeague #FPLFamily #FPLCommunity #MCI\n\nTurn on notifications to catch these as they land.",
+      "queued_at": "2026-11-29T19:35:04.412843+00:00"
+    },
+    {
+      "key": "fulltime:111",
+      "story": {
+        "type": "full_time",
+        "key": "fulltime:111",
+        "home": "ARS",
+        "away": "MCI",
+        "score": "2-2",
+        "minute": 90
+      },
+      "image_path": "assets/generated/live_fulltime_111.png",
+      "caption": "\ud83d\udccb FULL-TIME (90'): ARS 2-2 MCI.\n\nHow did your FPL assets do? #FPL #FantasyPremierLeague #FantasyFootball #PremierLeague\n\nFree AI advice for your own squad: fantasycoach.org",
+      "queued_at": "2026-11-29T19:35:04.473175+00:00"
+    },
+    {
+      "key": "bonus:111",
+      "story": {
+        "type": "bonus_points",
+        "key": "bonus:111",
+        "home": "ARS",
+        "away": "MCI",
+        "score": "2-2",
+        "players": [
+          {
+            "name": "Haaland",
+            "points": 3
+          },
+          {
+            "name": "Havertz",
+            "points": 2
+          },
+          {
+            "name": "Bouaddi",
+            "points": 1
+          }
+        ]
+      },
+      "image_path": "assets/generated/live_bonus_111.png",
+      "caption": "\ud83c\udf81 BONUS POINTS confirmed: ARS 2-2 MCI.\nHaaland +3, Havertz +2, Bouaddi +1.\n\n#FPL #FantasyPremierLeague #FantasyFootball #FPLTips #ARSvMCI\n\nTurn on notifications to catch these as they land.",
+      "queued_at": "2026-11-29T19:35:04.536429+00:00"
     }
   ]
 }
