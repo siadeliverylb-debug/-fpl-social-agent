@@ -1487,7 +1487,8 @@
       "115:268:assists": 1,
       "113:638:yellow_cards": 1,
       "115:580:yellow_cards": 1,
-      "120:515:goals_scored": 1
+      "120:515:goals_scored": 1,
+      "120:502:assists": 1
     },
     "last_goal": {
       "40:h": {
@@ -2129,7 +2130,7 @@
       "120:a": {
         "player": "Maddison",
         "team": "TOT",
-        "assisted_by": null,
+        "assisted_by": "Robertson",
         "score": "0-1"
       }
     },
@@ -4152,10 +4153,15 @@
         "since": "2026-10-31T15:13:58.265597+00:00",
         "minute": 11
       },
-      "120:502:assists": {
+      "113:295:goals_scored": {
         "value": 1,
-        "since": "2026-11-29T14:42:36.486736+00:00",
-        "minute": 35
+        "since": "2026-11-29T14:46:03.657142+00:00",
+        "minute": 38
+      },
+      "113:290:assists": {
+        "value": 1,
+        "since": "2026-11-29T14:46:03.657159+00:00",
+        "minute": 38
       }
     },
     "event_tracking": {
@@ -8077,6 +8083,23 @@
       "image_path": "assets/generated/live_goal_120_515_1.png",
       "caption": "\u26bd GOAL! 35' Maddison (TOT)! SUN 0-1 TOT.\n\nNailed on captain material? #FPL #FantasyFootball #PremierLeague #FPLFamily #TOT\n\nFollow @fantasycoachai so you don't miss the next update.",
       "queued_at": "2026-11-29T14:45:21.567776+00:00"
+    },
+    {
+      "key": "goalupdate:assist:120:502:1",
+      "story": {
+        "type": "goal_update",
+        "key": "goalupdate:assist:120:502:1",
+        "player": "Maddison",
+        "team": "TOT",
+        "assisted_by": "Robertson",
+        "home": "SUN",
+        "away": "TOT",
+        "score": "0-1",
+        "minute": 38
+      },
+      "image_path": "assets/generated/live_goalupdate_assist_120_502_1.png",
+      "caption": "\ud83d\udcdd UPDATE (38'): Maddison's goal (TOT) was assisted by Robertson! SUN 0-1 TOT.\n\n#FPL #FPLCommunity #FPLFamily #FPLTwitter #TOT\n\nIs your team any good? Free AI rating: fantasycoach.org/rate-my-team",
+      "queued_at": "2026-11-29T14:46:03.732050+00:00"
     }
   ]
 }
