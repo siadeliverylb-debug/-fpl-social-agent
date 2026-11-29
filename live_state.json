@@ -1478,7 +1478,10 @@
       "112:453:goals_scored": 1,
       "112:460:assists": 1,
       "120:541:red_cards": 1,
-      "120:503:yellow_cards": 1
+      "120:503:yellow_cards": 1,
+      "112:459:yellow_cards": 1,
+      "115:68:goals_scored": 1,
+      "115:79:assists": 1
     },
     "last_goal": {
       "40:h": {
@@ -2104,6 +2107,12 @@
         "team": "NEW",
         "assisted_by": "Willock",
         "score": "0-1"
+      },
+      "115:a": {
+        "player": "Tavernier",
+        "team": "BOU",
+        "assisted_by": "Evanilson",
+        "score": "0-1"
       }
     },
     "posted_score": {
@@ -2457,7 +2466,7 @@
       ],
       "115": [
         0,
-        0
+        1
       ],
       "120": [
         0,
@@ -4124,16 +4133,6 @@
         "value": 1,
         "since": "2026-10-31T15:13:58.265597+00:00",
         "minute": 11
-      },
-      "115:68:goals_scored": {
-        "value": 1,
-        "since": "2026-11-29T14:28:50.088351+00:00",
-        "minute": 22
-      },
-      "115:79:assists": {
-        "value": 1,
-        "since": "2026-11-29T14:28:50.088370+00:00",
-        "minute": 22
       }
     },
     "event_tracking": {
@@ -8012,6 +8011,13 @@
       "type": "red_card",
       "posted_at": "2026-11-29T14:19:56.380247+00:00",
       "tweet_id": "2127044894661173315",
+      "ig": "skipped (live event)"
+    },
+    {
+      "key": "goal:115:68:1",
+      "type": "goal",
+      "posted_at": "2026-11-29T14:32:16.872960+00:00",
+      "tweet_id": "2127047999960343039",
       "ig": "skipped (live event)"
     }
   ],
