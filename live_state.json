@@ -8145,23 +8145,6 @@
   ],
   "live_queue": [
     {
-      "key": "goalupdate:assist:113:295:1",
-      "story": {
-        "type": "goal_update",
-        "key": "goalupdate:assist:113:295:1",
-        "player": "Slater",
-        "team": "HUL",
-        "assisted_by": "McBurnie",
-        "home": "CRY",
-        "away": "HUL",
-        "score": "0-3",
-        "minute": 85
-      },
-      "image_path": "assets/generated/live_goalupdate_assist_113_295_1.png",
-      "caption": "\ud83d\udcdd UPDATE (85'): Slater's goal (HUL) was assisted by McBurnie! CRY 0-3 HUL.\n\n#FPL #FPLTips #FPLFamily #FantasyPremierLeague #HUL\n\nFollow for the next one.",
-      "queued_at": "2026-11-29T15:50:56.207595+00:00"
-    },
-    {
       "key": "goal:113:222:1",
       "story": {
         "type": "goal",
