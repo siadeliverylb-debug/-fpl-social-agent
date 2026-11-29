@@ -1488,7 +1488,10 @@
       "113:638:yellow_cards": 1,
       "115:580:yellow_cards": 1,
       "120:515:goals_scored": 1,
-      "120:502:assists": 1
+      "120:502:assists": 1,
+      "113:295:goals_scored": 1,
+      "113:290:assists": 1,
+      "115:269:yellow_cards": 1
     },
     "last_goal": {
       "40:h": {
@@ -2132,6 +2135,12 @@
         "team": "TOT",
         "assisted_by": "Robertson",
         "score": "0-1"
+      },
+      "113:a": {
+        "player": "McBurnie",
+        "team": "HUL",
+        "assisted_by": "Slater",
+        "score": "0-1"
       }
     },
     "posted_score": {
@@ -2481,7 +2490,7 @@
       ],
       "113": [
         0,
-        0
+        1
       ],
       "115": [
         1,
@@ -4152,16 +4161,6 @@
         "value": 1,
         "since": "2026-10-31T15:13:58.265597+00:00",
         "minute": 11
-      },
-      "113:295:goals_scored": {
-        "value": 1,
-        "since": "2026-11-29T14:46:03.657142+00:00",
-        "minute": 38
-      },
-      "113:290:assists": {
-        "value": 1,
-        "since": "2026-11-29T14:46:03.657159+00:00",
-        "minute": 38
       }
     },
     "event_tracking": {
@@ -8100,6 +8099,23 @@
       "image_path": "assets/generated/live_goalupdate_assist_120_502_1.png",
       "caption": "\ud83d\udcdd UPDATE (38'): Maddison's goal (TOT) was assisted by Robertson! SUN 0-1 TOT.\n\n#FPL #FPLCommunity #FPLFamily #FPLTwitter #TOT\n\nIs your team any good? Free AI rating: fantasycoach.org/rate-my-team",
       "queued_at": "2026-11-29T14:46:03.732050+00:00"
+    },
+    {
+      "key": "goal:113:295:1",
+      "story": {
+        "type": "goal",
+        "key": "goal:113:295:1",
+        "player": "McBurnie",
+        "team": "HUL",
+        "home": "CRY",
+        "away": "HUL",
+        "minute": 38,
+        "score": "0-1",
+        "assisted_by": "Slater"
+      },
+      "image_path": "assets/generated/live_goal_113_295_1.png",
+      "caption": "\u26bd GOAL! 38' McBurnie (HUL)! Assisted by Slater. CRY 0-1 HUL.\n\nNailed on captain material? #FPL #FPLFamily #FPLTwitter #FantasyPremierLeague #HUL\n\nMore like this on the feed -- give us a follow.",
+      "queued_at": "2026-11-29T14:49:30.137102+00:00"
     }
   ]
 }
