@@ -8145,23 +8145,6 @@
   ],
   "live_queue": [
     {
-      "key": "goal:113:222:1",
-      "story": {
-        "type": "goal",
-        "key": "goal:113:222:1",
-        "player": "Strand Larsen",
-        "team": "CRY",
-        "home": "CRY",
-        "away": "HUL",
-        "minute": 90,
-        "score": "1-3",
-        "assisted_by": "Timber"
-      },
-      "image_path": "assets/generated/live_goal_113_222_1.png",
-      "caption": "\u26bd GOAL! 90' Strand Larsen (CRY)! Assisted by Timber. CRY 1-3 HUL.\n\nHave him in your team? #FPL #FPLCommunity #FPLFamily #FPLTwitter #CRY\n\nFollow for the next one.",
-      "queued_at": "2026-11-29T15:59:57.534482+00:00"
-    },
-    {
       "key": "fulltime:112",
       "story": {
         "type": "full_time",
