@@ -339,7 +339,7 @@
       },
       "114": {
         "started": true,
-        "finished_provisional": false
+        "finished_provisional": true
       },
       "112": {
         "started": false,
@@ -4035,7 +4035,8 @@
       "119": true,
       "117": true,
       "118": true,
-      "116": true
+      "116": true,
+      "114": true
     },
     "goal_pending": {
       "44:204:goals_scored": {
@@ -7889,6 +7890,20 @@
       "type": "assist",
       "posted_at": "2026-11-29T12:31:21.866764+00:00",
       "tweet_id": "2127017570842587589",
+      "ig": "skipped (live event)"
+    },
+    {
+      "key": "fulltime:114",
+      "type": "full_time",
+      "posted_at": "2026-11-29T13:54:25.859186+00:00",
+      "tweet_id": "2127038475190861889",
+      "ig": "skipped (live event)"
+    },
+    {
+      "key": "bonus:114",
+      "type": "bonus_points",
+      "posted_at": "2026-11-29T13:54:28.836399+00:00",
+      "tweet_id": "2127038487459254720",
       "ig": "skipped (live event)"
     }
   ],
