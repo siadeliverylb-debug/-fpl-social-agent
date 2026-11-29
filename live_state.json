@@ -1523,7 +1523,9 @@
       "111:155:yellow_cards": 1,
       "111:411:goals_scored": 1,
       "111:391:assists": 1,
-      "111:237:yellow_cards": 1
+      "111:237:yellow_cards": 1,
+      "111:26:goals_scored": 1,
+      "111:17:assists": 1
     },
     "last_goal": {
       "40:h": {
@@ -2185,6 +2187,12 @@
         "team": "MCI",
         "assisted_by": "Gvardiol",
         "score": "0-1"
+      },
+      "111:h": {
+        "player": "Havertz",
+        "team": "ARS",
+        "assisted_by": "Merino",
+        "score": "1-1"
       }
     },
     "posted_score": {
@@ -2545,7 +2553,7 @@
         2
       ],
       "111": [
-        0,
+        1,
         1
       ]
     },
@@ -4267,16 +4275,6 @@
         "value": 1,
         "since": "2026-11-29T15:18:20.887920+00:00",
         "minute": 49
-      },
-      "111:26:goals_scored": {
-        "value": 1,
-        "since": "2026-11-29T17:12:46.004369+00:00",
-        "minute": 40
-      },
-      "111:17:assists": {
-        "value": 1,
-        "since": "2026-11-29T17:12:46.004385+00:00",
-        "minute": 40
       }
     },
     "event_tracking": {
@@ -8182,6 +8180,23 @@
       "image_path": "assets/generated/live_goal_111_411_1.png",
       "caption": "\u26bd GOAL! 34' Haaland (MCI)! Assisted by Gvardiol. ARS 0-1 MCI.\n\nHave him in your team? #FPL #PremierLeague #FPLTwitter #FantasyPremierLeague #MCI\n\nFollow for the next one.",
       "queued_at": "2026-11-29T17:09:59.951607+00:00"
+    },
+    {
+      "key": "goal:111:26:1",
+      "story": {
+        "type": "goal",
+        "key": "goal:111:26:1",
+        "player": "Havertz",
+        "team": "ARS",
+        "home": "ARS",
+        "away": "MCI",
+        "minute": 40,
+        "score": "1-1",
+        "assisted_by": "Merino"
+      },
+      "image_path": "assets/generated/live_goal_111_26_1.png",
+      "caption": "\u26bd GOAL! 40' Havertz (ARS)! Assisted by Merino. ARS 1-1 MCI.\n\nHave him in your team? #FPL #FPLCommunity #FantasyPremierLeague #FPLTwitter #ARS\n\nRate your FPL team out of 10, free: fantasycoach.org/rate-my-team",
+      "queued_at": "2026-11-29T17:16:12.245313+00:00"
     }
   ]
 }
