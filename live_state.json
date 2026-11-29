@@ -1512,7 +1512,9 @@
       "113:295:assists": 1,
       "113:277:yellow_cards": 1,
       "112:138:yellow_cards": 1,
-      "113:588:yellow_cards": 1
+      "113:588:yellow_cards": 1,
+      "113:222:goals_scored": 1,
+      "113:644:assists": 1
     },
     "last_goal": {
       "40:h": {
@@ -2162,6 +2164,12 @@
         "team": "HUL",
         "assisted_by": "McBurnie",
         "score": "0-3"
+      },
+      "113:h": {
+        "player": "Strand Larsen",
+        "team": "CRY",
+        "assisted_by": "Timber",
+        "score": "1-3"
       }
     },
     "posted_score": {
@@ -2510,7 +2518,7 @@
         1
       ],
       "113": [
-        0,
+        1,
         3
       ],
       "115": [
@@ -4240,16 +4248,6 @@
         "value": 1,
         "since": "2026-11-29T15:18:20.887920+00:00",
         "minute": 49
-      },
-      "113:222:goals_scored": {
-        "value": 1,
-        "since": "2026-11-29T15:56:29.075586+00:00",
-        "minute": 90
-      },
-      "113:644:assists": {
-        "value": 1,
-        "since": "2026-11-29T15:56:29.075608+00:00",
-        "minute": 90
       }
     },
     "event_tracking": {
@@ -8187,6 +8185,23 @@
       "image_path": "assets/generated/live_goalupdate_assist_113_295_1.png",
       "caption": "\ud83d\udcdd UPDATE (85'): Slater's goal (HUL) was assisted by McBurnie! CRY 0-3 HUL.\n\n#FPL #FPLTips #FPLFamily #FantasyPremierLeague #HUL\n\nFollow for the next one.",
       "queued_at": "2026-11-29T15:50:56.207595+00:00"
+    },
+    {
+      "key": "goal:113:222:1",
+      "story": {
+        "type": "goal",
+        "key": "goal:113:222:1",
+        "player": "Strand Larsen",
+        "team": "CRY",
+        "home": "CRY",
+        "away": "HUL",
+        "minute": 90,
+        "score": "1-3",
+        "assisted_by": "Timber"
+      },
+      "image_path": "assets/generated/live_goal_113_222_1.png",
+      "caption": "\u26bd GOAL! 90' Strand Larsen (CRY)! Assisted by Timber. CRY 1-3 HUL.\n\nHave him in your team? #FPL #FPLCommunity #FPLFamily #FPLTwitter #CRY\n\nFollow for the next one.",
+      "queued_at": "2026-11-29T15:59:57.534482+00:00"
     }
   ]
 }
