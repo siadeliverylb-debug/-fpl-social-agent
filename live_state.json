@@ -338,7 +338,7 @@
         "finished_provisional": true
       },
       "114": {
-        "started": false,
+        "started": true,
         "finished_provisional": false
       },
       "112": {
@@ -7810,6 +7810,13 @@
       "type": "bonus_points",
       "posted_at": "2026-11-28T19:24:32.427994+00:00",
       "tweet_id": "2126759162126254221",
+      "ig": "skipped (live event)"
+    },
+    {
+      "key": "kickoff:114",
+      "type": "kickoff",
+      "posted_at": "2026-11-29T12:00:35.361120+00:00",
+      "tweet_id": "2127009826089664814",
       "ig": "skipped (live event)"
     }
   ],
