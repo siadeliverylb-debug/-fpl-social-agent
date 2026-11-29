@@ -1508,7 +1508,8 @@
       "112:464:yellow_cards": 1,
       "115:61:yellow_cards": 1,
       "115:70:yellow_cards": 1,
-      "113:290:goals_scored": 1
+      "113:290:goals_scored": 1,
+      "113:295:assists": 1
     },
     "last_goal": {
       "40:h": {
@@ -2156,7 +2157,7 @@
       "113:a": {
         "player": "Slater",
         "team": "HUL",
-        "assisted_by": null,
+        "assisted_by": "McBurnie",
         "score": "0-3"
       }
     },
@@ -3304,7 +3305,9 @@
       "115:74": true,
       "113:595": true,
       "115:266": true,
-      "120:550": true
+      "120:550": true,
+      "112:593": true,
+      "113:617": true
     },
     "subs_baselined": {
       "31": true,
@@ -4225,11 +4228,6 @@
         "value": 1,
         "since": "2026-11-29T15:18:20.887920+00:00",
         "minute": 49
-      },
-      "113:295:assists": {
-        "value": 1,
-        "since": "2026-11-29T15:47:26.133326+00:00",
-        "minute": 82
       }
     },
     "event_tracking": {
@@ -8167,6 +8165,23 @@
       "image_path": "assets/generated/live_goal_113_290_1.png",
       "caption": "\u26bd GOAL! 80' Slater (HUL)! CRY 0-3 HUL.\n\nNailed on captain material? #FPL #PremierLeague #FPLTwitter #FantasyFootball #HUL\n\nTurn on notifications to catch these as they land.",
       "queued_at": "2026-11-29T15:50:13.283358+00:00"
+    },
+    {
+      "key": "goalupdate:assist:113:295:1",
+      "story": {
+        "type": "goal_update",
+        "key": "goalupdate:assist:113:295:1",
+        "player": "Slater",
+        "team": "HUL",
+        "assisted_by": "McBurnie",
+        "home": "CRY",
+        "away": "HUL",
+        "score": "0-3",
+        "minute": 85
+      },
+      "image_path": "assets/generated/live_goalupdate_assist_113_295_1.png",
+      "caption": "\ud83d\udcdd UPDATE (85'): Slater's goal (HUL) was assisted by McBurnie! CRY 0-3 HUL.\n\n#FPL #FPLTips #FPLFamily #FantasyPremierLeague #HUL\n\nFollow for the next one.",
+      "queued_at": "2026-11-29T15:50:56.207595+00:00"
     }
   ]
 }
