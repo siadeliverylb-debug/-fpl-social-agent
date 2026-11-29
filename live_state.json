@@ -1482,7 +1482,9 @@
       "112:459:yellow_cards": 1,
       "115:68:goals_scored": 1,
       "115:79:assists": 1,
-      "115:73:yellow_cards": 1
+      "115:73:yellow_cards": 1,
+      "115:271:goals_scored": 1,
+      "115:268:assists": 1
     },
     "last_goal": {
       "40:h": {
@@ -2114,6 +2116,12 @@
         "team": "BOU",
         "assisted_by": "Evanilson",
         "score": "0-1"
+      },
+      "115:h": {
+        "player": "Muniz",
+        "team": "FUL",
+        "assisted_by": "King",
+        "score": "1-1"
       }
     },
     "posted_score": {
@@ -2466,7 +2474,7 @@
         0
       ],
       "115": [
-        0,
+        1,
         1
       ],
       "120": [
@@ -4134,16 +4142,6 @@
         "value": 1,
         "since": "2026-10-31T15:13:58.265597+00:00",
         "minute": 11
-      },
-      "115:271:goals_scored": {
-        "value": 1,
-        "since": "2026-11-29T14:35:42.472295+00:00",
-        "minute": 28
-      },
-      "115:268:assists": {
-        "value": 1,
-        "since": "2026-11-29T14:35:42.472311+00:00",
-        "minute": 28
       }
     },
     "event_tracking": {
@@ -8032,5 +8030,23 @@
       "ig": "skipped (live event)"
     }
   ],
-  "live_queue": []
+  "live_queue": [
+    {
+      "key": "goal:115:271:1",
+      "story": {
+        "type": "goal",
+        "key": "goal:115:271:1",
+        "player": "Muniz",
+        "team": "FUL",
+        "home": "FUL",
+        "away": "BOU",
+        "minute": 28,
+        "score": "1-1",
+        "assisted_by": "King"
+      },
+      "image_path": "assets/generated/live_goal_115_271_1.png",
+      "caption": "\u26bd GOAL! 28' Muniz (FUL)! Assisted by King. FUL 1-1 BOU.\n\nBig green arrow incoming for whoever owns him. #FPL #FPLTwitter #PremierLeague #FPLTips #FUL\n\nIs your team any good? Free AI rating: fantasycoach.org/rate-my-team",
+      "queued_at": "2026-11-29T14:39:08.167893+00:00"
+    }
+  ]
 }
