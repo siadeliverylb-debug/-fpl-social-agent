@@ -1501,7 +1501,10 @@
       "113:586:yellow_cards": 1,
       "120:516:yellow_cards": 1,
       "113:642:yellow_cards": 1,
-      "120:542:yellow_cards": 1
+      "120:542:yellow_cards": 1,
+      "115:70:goals_scored": 1,
+      "115:69:assists": 1,
+      "120:534:yellow_cards": 1
     },
     "last_goal": {
       "40:h": {
@@ -2129,10 +2132,10 @@
         "score": "0-1"
       },
       "115:a": {
-        "player": "Tavernier",
+        "player": "Kluivert",
         "team": "BOU",
-        "assisted_by": "Evanilson",
-        "score": "0-1"
+        "assisted_by": "Scott",
+        "score": "1-2"
       },
       "115:h": {
         "player": "Muniz",
@@ -2504,7 +2507,7 @@
       ],
       "115": [
         1,
-        1
+        2
       ],
       "120": [
         0,
@@ -3274,7 +3277,8 @@
       "115:69": true,
       "115:70": true,
       "115:254": true,
-      "115:635": true
+      "115:635": true,
+      "112:464": true
     },
     "subs_baselined": {
       "31": true,
@@ -4185,16 +4189,6 @@
         "value": 1,
         "since": "2026-11-29T15:18:20.887920+00:00",
         "minute": 49
-      },
-      "115:70:goals_scored": {
-        "value": 1,
-        "since": "2026-11-29T15:30:05.041584+00:00",
-        "minute": 62
-      },
-      "115:69:assists": {
-        "value": 1,
-        "since": "2026-11-29T15:30:05.041600+00:00",
-        "minute": 62
       }
     },
     "event_tracking": {
@@ -8099,6 +8093,23 @@
       "image_path": "assets/generated/live_goal_113_642_1.png",
       "caption": "\u26bd GOAL! 48' Thomas (HUL)! CRY 0-2 HUL.\n\nWho's benefiting from that in FPL? #FPL #FPLCommunity #FPLTips #FantasyPremierLeague #HUL\n\nMore like this on the feed -- give us a follow.",
       "queued_at": "2026-11-29T15:17:38.288416+00:00"
+    },
+    {
+      "key": "goal:115:70:1",
+      "story": {
+        "type": "goal",
+        "key": "goal:115:70:1",
+        "player": "Kluivert",
+        "team": "BOU",
+        "home": "FUL",
+        "away": "BOU",
+        "minute": 62,
+        "score": "1-2",
+        "assisted_by": "Scott"
+      },
+      "image_path": "assets/generated/live_goal_115_70_1.png",
+      "caption": "\u26bd GOAL! 62' Kluivert (BOU)! Assisted by Scott. FUL 1-2 BOU.\n\nWho's benefiting from that in FPL? #FPL #FPLFamily #FPLTwitter #FantasyPremierLeague #BOU\n\nRate your FPL team out of 10, free: fantasycoach.org/rate-my-team",
+      "queued_at": "2026-11-29T15:33:32.080931+00:00"
     }
   ]
 }
