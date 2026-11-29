@@ -1492,7 +1492,8 @@
       "113:295:goals_scored": 1,
       "113:290:assists": 1,
       "115:269:yellow_cards": 1,
-      "112:114:yellow_cards": 1
+      "112:114:yellow_cards": 1,
+      "113:642:goals_scored": 1
     },
     "last_goal": {
       "40:h": {
@@ -2138,10 +2139,10 @@
         "score": "0-1"
       },
       "113:a": {
-        "player": "McBurnie",
+        "player": "Thomas",
         "team": "HUL",
-        "assisted_by": "Slater",
-        "score": "0-1"
+        "assisted_by": null,
+        "score": "0-2"
       }
     },
     "posted_score": {
@@ -2491,7 +2492,7 @@
       ],
       "113": [
         0,
-        1
+        2
       ],
       "115": [
         1,
@@ -4167,11 +4168,6 @@
         "value": 1,
         "since": "2026-10-31T15:13:58.265597+00:00",
         "minute": 11
-      },
-      "113:642:goals_scored": {
-        "value": 1,
-        "since": "2026-11-29T15:14:12.784134+00:00",
-        "minute": 48
       }
     },
     "event_tracking": {
@@ -8060,5 +8056,22 @@
       "ig": "skipped (live event)"
     }
   ],
-  "live_queue": []
+  "live_queue": [
+    {
+      "key": "goal:113:642:1",
+      "story": {
+        "type": "goal",
+        "key": "goal:113:642:1",
+        "player": "Thomas",
+        "team": "HUL",
+        "home": "CRY",
+        "away": "HUL",
+        "minute": 48,
+        "score": "0-2"
+      },
+      "image_path": "assets/generated/live_goal_113_642_1.png",
+      "caption": "\u26bd GOAL! 48' Thomas (HUL)! CRY 0-2 HUL.\n\nWho's benefiting from that in FPL? #FPL #FPLCommunity #FPLTips #FantasyPremierLeague #HUL\n\nMore like this on the feed -- give us a follow.",
+      "queued_at": "2026-11-29T15:17:38.288416+00:00"
+    }
+  ]
 }
