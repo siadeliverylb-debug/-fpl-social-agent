@@ -8138,22 +8138,6 @@
   ],
   "live_queue": [
     {
-      "key": "goal:120:515:2",
-      "story": {
-        "type": "goal",
-        "key": "goal:120:515:2",
-        "player": "Maddison",
-        "team": "TOT",
-        "home": "SUN",
-        "away": "TOT",
-        "minute": 68,
-        "score": "0-2"
-      },
-      "image_path": "assets/generated/live_goal_120_515_2.png",
-      "caption": "\u26bd GOAL! 68' Maddison (TOT)! SUN 0-2 TOT.\n\nWho's benefiting from that in FPL? #FPL #FPLFamily #PremierLeague #FantasyPremierLeague #TOT\n\nFollow for the next one.",
-      "queued_at": "2026-11-29T15:40:29.826152+00:00"
-    },
-    {
       "key": "goal:113:290:1",
       "story": {
         "type": "goal",
