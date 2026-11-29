@@ -5409,54 +5409,7 @@
     10,
     11
   ],
-  "pending": [
-    {
-      "key": "status:418:2026-11-28T21:00:05.849057Z",
-      "story": {
-        "type": "status_change",
-        "key": "status:418:2026-11-28T21:00:05.849057Z",
-        "pid": "418",
-        "player": "Maguire",
-        "team": "MUN",
-        "status": "suspended",
-        "news": "Suspended until 5 Dec",
-        "category": "suspension"
-      },
-      "image_path": "assets/generated/status_418_2026-11-28T21_00_05.849057Z.png",
-      "caption": "\ud83d\udfe5 SUSPENDED: Maguire (MUN) is suspended.\n\"Suspended until 5 Dec\"\n\nDoes this change your captaincy plans? #FPL #FantasyPremierLeague #FPLTips #FPLFamily\n\nFollow @fantasycoachai so you don't miss the next update.",
-      "created_at": "2026-11-29T01:44:34.814089+00:00",
-      "auto": true
-    },
-    {
-      "key": "injury_batch:2:7d1a0e8ae174",
-      "story": {
-        "type": "injury_batch",
-        "key": "injury_batch:2:7d1a0e8ae174",
-        "injuries": [
-          {
-            "pid": "264",
-            "player": "Bobb",
-            "team": "FUL",
-            "status": "doubtful",
-            "news": "Groin injury - 25% chance of playing",
-            "category": "injury"
-          },
-          {
-            "pid": "102",
-            "player": "Yarmoliuk",
-            "team": "BRE",
-            "status": "doubtful",
-            "news": "Knock - 75% chance of playing",
-            "category": "injury"
-          }
-        ]
-      },
-      "image_path": "assets/generated/injury_batch_2_7d1a0e8ae174.png",
-      "caption": "\ud83d\udea8 INJURY UPDATES (2):\n\n\ud83d\udea8 Bobb (FUL) - doubtful: \"Groin injury - 25% chance of playing\"\n\ud83d\udea8 Yarmoliuk (BRE) - doubtful: \"Knock - 75% chance of playing\"\n\nBench him or bank on a late fitness call? #FPL #PremierLeague #FPLTwitter #FantasyFootball\n\nTurn on notifications to catch these as they land.",
-      "created_at": "2026-11-29T01:44:34.846022+00:00",
-      "auto": true
-    }
-  ],
+  "pending": [],
   "handled_keys": [
     "status:269:2026-09-14T11:30:07.403957Z",
     "recap:3",
@@ -5734,7 +5687,9 @@
     "injury_batch:1:114d4eefde1d",
     "form_cold:5:badbb34e41fb",
     "status:330:2026-11-28T16:30:05.673310Z",
-    "injury_batch:1:17503a6b2326"
+    "injury_batch:1:17503a6b2326",
+    "status:418:2026-11-28T21:00:05.849057Z",
+    "injury_batch:2:7d1a0e8ae174"
   ],
   "post_log": [
     {
