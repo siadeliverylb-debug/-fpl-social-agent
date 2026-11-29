@@ -1504,7 +1504,9 @@
       "120:542:yellow_cards": 1,
       "115:70:goals_scored": 1,
       "115:69:assists": 1,
-      "120:534:yellow_cards": 1
+      "120:534:yellow_cards": 1,
+      "112:464:yellow_cards": 1,
+      "115:61:yellow_cards": 1
     },
     "last_goal": {
       "40:h": {
@@ -3278,7 +3280,9 @@
       "115:70": true,
       "115:254": true,
       "115:635": true,
-      "112:464": true
+      "112:464": true,
+      "112:122": true,
+      "112:138": true
     },
     "subs_baselined": {
       "31": true,
