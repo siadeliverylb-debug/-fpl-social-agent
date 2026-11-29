@@ -8145,22 +8145,6 @@
   ],
   "live_queue": [
     {
-      "key": "goal:113:290:1",
-      "story": {
-        "type": "goal",
-        "key": "goal:113:290:1",
-        "player": "Slater",
-        "team": "HUL",
-        "home": "CRY",
-        "away": "HUL",
-        "minute": 80,
-        "score": "0-3"
-      },
-      "image_path": "assets/generated/live_goal_113_290_1.png",
-      "caption": "\u26bd GOAL! 80' Slater (HUL)! CRY 0-3 HUL.\n\nNailed on captain material? #FPL #PremierLeague #FPLTwitter #FantasyFootball #HUL\n\nTurn on notifications to catch these as they land.",
-      "queued_at": "2026-11-29T15:50:13.283358+00:00"
-    },
-    {
       "key": "goalupdate:assist:113:295:1",
       "story": {
         "type": "goal_update",
