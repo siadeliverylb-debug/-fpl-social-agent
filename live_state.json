@@ -8053,23 +8053,6 @@
   ],
   "live_queue": [
     {
-      "key": "goalupdate:assist:120:502:1",
-      "story": {
-        "type": "goal_update",
-        "key": "goalupdate:assist:120:502:1",
-        "player": "Maddison",
-        "team": "TOT",
-        "assisted_by": "Robertson",
-        "home": "SUN",
-        "away": "TOT",
-        "score": "0-1",
-        "minute": 38
-      },
-      "image_path": "assets/generated/live_goalupdate_assist_120_502_1.png",
-      "caption": "\ud83d\udcdd UPDATE (38'): Maddison's goal (TOT) was assisted by Robertson! SUN 0-1 TOT.\n\n#FPL #FPLCommunity #FPLFamily #FPLTwitter #TOT\n\nIs your team any good? Free AI rating: fantasycoach.org/rate-my-team",
-      "queued_at": "2026-11-29T14:46:03.732050+00:00"
-    },
-    {
       "key": "goal:113:295:1",
       "story": {
         "type": "goal",
