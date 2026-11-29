@@ -8123,23 +8123,6 @@
   ],
   "live_queue": [
     {
-      "key": "goal:115:70:1",
-      "story": {
-        "type": "goal",
-        "key": "goal:115:70:1",
-        "player": "Kluivert",
-        "team": "BOU",
-        "home": "FUL",
-        "away": "BOU",
-        "minute": 62,
-        "score": "1-2",
-        "assisted_by": "Scott"
-      },
-      "image_path": "assets/generated/live_goal_115_70_1.png",
-      "caption": "\u26bd GOAL! 62' Kluivert (BOU)! Assisted by Scott. FUL 1-2 BOU.\n\nWho's benefiting from that in FPL? #FPL #FPLFamily #FPLTwitter #FantasyPremierLeague #BOU\n\nRate your FPL team out of 10, free: fantasycoach.org/rate-my-team",
-      "queued_at": "2026-11-29T15:33:32.080931+00:00"
-    },
-    {
       "key": "goal:120:515:2",
       "story": {
         "type": "goal",
