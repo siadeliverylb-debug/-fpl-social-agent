@@ -1514,7 +1514,8 @@
       "112:138:yellow_cards": 1,
       "113:588:yellow_cards": 1,
       "113:222:goals_scored": 1,
-      "113:644:assists": 1
+      "113:644:assists": 1,
+      "115:70:red_cards": 1
     },
     "last_goal": {
       "40:h": {
@@ -8242,6 +8243,22 @@
       "image_path": "assets/generated/live_bonus_112.png",
       "caption": "\ud83c\udf81 BONUS POINTS confirmed: BHA 0-1 NEW.\nHorn\u00ed\u010dek +3, Hall +2, Livramento +1, Barnes +1.\n\n#FPL #FantasyPremierLeague #FPLTwitter #FantasyFootball #BHAvNEW\n\nFollow @fantasycoachai so you don't miss the next update.",
       "queued_at": "2026-11-29T16:01:22.533780+00:00"
+    },
+    {
+      "key": "red_card:115:70:1",
+      "story": {
+        "type": "red_card",
+        "key": "red_card:115:70:1",
+        "player": "Kluivert",
+        "team": "BOU",
+        "home": "FUL",
+        "away": "BOU",
+        "minute": 90,
+        "score": "1-2"
+      },
+      "image_path": "assets/generated/live_red_card_115_70_1.png",
+      "caption": "\ud83d\udfe5 RED CARD! 90' Kluivert (BOU) is sent off! FUL 1-2 BOU.\n\nThat's a missed fixture (or more) coming up. #FPL #PremierLeague #FPLTips #FPLTwitter #BOU\n\nFollowing along? Hit follow so you don't miss what's next.",
+      "queued_at": "2026-11-29T16:04:09.238580+00:00"
     }
   ]
 }
