@@ -8051,23 +8051,5 @@
       "ig": "skipped (live event)"
     }
   ],
-  "live_queue": [
-    {
-      "key": "goal:113:295:1",
-      "story": {
-        "type": "goal",
-        "key": "goal:113:295:1",
-        "player": "McBurnie",
-        "team": "HUL",
-        "home": "CRY",
-        "away": "HUL",
-        "minute": 38,
-        "score": "0-1",
-        "assisted_by": "Slater"
-      },
-      "image_path": "assets/generated/live_goal_113_295_1.png",
-      "caption": "\u26bd GOAL! 38' McBurnie (HUL)! Assisted by Slater. CRY 0-1 HUL.\n\nNailed on captain material? #FPL #FPLFamily #FPLTwitter #FantasyPremierLeague #HUL\n\nMore like this on the feed -- give us a follow.",
-      "queued_at": "2026-11-29T14:49:30.137102+00:00"
-    }
-  ]
+  "live_queue": []
 }
