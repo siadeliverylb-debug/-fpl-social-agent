@@ -343,7 +343,7 @@
       },
       "112": {
         "started": true,
-        "finished_provisional": false
+        "finished_provisional": true
       },
       "113": {
         "started": true,
@@ -4211,7 +4211,8 @@
       "117": true,
       "118": true,
       "116": true,
-      "114": true
+      "114": true,
+      "112": true
     },
     "goal_pending": {
       "44:204:goals_scored": {
@@ -4248,6 +4249,11 @@
         "value": 1,
         "since": "2026-11-29T15:18:20.887920+00:00",
         "minute": 49
+      },
+      "113:210:goals_scored": {
+        "value": 1,
+        "since": "2026-11-29T16:01:22.400782+00:00",
+        "minute": 90
       }
     },
     "event_tracking": {
@@ -8186,6 +8192,51 @@
       "image_path": "assets/generated/live_goal_113_222_1.png",
       "caption": "\u26bd GOAL! 90' Strand Larsen (CRY)! Assisted by Timber. CRY 1-3 HUL.\n\nHave him in your team? #FPL #FPLCommunity #FPLFamily #FPLTwitter #CRY\n\nFollow for the next one.",
       "queued_at": "2026-11-29T15:59:57.534482+00:00"
+    },
+    {
+      "key": "fulltime:112",
+      "story": {
+        "type": "full_time",
+        "key": "fulltime:112",
+        "home": "BHA",
+        "away": "NEW",
+        "score": "0-1",
+        "minute": 90
+      },
+      "image_path": "assets/generated/live_fulltime_112.png",
+      "caption": "\ud83d\udccb FULL-TIME (90'): BHA 0-1 NEW.\n\nAny big returns from this one? #FPL #FantasyPremierLeague #PremierLeague #FPLCommunity\n\nIs your team any good? Free AI rating: fantasycoach.org/rate-my-team",
+      "queued_at": "2026-11-29T16:01:22.474434+00:00"
+    },
+    {
+      "key": "bonus:112",
+      "story": {
+        "type": "bonus_points",
+        "key": "bonus:112",
+        "home": "BHA",
+        "away": "NEW",
+        "score": "0-1",
+        "players": [
+          {
+            "name": "Horn\u00ed\u010dek",
+            "points": 3
+          },
+          {
+            "name": "Hall",
+            "points": 2
+          },
+          {
+            "name": "Livramento",
+            "points": 1
+          },
+          {
+            "name": "Barnes",
+            "points": 1
+          }
+        ]
+      },
+      "image_path": "assets/generated/live_bonus_112.png",
+      "caption": "\ud83c\udf81 BONUS POINTS confirmed: BHA 0-1 NEW.\nHorn\u00ed\u010dek +3, Hall +2, Livramento +1, Barnes +1.\n\n#FPL #FantasyPremierLeague #FPLTwitter #FantasyFootball #BHAvNEW\n\nFollow @fantasycoachai so you don't miss the next update.",
+      "queued_at": "2026-11-29T16:01:22.533780+00:00"
     }
   ]
 }
