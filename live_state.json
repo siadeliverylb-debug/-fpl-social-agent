@@ -8145,22 +8145,6 @@
   ],
   "live_queue": [
     {
-      "key": "goal:113:210:1",
-      "story": {
-        "type": "goal",
-        "key": "goal:113:210:1",
-        "player": "Wharton",
-        "team": "CRY",
-        "home": "CRY",
-        "away": "HUL",
-        "minute": 90,
-        "score": "2-3"
-      },
-      "image_path": "assets/generated/live_goal_113_210_1.png",
-      "caption": "\u26bd GOAL! 90' Wharton (CRY)! CRY 2-3 HUL.\n\nNailed on captain material? #FPL #FPLTwitter #PremierLeague #FantasyFootball #CRY\n\nMore like this on the feed -- give us a follow.",
-      "queued_at": "2026-11-29T16:04:51.347439+00:00"
-    },
-    {
       "key": "goalupdate:assist:113:647:1",
       "story": {
         "type": "goal_update",
