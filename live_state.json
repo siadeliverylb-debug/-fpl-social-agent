@@ -8145,22 +8145,6 @@
   ],
   "live_queue": [
     {
-      "key": "red_card:115:70:1",
-      "story": {
-        "type": "red_card",
-        "key": "red_card:115:70:1",
-        "player": "Kluivert",
-        "team": "BOU",
-        "home": "FUL",
-        "away": "BOU",
-        "minute": 90,
-        "score": "1-2"
-      },
-      "image_path": "assets/generated/live_red_card_115_70_1.png",
-      "caption": "\ud83d\udfe5 RED CARD! 90' Kluivert (BOU) is sent off! FUL 1-2 BOU.\n\nThat's a missed fixture (or more) coming up. #FPL #PremierLeague #FPLTips #FPLTwitter #BOU\n\nFollowing along? Hit follow so you don't miss what's next.",
-      "queued_at": "2026-11-29T16:04:09.238580+00:00"
-    },
-    {
       "key": "goal:113:210:1",
       "story": {
         "type": "goal",
