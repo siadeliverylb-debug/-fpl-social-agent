@@ -1474,7 +1474,9 @@
       "114:238:yellow_cards": 1,
       "114:233:yellow_cards": 1,
       "114:375:yellow_cards": 1,
-      "120:541:yellow_cards": 1
+      "120:541:yellow_cards": 1,
+      "112:453:goals_scored": 1,
+      "112:460:assists": 1
     },
     "last_goal": {
       "40:h": {
@@ -2094,6 +2096,12 @@
         "team": "LIV",
         "assisted_by": "Wirtz",
         "score": "0-1"
+      },
+      "112:a": {
+        "player": "Barnes",
+        "team": "NEW",
+        "assisted_by": "Willock",
+        "score": "0-1"
       }
     },
     "posted_score": {
@@ -2439,7 +2447,7 @@
       ],
       "112": [
         0,
-        0
+        1
       ],
       "113": [
         0,
@@ -4069,16 +4077,6 @@
         "value": 1,
         "since": "2026-10-31T15:13:58.265597+00:00",
         "minute": 11
-      },
-      "112:453:goals_scored": {
-        "value": 1,
-        "since": "2026-11-29T14:15:04.960638+00:00",
-        "minute": 8
-      },
-      "112:460:assists": {
-        "value": 1,
-        "since": "2026-11-29T14:15:04.960655+00:00",
-        "minute": 8
       }
     },
     "event_tracking": {
@@ -7943,6 +7941,13 @@
       "type": "kickoff",
       "posted_at": "2026-11-29T14:06:13.337350+00:00",
       "tweet_id": "2127041442623225865",
+      "ig": "skipped (live event)"
+    },
+    {
+      "key": "goal:112:453:1",
+      "type": "goal",
+      "posted_at": "2026-11-29T14:18:32.007896+00:00",
+      "tweet_id": "2127044540808781850",
       "ig": "skipped (live event)"
     }
   ],
