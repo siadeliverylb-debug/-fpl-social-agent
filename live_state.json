@@ -1507,7 +1507,8 @@
       "120:534:yellow_cards": 1,
       "112:464:yellow_cards": 1,
       "115:61:yellow_cards": 1,
-      "115:70:yellow_cards": 1
+      "115:70:yellow_cards": 1,
+      "113:290:goals_scored": 1
     },
     "last_goal": {
       "40:h": {
@@ -2153,10 +2154,10 @@
         "score": "0-2"
       },
       "113:a": {
-        "player": "Thomas",
+        "player": "Slater",
         "team": "HUL",
         "assisted_by": null,
-        "score": "0-2"
+        "score": "0-3"
       }
     },
     "posted_score": {
@@ -2506,7 +2507,7 @@
       ],
       "113": [
         0,
-        2
+        3
       ],
       "115": [
         1,
@@ -3302,7 +3303,8 @@
       "112:600": true,
       "115:74": true,
       "113:595": true,
-      "115:266": true
+      "115:266": true,
+      "120:550": true
     },
     "subs_baselined": {
       "31": true,
@@ -4223,11 +4225,6 @@
         "value": 1,
         "since": "2026-11-29T15:18:20.887920+00:00",
         "minute": 49
-      },
-      "113:290:goals_scored": {
-        "value": 1,
-        "since": "2026-11-29T15:46:44.252928+00:00",
-        "minute": 80
       },
       "113:295:assists": {
         "value": 1,
@@ -8154,6 +8151,22 @@
       "image_path": "assets/generated/live_goal_120_515_2.png",
       "caption": "\u26bd GOAL! 68' Maddison (TOT)! SUN 0-2 TOT.\n\nWho's benefiting from that in FPL? #FPL #FPLFamily #PremierLeague #FantasyPremierLeague #TOT\n\nFollow for the next one.",
       "queued_at": "2026-11-29T15:40:29.826152+00:00"
+    },
+    {
+      "key": "goal:113:290:1",
+      "story": {
+        "type": "goal",
+        "key": "goal:113:290:1",
+        "player": "Slater",
+        "team": "HUL",
+        "home": "CRY",
+        "away": "HUL",
+        "minute": 80,
+        "score": "0-3"
+      },
+      "image_path": "assets/generated/live_goal_113_290_1.png",
+      "caption": "\u26bd GOAL! 80' Slater (HUL)! CRY 0-3 HUL.\n\nNailed on captain material? #FPL #PremierLeague #FPLTwitter #FantasyFootball #HUL\n\nTurn on notifications to catch these as they land.",
+      "queued_at": "2026-11-29T15:50:13.283358+00:00"
     }
   ]
 }
