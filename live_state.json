@@ -8053,22 +8053,6 @@
   ],
   "live_queue": [
     {
-      "key": "goal:120:515:1",
-      "story": {
-        "type": "goal",
-        "key": "goal:120:515:1",
-        "player": "Maddison",
-        "team": "TOT",
-        "home": "SUN",
-        "away": "TOT",
-        "minute": 35,
-        "score": "0-1"
-      },
-      "image_path": "assets/generated/live_goal_120_515_1.png",
-      "caption": "\u26bd GOAL! 35' Maddison (TOT)! SUN 0-1 TOT.\n\nNailed on captain material? #FPL #FantasyFootball #PremierLeague #FPLFamily #TOT\n\nFollow @fantasycoachai so you don't miss the next update.",
-      "queued_at": "2026-11-29T14:45:21.567776+00:00"
-    },
-    {
       "key": "goalupdate:assist:120:502:1",
       "story": {
         "type": "goal_update",
