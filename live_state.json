@@ -8053,23 +8053,6 @@
   ],
   "live_queue": [
     {
-      "key": "goal:115:271:1",
-      "story": {
-        "type": "goal",
-        "key": "goal:115:271:1",
-        "player": "Muniz",
-        "team": "FUL",
-        "home": "FUL",
-        "away": "BOU",
-        "minute": 28,
-        "score": "1-1",
-        "assisted_by": "King"
-      },
-      "image_path": "assets/generated/live_goal_115_271_1.png",
-      "caption": "\u26bd GOAL! 28' Muniz (FUL)! Assisted by King. FUL 1-1 BOU.\n\nBig green arrow incoming for whoever owns him. #FPL #FPLTwitter #PremierLeague #FPLTips #FUL\n\nIs your team any good? Free AI rating: fantasycoach.org/rate-my-team",
-      "queued_at": "2026-11-29T14:39:08.167893+00:00"
-    },
-    {
       "key": "goal:120:515:1",
       "story": {
         "type": "goal",
