@@ -1485,7 +1485,9 @@
       "115:73:yellow_cards": 1,
       "115:271:goals_scored": 1,
       "115:268:assists": 1,
-      "113:638:yellow_cards": 1
+      "113:638:yellow_cards": 1,
+      "115:580:yellow_cards": 1,
+      "120:515:goals_scored": 1
     },
     "last_goal": {
       "40:h": {
@@ -2123,6 +2125,12 @@
         "team": "FUL",
         "assisted_by": "King",
         "score": "1-1"
+      },
+      "120:a": {
+        "player": "Maddison",
+        "team": "TOT",
+        "assisted_by": null,
+        "score": "0-1"
       }
     },
     "posted_score": {
@@ -2480,7 +2488,7 @@
       ],
       "120": [
         0,
-        0
+        1
       ],
       "111": [
         0,
@@ -4143,11 +4151,6 @@
         "value": 1,
         "since": "2026-10-31T15:13:58.265597+00:00",
         "minute": 11
-      },
-      "120:515:goals_scored": {
-        "value": 1,
-        "since": "2026-11-29T14:41:54.358558+00:00",
-        "minute": 35
       },
       "120:502:assists": {
         "value": 1,
@@ -8058,6 +8061,22 @@
       "image_path": "assets/generated/live_goal_115_271_1.png",
       "caption": "\u26bd GOAL! 28' Muniz (FUL)! Assisted by King. FUL 1-1 BOU.\n\nBig green arrow incoming for whoever owns him. #FPL #FPLTwitter #PremierLeague #FPLTips #FUL\n\nIs your team any good? Free AI rating: fantasycoach.org/rate-my-team",
       "queued_at": "2026-11-29T14:39:08.167893+00:00"
+    },
+    {
+      "key": "goal:120:515:1",
+      "story": {
+        "type": "goal",
+        "key": "goal:120:515:1",
+        "player": "Maddison",
+        "team": "TOT",
+        "home": "SUN",
+        "away": "TOT",
+        "minute": 35,
+        "score": "0-1"
+      },
+      "image_path": "assets/generated/live_goal_120_515_1.png",
+      "caption": "\u26bd GOAL! 35' Maddison (TOT)! SUN 0-1 TOT.\n\nNailed on captain material? #FPL #FantasyFootball #PremierLeague #FPLFamily #TOT\n\nFollow @fantasycoachai so you don't miss the next update.",
+      "queued_at": "2026-11-29T14:45:21.567776+00:00"
     }
   ]
 }
