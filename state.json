@@ -2111,7 +2111,7 @@
       "team": "CRY",
       "now_cost": 43,
       "status": "i",
-      "news": "Calf injury - Expected back 2 Dec",
+      "news": "Calf injury - Expected back 5 Dec",
       "news_added": "2026-09-21T13:30:09.030724Z"
     },
     "588": {
@@ -4142,9 +4142,9 @@
       "web_name": "Mazraoui",
       "team": "MUN",
       "now_cost": 43,
-      "status": "a",
-      "news": "",
-      "news_added": "2026-10-04T21:30:08.533022Z"
+      "status": "d",
+      "news": "Illness - 50% chance of playing",
+      "news_added": "2026-11-30T16:30:06.615649Z"
     },
     "423": {
       "web_name": "Shaw",
@@ -5198,9 +5198,9 @@
       "web_name": "Alderete",
       "team": "SUN",
       "now_cost": 48,
-      "status": "a",
-      "news": "",
-      "news_added": "2026-11-27T09:30:06.176281Z"
+      "status": "d",
+      "news": "Illness - 75% chance of playing",
+      "news_added": "2026-11-30T18:00:06.452930Z"
     },
     "536": {
       "web_name": "Reinildo",
@@ -5254,8 +5254,8 @@
       "web_name": "E.Le F\u00e9e",
       "team": "SUN",
       "now_cost": 57,
-      "status": "d",
-      "news": "Knee injury - 25% chance of playing",
+      "status": "i",
+      "news": "Knee injury - Expected back 13 Dec",
       "news_added": "2026-11-29T17:00:06.022267Z"
     },
     "543": {
@@ -5403,7 +5403,7 @@
       "news_added": null
     }
   },
-  "last_snapshot_at": "2026-11-30T09:13:01.005235+00:00",
+  "last_snapshot_at": "2026-11-30T22:45:30.402994+00:00",
   "recapped_events": [
     1,
     2,
@@ -5417,7 +5417,37 @@
     10,
     11
   ],
-  "pending": [],
+  "pending": [
+    {
+      "key": "deadline:13:24h",
+      "story": {
+        "type": "deadline_reminder",
+        "key": "deadline:13:24h",
+        "gw": 13,
+        "bucket": "24h",
+        "hours_until": 19.7
+      },
+      "image_path": "assets/generated/deadline_13_24h.png",
+      "caption": "\u23f0 GW13 deadline in 24h! Transfers, captain, chip calls -- lock it in NOW.\n\n#FPL #FantasyFootball #FPLTips #FantasyPremierLeague\n\nFree AI advice for your own squad: fantasycoach.org",
+      "created_at": "2026-11-30T22:45:30.460741+00:00",
+      "auto": true
+    },
+    {
+      "key": "recap:12",
+      "story": {
+        "type": "gw_recap",
+        "key": "recap:12",
+        "gw": 12,
+        "most_captained": "Haaland",
+        "highest_score": 115,
+        "most_selected": "Haaland"
+      },
+      "image_path": "assets/generated/recap_12.png",
+      "caption": "\ud83d\udd25 GW12 is in the books. Top score: 115 pts. Most captained: Haaland.\n\nGutted or buzzing with your GW? #FPL #FantasyPremierLeague #FPLCommunity #FPLTips\n\nFollow for the next one.",
+      "created_at": "2026-11-30T22:45:30.507292+00:00",
+      "auto": true
+    }
+  ],
   "handled_keys": [
     "status:269:2026-09-14T11:30:07.403957Z",
     "recap:3",
