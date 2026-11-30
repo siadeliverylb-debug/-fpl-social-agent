@@ -103,7 +103,7 @@
       "team": "ARS",
       "now_cost": 75,
       "status": "d",
-      "news": "Unspecified injury - 75% chance of playing",
+      "news": "Leg injury - 75% chance of playing",
       "news_added": "2026-11-29T16:30:05.064448Z"
     },
     "14": {
@@ -453,7 +453,7 @@
     "596": {
       "web_name": "Ruggeri",
       "team": "AVL",
-      "now_cost": 44,
+      "now_cost": 43,
       "status": "i",
       "news": "Hamstring injury - Expected back 2 Jan",
       "news_added": "2026-10-10T18:00:10.750593Z"
@@ -709,7 +709,7 @@
     "79": {
       "web_name": "Evanilson",
       "team": "BOU",
-      "now_cost": 66,
+      "now_cost": 67,
       "status": "a",
       "news": "",
       "news_added": null
@@ -1150,9 +1150,9 @@
       "web_name": "Wieffer",
       "team": "BHA",
       "now_cost": 48,
-      "status": "a",
-      "news": "",
-      "news_added": "2026-09-04T09:30:08.612904Z"
+      "status": "d",
+      "news": "Ankle injury - 75% chance of playing",
+      "news_added": "2026-11-29T18:30:05.336382Z"
     },
     "132": {
       "web_name": "Howell",
@@ -1190,8 +1190,8 @@
       "web_name": "Tzimas",
       "team": "BHA",
       "now_cost": 54,
-      "status": "i",
-      "news": "Knee injury - Unknown return date",
+      "status": "d",
+      "news": "Lack of match fitness - 25% chance of playing",
       "news_added": "2026-07-23T12:01:23.432796Z"
     },
     "138": {
@@ -1981,7 +1981,7 @@
     "212": {
       "web_name": "Hughes",
       "team": "CRY",
-      "now_cost": 43,
+      "now_cost": 42,
       "status": "a",
       "news": "",
       "news_added": null
@@ -2349,7 +2349,7 @@
     "649": {
       "web_name": "Maitland-Niles",
       "team": "EVE",
-      "now_cost": 45,
+      "now_cost": 44,
       "status": "a",
       "news": "",
       "news_added": null
@@ -2541,7 +2541,7 @@
     "580": {
       "web_name": "Charles",
       "team": "FUL",
-      "now_cost": 50,
+      "now_cost": 49,
       "status": "a",
       "news": "",
       "news_added": null
@@ -2662,9 +2662,9 @@
       "web_name": "Coyle",
       "team": "HUL",
       "now_cost": 40,
-      "status": "a",
-      "news": "",
-      "news_added": "2026-08-29T16:30:08.151841Z"
+      "status": "d",
+      "news": "Thigh injury - 75% chance of playing",
+      "news_added": "2026-11-29T22:30:05.487081Z"
     },
     "281": {
       "web_name": "Drameh",
@@ -2941,7 +2941,7 @@
     "259": {
       "web_name": "Diop",
       "team": "IPS",
-      "now_cost": 39,
+      "now_cost": 38,
       "status": "a",
       "news": "",
       "news_added": null
@@ -3693,7 +3693,7 @@
     "377": {
       "web_name": "Munoz",
       "team": "LIV",
-      "now_cost": 65,
+      "now_cost": 64,
       "status": "a",
       "news": "",
       "news_added": "2026-11-26T03:30:05.640103Z"
@@ -3893,7 +3893,7 @@
     "399": {
       "web_name": "Cherki",
       "team": "MCI",
-      "now_cost": 78,
+      "now_cost": 77,
       "status": "a",
       "news": "",
       "news_added": null
@@ -4181,7 +4181,7 @@
     "427": {
       "web_name": "Mbeumo",
       "team": "MUN",
-      "now_cost": 78,
+      "now_cost": 77,
       "status": "a",
       "news": "",
       "news_added": null
@@ -4277,7 +4277,7 @@
     "439": {
       "web_name": "\u0160e\u0161ko",
       "team": "MUN",
-      "now_cost": 69,
+      "now_cost": 68,
       "status": "i",
       "news": "Shin injury - Unknown return date",
       "news_added": "2026-09-20T19:30:08.505755Z"
@@ -4813,7 +4813,7 @@
     "112": {
       "web_name": "Van Hecke",
       "team": "TOT",
-      "now_cost": 52,
+      "now_cost": 53,
       "status": "a",
       "news": "",
       "news_added": "2026-09-30T16:00:09.552205Z"
@@ -5255,7 +5255,7 @@
       "team": "SUN",
       "now_cost": 57,
       "status": "d",
-      "news": "Knee injury - 75% chance of playing",
+      "news": "Knee injury - 25% chance of playing",
       "news_added": "2026-11-29T17:00:06.022267Z"
     },
     "543": {
@@ -5325,7 +5325,7 @@
     "551": {
       "web_name": "N.Angulo",
       "team": "SUN",
-      "now_cost": 50,
+      "now_cost": 49,
       "status": "a",
       "news": "",
       "news_added": null
@@ -5393,9 +5393,17 @@
       "status": "a",
       "news": "",
       "news_added": null
+    },
+    "675": {
+      "web_name": "Proctor",
+      "team": "SUN",
+      "now_cost": 45,
+      "status": "a",
+      "news": "",
+      "news_added": null
     }
   },
-  "last_snapshot_at": "2026-11-29T18:23:06.117132+00:00",
+  "last_snapshot_at": "2026-11-30T00:33:50.980522+00:00",
   "recapped_events": [
     1,
     2,
@@ -5537,6 +5545,27 @@
       "image_path": "assets/generated/injury_batch_6_8735bbc4424f.png",
       "caption": "\ud83d\udea8 INJURY UPDATES (6):\n\n\ud83d\udea8 Dunk (BHA) - doubtful: \"Unspecified injury - 75% chance of playing\"\n\ud83d\udea8 E.Le F\u00e9e (SUN) - doubtful: \"Knee injury - 75% chance of playing\"\n\ud83d\udea8 Fernandez-Pardo (NEW) - doubtful: \"Unspecified injury - 75% chance of playing\"\n\ud83d\udea8 Rice (ARS) - doubtful: \"Unspecified injury - 75% chance of playing\"\n\ud83d\udea8 Steur (NEW) - doubtful: \"Illness - 75% chance of playing\"\n\ud83d\udea8 Vuskovic (BHA) - doubtful: \"Ankle injury - 75% chance of playing\"\n\nRisk it, or play it safe this week? #FPL #FPLFamily #FantasyPremierLeague #PremierLeague\n\nFollow @fantasycoachai so you don't miss the next update.",
       "created_at": "2026-11-29T18:23:06.434659+00:00",
+      "auto": true
+    },
+    {
+      "key": "injury_batch:1:ba613d1fc0d9",
+      "story": {
+        "type": "injury_batch",
+        "key": "injury_batch:1:ba613d1fc0d9",
+        "injuries": [
+          {
+            "pid": "280",
+            "player": "Coyle",
+            "team": "HUL",
+            "status": "doubtful",
+            "news": "Thigh injury - 75% chance of playing",
+            "category": "injury"
+          }
+        ]
+      },
+      "image_path": "assets/generated/injury_batch_1_ba613d1fc0d9.png",
+      "caption": "\ud83d\udea8 INJURY UPDATES (1):\n\n\ud83d\udea8 Coyle (HUL) - doubtful: \"Thigh injury - 75% chance of playing\"\n\nDoes this wreck your GW plan? #FPL #FPLTips #FantasyFootball #PremierLeague\n\nRate your FPL team out of 10, free: fantasycoach.org/rate-my-team",
+      "created_at": "2026-11-30T00:33:51.036762+00:00",
       "auto": true
     }
   ],
