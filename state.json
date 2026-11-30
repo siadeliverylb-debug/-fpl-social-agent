@@ -5417,158 +5417,7 @@
     10,
     11
   ],
-  "pending": [
-    {
-      "key": "status:70:2026-11-29T16:30:05.093527Z",
-      "story": {
-        "type": "status_change",
-        "key": "status:70:2026-11-29T16:30:05.093527Z",
-        "pid": "70",
-        "player": "Kluivert",
-        "team": "BOU",
-        "status": "suspended",
-        "news": "Suspended until 5 Dec",
-        "category": "suspension"
-      },
-      "image_path": "assets/generated/status_70_2026-11-29T16_30_05.093527Z.png",
-      "caption": "\ud83d\udfe5 SUSPENDED: Kluivert (BOU) is suspended.\n\"Suspended until 5 Dec\"\n\nDoes this change your captaincy plans? #FPL #FPLTwitter #FantasyFootball #PremierLeague\n\nMore like this on the feed -- give us a follow.",
-      "created_at": "2026-11-29T18:23:06.190224+00:00",
-      "auto": true
-    },
-    {
-      "key": "status:114:2026-11-29T15:30:05.876023Z",
-      "story": {
-        "type": "status_change",
-        "key": "status:114:2026-11-29T15:30:05.876023Z",
-        "pid": "114",
-        "player": "Boscagli",
-        "team": "BHA",
-        "status": "suspended",
-        "news": "Suspended until 5 Dec",
-        "category": "suspension"
-      },
-      "image_path": "assets/generated/status_114_2026-11-29T15_30_05.876023Z.png",
-      "caption": "\ud83d\udfe5 SUSPENDED: Boscagli (BHA) is suspended.\n\"Suspended until 5 Dec\"\n\nWho's covering for him while he's out? #FPL #FantasyPremierLeague #FPLCommunity #FPLTwitter\n\nFollowing along? Hit follow so you don't miss what's next.",
-      "created_at": "2026-11-29T18:23:06.249205+00:00",
-      "auto": true
-    },
-    {
-      "key": "status:153:2026-11-29T16:30:05.229660Z",
-      "story": {
-        "type": "status_change",
-        "key": "status:153:2026-11-29T16:30:05.229660Z",
-        "pid": "153",
-        "player": "Disasi",
-        "team": "CRY",
-        "status": "not in squad",
-        "news": "Ineligible to face parent club - Expected back 5 Dec",
-        "category": "availability"
-      },
-      "image_path": "assets/generated/status_153_2026-11-29T16_30_05.229660Z.png",
-      "caption": "\u2139\ufe0f AVAILABILITY UPDATE: Disasi (CRY) is not in squad.\n\"Ineligible to face parent club - Expected back 5 Dec\"\n\nBench him or bank on a late fitness call? #FPL #FantasyPremierLeague #FantasyFootball #FPLTwitter\n\nFollowing along? Hit follow so you don't miss what's next.",
-      "created_at": "2026-11-29T18:23:06.311508+00:00",
-      "auto": true
-    },
-    {
-      "key": "status:541:2026-11-29T15:30:06.231871Z",
-      "story": {
-        "type": "status_change",
-        "key": "status:541:2026-11-29T15:30:06.231871Z",
-        "pid": "541",
-        "player": "Meunier",
-        "team": "SUN",
-        "status": "suspended",
-        "news": "Suspended until 20 Dec",
-        "category": "suspension"
-      },
-      "image_path": "assets/generated/status_541_2026-11-29T15_30_06.231871Z.png",
-      "caption": "\ud83d\udfe5 SUSPENDED: Meunier (SUN) is suspended.\n\"Suspended until 20 Dec\"\n\nCostly ban, or no big loss for his side? #FPL #FPLCommunity #FantasyPremierLeague #PremierLeague\n\nFollowing along? Hit follow so you don't miss what's next.",
-      "created_at": "2026-11-29T18:23:06.372486+00:00",
-      "auto": true
-    },
-    {
-      "key": "injury_batch:6:8735bbc4424f",
-      "story": {
-        "type": "injury_batch",
-        "key": "injury_batch:6:8735bbc4424f",
-        "injuries": [
-          {
-            "pid": "116",
-            "player": "Dunk",
-            "team": "BHA",
-            "status": "doubtful",
-            "news": "Unspecified injury - 75% chance of playing",
-            "category": "injury"
-          },
-          {
-            "pid": "542",
-            "player": "E.Le F\u00e9e",
-            "team": "SUN",
-            "status": "doubtful",
-            "news": "Knee injury - 75% chance of playing",
-            "category": "injury"
-          },
-          {
-            "pid": "634",
-            "player": "Fernandez-Pardo",
-            "team": "NEW",
-            "status": "doubtful",
-            "news": "Unspecified injury - 75% chance of playing",
-            "category": "injury"
-          },
-          {
-            "pid": "13",
-            "player": "Rice",
-            "team": "ARS",
-            "status": "doubtful",
-            "news": "Unspecified injury - 75% chance of playing",
-            "category": "injury"
-          },
-          {
-            "pid": "462",
-            "player": "Steur",
-            "team": "NEW",
-            "status": "doubtful",
-            "news": "Illness - 75% chance of playing",
-            "category": "injury"
-          },
-          {
-            "pid": "504",
-            "player": "Vuskovic",
-            "team": "BHA",
-            "status": "doubtful",
-            "news": "Ankle injury - 75% chance of playing",
-            "category": "injury"
-          }
-        ]
-      },
-      "image_path": "assets/generated/injury_batch_6_8735bbc4424f.png",
-      "caption": "\ud83d\udea8 INJURY UPDATES (6):\n\n\ud83d\udea8 Dunk (BHA) - doubtful: \"Unspecified injury - 75% chance of playing\"\n\ud83d\udea8 E.Le F\u00e9e (SUN) - doubtful: \"Knee injury - 75% chance of playing\"\n\ud83d\udea8 Fernandez-Pardo (NEW) - doubtful: \"Unspecified injury - 75% chance of playing\"\n\ud83d\udea8 Rice (ARS) - doubtful: \"Unspecified injury - 75% chance of playing\"\n\ud83d\udea8 Steur (NEW) - doubtful: \"Illness - 75% chance of playing\"\n\ud83d\udea8 Vuskovic (BHA) - doubtful: \"Ankle injury - 75% chance of playing\"\n\nRisk it, or play it safe this week? #FPL #FPLFamily #FantasyPremierLeague #PremierLeague\n\nFollow @fantasycoachai so you don't miss the next update.",
-      "created_at": "2026-11-29T18:23:06.434659+00:00",
-      "auto": true
-    },
-    {
-      "key": "injury_batch:1:ba613d1fc0d9",
-      "story": {
-        "type": "injury_batch",
-        "key": "injury_batch:1:ba613d1fc0d9",
-        "injuries": [
-          {
-            "pid": "280",
-            "player": "Coyle",
-            "team": "HUL",
-            "status": "doubtful",
-            "news": "Thigh injury - 75% chance of playing",
-            "category": "injury"
-          }
-        ]
-      },
-      "image_path": "assets/generated/injury_batch_1_ba613d1fc0d9.png",
-      "caption": "\ud83d\udea8 INJURY UPDATES (1):\n\n\ud83d\udea8 Coyle (HUL) - doubtful: \"Thigh injury - 75% chance of playing\"\n\nDoes this wreck your GW plan? #FPL #FPLTips #FantasyFootball #PremierLeague\n\nRate your FPL team out of 10, free: fantasycoach.org/rate-my-team",
-      "created_at": "2026-11-30T00:33:51.036762+00:00",
-      "auto": true
-    }
-  ],
+  "pending": [],
   "handled_keys": [
     "status:269:2026-09-14T11:30:07.403957Z",
     "recap:3",
@@ -5848,7 +5697,13 @@
     "status:330:2026-11-28T16:30:05.673310Z",
     "injury_batch:1:17503a6b2326",
     "status:418:2026-11-28T21:00:05.849057Z",
-    "injury_batch:2:7d1a0e8ae174"
+    "injury_batch:2:7d1a0e8ae174",
+    "status:70:2026-11-29T16:30:05.093527Z",
+    "status:114:2026-11-29T15:30:05.876023Z",
+    "status:153:2026-11-29T16:30:05.229660Z",
+    "status:541:2026-11-29T15:30:06.231871Z",
+    "injury_batch:6:8735bbc4424f",
+    "injury_batch:1:ba613d1fc0d9"
   ],
   "post_log": [
     {
