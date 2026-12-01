@@ -61,7 +61,7 @@
     "8": {
       "web_name": "Calafiori",
       "team": "ARS",
-      "now_cost": 59,
+      "now_cost": 58,
       "status": "a",
       "news": "",
       "news_added": "2026-10-24T18:30:08.735545Z"
@@ -621,7 +621,7 @@
     "68": {
       "web_name": "Tavernier",
       "team": "BOU",
-      "now_cost": 68,
+      "now_cost": 69,
       "status": "a",
       "news": "",
       "news_added": null
@@ -1038,8 +1038,8 @@
       "web_name": "Dunk",
       "team": "BHA",
       "now_cost": 45,
-      "status": "d",
-      "news": "Unspecified injury - 75% chance of playing",
+      "status": "i",
+      "news": "Unspecified injury - Unknown return date",
       "news_added": "2026-11-29T14:30:05.705898Z"
     },
     "117": {
@@ -1119,7 +1119,7 @@
       "team": "BHA",
       "now_cost": 54,
       "status": "d",
-      "news": "Ankle injury - 75% chance of playing",
+      "news": "Ankle injury - 50% chance of playing",
       "news_added": "2026-11-27T16:00:05.751888Z"
     },
     "127": {
@@ -1197,7 +1197,7 @@
     "138": {
       "web_name": "Kostoulas",
       "team": "BHA",
-      "now_cost": 57,
+      "now_cost": 56,
       "status": "a",
       "news": "",
       "news_added": null
@@ -1301,7 +1301,7 @@
     "40": {
       "web_name": "Rogers",
       "team": "CHE",
-      "now_cost": 83,
+      "now_cost": 82,
       "status": "a",
       "news": "",
       "news_added": null
@@ -1413,7 +1413,7 @@
     "152": {
       "web_name": "Palestra",
       "team": "CHE",
-      "now_cost": 53,
+      "now_cost": 52,
       "status": "a",
       "news": "",
       "news_added": "2026-08-24T18:30:07.421239Z"
@@ -2781,7 +2781,7 @@
     "295": {
       "web_name": "McBurnie",
       "team": "HUL",
-      "now_cost": 55,
+      "now_cost": 56,
       "status": "a",
       "news": "",
       "news_added": null
@@ -2973,7 +2973,7 @@
     "302": {
       "web_name": "Button",
       "team": "IPS",
-      "now_cost": 40,
+      "now_cost": 39,
       "status": "a",
       "news": "",
       "news_added": null
@@ -2981,7 +2981,7 @@
     "303": {
       "web_name": "Kipr\u00e9",
       "team": "IPS",
-      "now_cost": 39,
+      "now_cost": 38,
       "status": "a",
       "news": "",
       "news_added": null
@@ -3573,7 +3573,7 @@
     "362": {
       "web_name": "Jacquet",
       "team": "LIV",
-      "now_cost": 51,
+      "now_cost": 52,
       "status": "a",
       "news": "",
       "news_added": "2026-10-06T00:30:10.323830Z"
@@ -3605,7 +3605,7 @@
     "366": {
       "web_name": "Wirtz",
       "team": "LIV",
-      "now_cost": 76,
+      "now_cost": 77,
       "status": "a",
       "news": "",
       "news_added": "2026-10-25T17:00:09.888666Z"
@@ -3709,7 +3709,7 @@
     "379": {
       "web_name": "Isak",
       "team": "LIV",
-      "now_cost": 94,
+      "now_cost": 95,
       "status": "a",
       "news": "",
       "news_added": "2026-09-27T10:30:09.051435Z"
@@ -4389,7 +4389,7 @@
     "453": {
       "web_name": "Barnes",
       "team": "NEW",
-      "now_cost": 60,
+      "now_cost": 61,
       "status": "a",
       "news": "",
       "news_added": null
@@ -5403,7 +5403,7 @@
       "news_added": null
     }
   },
-  "last_snapshot_at": "2026-11-30T22:45:30.402994+00:00",
+  "last_snapshot_at": "2026-12-01T11:19:41.958365+00:00",
   "recapped_events": [
     1,
     2,
