@@ -5417,37 +5417,7 @@
     10,
     11
   ],
-  "pending": [
-    {
-      "key": "deadline:13:24h",
-      "story": {
-        "type": "deadline_reminder",
-        "key": "deadline:13:24h",
-        "gw": 13,
-        "bucket": "24h",
-        "hours_until": 19.7
-      },
-      "image_path": "assets/generated/deadline_13_24h.png",
-      "caption": "\u23f0 GW13 deadline in 24h! Transfers, captain, chip calls -- lock it in NOW.\n\n#FPL #FantasyFootball #FPLTips #FantasyPremierLeague\n\nFree AI advice for your own squad: fantasycoach.org",
-      "created_at": "2026-11-30T22:45:30.460741+00:00",
-      "auto": true
-    },
-    {
-      "key": "recap:12",
-      "story": {
-        "type": "gw_recap",
-        "key": "recap:12",
-        "gw": 12,
-        "most_captained": "Haaland",
-        "highest_score": 115,
-        "most_selected": "Haaland"
-      },
-      "image_path": "assets/generated/recap_12.png",
-      "caption": "\ud83d\udd25 GW12 is in the books. Top score: 115 pts. Most captained: Haaland.\n\nGutted or buzzing with your GW? #FPL #FantasyPremierLeague #FPLCommunity #FPLTips\n\nFollow for the next one.",
-      "created_at": "2026-11-30T22:45:30.507292+00:00",
-      "auto": true
-    }
-  ],
+  "pending": [],
   "handled_keys": [
     "status:269:2026-09-14T11:30:07.403957Z",
     "recap:3",
@@ -5733,7 +5703,9 @@
     "status:153:2026-11-29T16:30:05.229660Z",
     "status:541:2026-11-29T15:30:06.231871Z",
     "injury_batch:6:8735bbc4424f",
-    "injury_batch:1:ba613d1fc0d9"
+    "injury_batch:1:ba613d1fc0d9",
+    "deadline:13:24h",
+    "recap:12"
   ],
   "post_log": [
     {
