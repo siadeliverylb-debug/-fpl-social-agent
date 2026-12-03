@@ -101,9 +101,9 @@
     "13": {
       "web_name": "Rice",
       "team": "ARS",
-      "now_cost": 75,
-      "status": "d",
-      "news": "Leg injury - 75% chance of playing",
+      "now_cost": 74,
+      "status": "a",
+      "news": "",
       "news_added": "2026-11-29T16:30:05.064448Z"
     },
     "14": {
@@ -397,7 +397,7 @@
     "53": {
       "web_name": "Manzambi",
       "team": "AVL",
-      "now_cost": 62,
+      "now_cost": 63,
       "status": "a",
       "news": "",
       "news_added": "2026-11-12T13:00:05.872260Z"
@@ -437,7 +437,7 @@
     "166": {
       "web_name": "N.Jackson",
       "team": "AVL",
-      "now_cost": 73,
+      "now_cost": 72,
       "status": "a",
       "news": "",
       "news_added": null
@@ -557,7 +557,7 @@
     "60": {
       "web_name": "Hill",
       "team": "BOU",
-      "now_cost": 57,
+      "now_cost": 58,
       "status": "a",
       "news": "",
       "news_added": null
@@ -638,8 +638,8 @@
       "web_name": "Kluivert",
       "team": "BOU",
       "now_cost": 59,
-      "status": "s",
-      "news": "Suspended until 5 Dec",
+      "status": "a",
+      "news": "",
       "news_added": "2026-11-29T16:30:05.093527Z"
     },
     "71": {
@@ -653,9 +653,9 @@
     "72": {
       "web_name": "Gannon-Doak",
       "team": "BOU",
-      "now_cost": 48,
-      "status": "d",
-      "news": "Illness - 75% chance of playing",
+      "now_cost": 47,
+      "status": "a",
+      "news": "",
       "news_added": "2026-11-27T15:30:06.231137Z"
     },
     "73": {
@@ -783,7 +783,7 @@
       "team": "BRE",
       "now_cost": 54,
       "status": "i",
-      "news": "Knee injury - Expected back 2 Dec",
+      "news": "Knee injury - Expected back 5 Dec",
       "news_added": "2026-11-16T19:00:05.204970Z"
     },
     "85": {
@@ -805,7 +805,7 @@
     "87": {
       "web_name": "Ajer",
       "team": "BRE",
-      "now_cost": 45,
+      "now_cost": 46,
       "status": "a",
       "news": "",
       "news_added": null
@@ -831,7 +831,7 @@
       "team": "BRE",
       "now_cost": 44,
       "status": "i",
-      "news": "Hamstring injury - Expected back 2 Dec",
+      "news": "Hamstring injury - Expected back 5 Dec",
       "news_added": "2026-11-17T11:00:05.107723Z"
     },
     "92": {
@@ -909,9 +909,9 @@
     "102": {
       "web_name": "Yarmoliuk",
       "team": "BRE",
-      "now_cost": 47,
-      "status": "d",
-      "news": "Knock - 75% chance of playing",
+      "now_cost": 46,
+      "status": "a",
+      "news": "",
       "news_added": "2026-11-28T21:00:05.558457Z"
     },
     "103": {
@@ -934,8 +934,8 @@
       "web_name": "Thiago",
       "team": "BRE",
       "now_cost": 77,
-      "status": "s",
-      "news": "Suspended until 5 Dec",
+      "status": "a",
+      "news": "",
       "news_added": "2026-11-08T14:30:09.097484Z"
     },
     "107": {
@@ -1022,8 +1022,8 @@
       "web_name": "Boscagli",
       "team": "BHA",
       "now_cost": 45,
-      "status": "s",
-      "news": "Suspended until 5 Dec",
+      "status": "a",
+      "news": "",
       "news_added": "2026-11-29T15:30:05.876023Z"
     },
     "115": {
@@ -1079,7 +1079,7 @@
       "team": "BHA",
       "now_cost": 59,
       "status": "i",
-      "news": "Hamstring injury - Expected back 2 Dec",
+      "news": "Hamstring injury - Expected back 5 Dec",
       "news_added": "2026-07-24T18:30:10.661894Z"
     },
     "122": {
@@ -1141,7 +1141,7 @@
     "129": {
       "web_name": "Ayari",
       "team": "BHA",
-      "now_cost": 55,
+      "now_cost": 54,
       "status": "a",
       "news": "",
       "news_added": "2026-08-30T18:00:07.935334Z"
@@ -1222,8 +1222,8 @@
       "web_name": "Vuskovic",
       "team": "BHA",
       "now_cost": 54,
-      "status": "d",
-      "news": "Ankle injury - 75% chance of playing",
+      "status": "a",
+      "news": "",
       "news_added": "2026-11-29T15:30:06.190202Z"
     },
     "594": {
@@ -1301,7 +1301,7 @@
     "40": {
       "web_name": "Rogers",
       "team": "CHE",
-      "now_cost": 82,
+      "now_cost": 81,
       "status": "a",
       "news": "",
       "news_added": null
@@ -1317,7 +1317,7 @@
     "136": {
       "web_name": "Welbeck",
       "team": "CHE",
-      "now_cost": 58,
+      "now_cost": 57,
       "status": "a",
       "news": "",
       "news_added": "2026-08-20T14:00:07.949090Z"
@@ -1421,7 +1421,7 @@
     "154": {
       "web_name": "Palmer",
       "team": "CHE",
-      "now_cost": 97,
+      "now_cost": 96,
       "status": "a",
       "news": "",
       "news_added": "2026-09-21T13:00:09.022726Z"
@@ -1429,7 +1429,7 @@
     "156": {
       "web_name": "Neto",
       "team": "CHE",
-      "now_cost": 66,
+      "now_cost": 65,
       "status": "a",
       "news": "",
       "news_added": null
@@ -1878,9 +1878,9 @@
       "web_name": "Guessand",
       "team": "CRY",
       "now_cost": 53,
-      "status": "a",
-      "news": "",
-      "news_added": null
+      "status": "n",
+      "news": "Ineligible to face parent club - Expected back 13 Dec",
+      "news_added": "2026-12-03T00:00:06.046204Z"
     },
     "153": {
       "web_name": "Disasi",
@@ -1959,7 +1959,7 @@
       "team": "CRY",
       "now_cost": 62,
       "status": "i",
-      "news": "Groin injury - Expected back 2 Dec",
+      "news": "Groin injury - Expected back 5 Dec",
       "news_added": "2026-10-27T10:30:09.385934Z"
     },
     "210": {
@@ -2362,6 +2362,14 @@
       "news": "",
       "news_added": null
     },
+    "676": {
+      "web_name": "G. Pickford",
+      "team": "EVE",
+      "now_cost": 40,
+      "status": "a",
+      "news": "",
+      "news_added": null
+    },
     "250": {
       "web_name": "Leno",
       "team": "FUL",
@@ -2463,7 +2471,7 @@
       "team": "FUL",
       "now_cost": 55,
       "status": "i",
-      "news": "Groin injury - Unknown return date",
+      "news": "Groin injury - Expected back 16 Jan",
       "news_added": "2026-11-28T23:00:06.007355Z"
     },
     "265": {
@@ -2782,9 +2790,9 @@
       "web_name": "McBurnie",
       "team": "HUL",
       "now_cost": 56,
-      "status": "a",
-      "news": "",
-      "news_added": null
+      "status": "s",
+      "news": "Suspended until 14 Dec",
+      "news_added": "2026-12-02T21:30:06.230465Z"
     },
     "296": {
       "web_name": "Akintola",
@@ -2989,7 +2997,7 @@
     "304": {
       "web_name": "O'Shea",
       "team": "IPS",
-      "now_cost": 40,
+      "now_cost": 39,
       "status": "a",
       "news": "",
       "news_added": null
@@ -3262,17 +3270,17 @@
       "web_name": "Bogle",
       "team": "LEE",
       "now_cost": 49,
-      "status": "s",
-      "news": "Suspended until 5 Dec",
+      "status": "a",
+      "news": "",
       "news_added": "2026-11-28T16:30:05.673310Z"
     },
     "331": {
       "web_name": "Gudmundsson",
       "team": "LEE",
       "now_cost": 45,
-      "status": "a",
-      "news": "",
-      "news_added": "2026-11-08T12:30:09.622622Z"
+      "status": "d",
+      "news": "Back injury - 75% chance of playing",
+      "news_added": "2026-12-02T19:30:06.084503Z"
     },
     "332": {
       "web_name": "Justin",
@@ -3525,7 +3533,7 @@
     "356": {
       "web_name": "Virgil",
       "team": "LIV",
-      "now_cost": 64,
+      "now_cost": 65,
       "status": "a",
       "news": "",
       "news_added": "2026-11-09T18:00:09.325472Z"
@@ -3605,7 +3613,7 @@
     "366": {
       "web_name": "Wirtz",
       "team": "LIV",
-      "now_cost": 77,
+      "now_cost": 78,
       "status": "a",
       "news": "",
       "news_added": "2026-10-25T17:00:09.888666Z"
@@ -3878,8 +3886,8 @@
       "web_name": "Semenyo",
       "team": "MCI",
       "now_cost": 81,
-      "status": "i",
-      "news": "Knee injury - Expected back 2 Dec",
+      "status": "a",
+      "news": "",
       "news_added": "2026-10-17T17:30:09.977110Z"
     },
     "398": {
@@ -3893,7 +3901,7 @@
     "399": {
       "web_name": "Cherki",
       "team": "MCI",
-      "now_cost": 77,
+      "now_cost": 76,
       "status": "a",
       "news": "",
       "news_added": null
@@ -3974,9 +3982,9 @@
       "web_name": "Anderson",
       "team": "MCI",
       "now_cost": 62,
-      "status": "a",
-      "news": "",
-      "news_added": "2026-08-23T17:00:07.952697Z"
+      "status": "d",
+      "news": "Hip injury - 75% chance of playing",
+      "news_added": "2026-12-02T21:30:06.372340Z"
     },
     "587": {
       "web_name": "Rulli",
@@ -3997,7 +4005,7 @@
     "621": {
       "web_name": "McAidoo",
       "team": "MCI",
-      "now_cost": 44,
+      "now_cost": 43,
       "status": "a",
       "news": "",
       "news_added": null
@@ -4110,8 +4118,8 @@
       "web_name": "Maguire",
       "team": "MUN",
       "now_cost": 45,
-      "status": "s",
-      "news": "Suspended until 5 Dec",
+      "status": "a",
+      "news": "",
       "news_added": "2026-11-28T21:00:05.849057Z"
     },
     "419": {
@@ -4389,7 +4397,7 @@
     "453": {
       "web_name": "Barnes",
       "team": "NEW",
-      "now_cost": 61,
+      "now_cost": 62,
       "status": "a",
       "news": "",
       "news_added": null
@@ -4445,7 +4453,7 @@
     "461": {
       "web_name": "Tour\u00e9",
       "team": "NEW",
-      "now_cost": 57,
+      "now_cost": 56,
       "status": "a",
       "news": "",
       "news_added": "2026-10-12T21:30:09.043536Z"
@@ -4574,9 +4582,9 @@
       "web_name": "Delap",
       "team": "NFO",
       "now_cost": 53,
-      "status": "a",
-      "news": "",
-      "news_added": null
+      "status": "s",
+      "news": "Suspended until 13 Dec",
+      "news_added": "2026-12-02T21:00:06.141878Z"
     },
     "201": {
       "web_name": "Mu\u00f1oz",
@@ -4622,9 +4630,9 @@
       "web_name": "Milenkovi\u0107",
       "team": "NFO",
       "now_cost": 54,
-      "status": "a",
-      "news": "",
-      "news_added": "2026-09-12T14:00:09.705107Z"
+      "status": "d",
+      "news": "Illness - 75% chance of playing",
+      "news_added": "2026-12-02T19:30:06.130822Z"
     },
     "472": {
       "web_name": "Murillo",
@@ -4734,9 +4742,9 @@
       "web_name": "McAtee",
       "team": "NFO",
       "now_cost": 55,
-      "status": "a",
-      "news": "",
-      "news_added": null
+      "status": "d",
+      "news": "Hamstring injury - 75% chance of playing",
+      "news_added": "2026-12-02T20:00:06.129898Z"
     },
     "487": {
       "web_name": "Dominguez",
@@ -5182,9 +5190,9 @@
       "web_name": "Mukiele",
       "team": "SUN",
       "now_cost": 53,
-      "status": "a",
-      "news": "",
-      "news_added": "2026-10-29T18:30:09.458031Z"
+      "status": "d",
+      "news": "Leg injury - 75% chance of playing",
+      "news_added": "2026-12-02T21:30:06.432169Z"
     },
     "534": {
       "web_name": "Hume",
@@ -5401,9 +5409,17 @@
       "status": "a",
       "news": "",
       "news_added": null
+    },
+    "677": {
+      "web_name": "Jones",
+      "team": "SUN",
+      "now_cost": 40,
+      "status": "a",
+      "news": "",
+      "news_added": null
     }
   },
-  "last_snapshot_at": "2026-12-02T09:12:41.650525+00:00",
+  "last_snapshot_at": "2026-12-03T11:49:23.525355+00:00",
   "recapped_events": [
     1,
     2,
@@ -5417,7 +5433,61 @@
     10,
     11
   ],
-  "pending": [],
+  "pending": [
+    {
+      "key": "form_hot:5:34212b0dbf42",
+      "story": {
+        "type": "form_hot",
+        "key": "form_hot:5:34212b0dbf42",
+        "players": [
+          {
+            "name": "Wirtz",
+            "team": "LIV",
+            "form": 11.0,
+            "total_points": 77,
+            "price_millions": 7.8,
+            "selected": 27.6
+          },
+          {
+            "name": "Barnes",
+            "team": "NEW",
+            "form": 8.2,
+            "total_points": 75,
+            "price_millions": 6.2,
+            "selected": 11.9
+          },
+          {
+            "name": "McBurnie",
+            "team": "HUL",
+            "form": 8.2,
+            "total_points": 69,
+            "price_millions": 5.6,
+            "selected": 3.4
+          },
+          {
+            "name": "Hill",
+            "team": "BOU",
+            "form": 7.5,
+            "total_points": 68,
+            "price_millions": 5.8,
+            "selected": 7.0
+          },
+          {
+            "name": "Gibbs-White",
+            "team": "NFO",
+            "form": 7.0,
+            "total_points": 62,
+            "price_millions": 7.9,
+            "selected": 12.1
+          }
+        ]
+      },
+      "image_path": "assets/generated/form_hot_5_34212b0dbf42.png",
+      "caption": "\ud83d\udd25 IN FORM: the players averaging the most points per game lately.\n\n1. Wirtz (LIV) - 11.0 pts/game, \u00a37.8m\n2. Barnes (NEW) - 8.2 pts/game, \u00a36.2m\n3. McBurnie (HUL) - 8.2 pts/game, \u00a35.6m\n4. Hill (BOU) - 7.5 pts/game, \u00a35.8m\n5. Gibbs-White (NFO) - 7.0 pts/game, \u00a37.9m\n\nTime to jump on one of them, or too late? #FPL #FPLTips #FantasyPremierLeague #FPLFamily\n\nFollowing along? Hit follow so you don't miss what's next.",
+      "created_at": "2026-12-03T11:49:23.584647+00:00",
+      "auto": true
+    }
+  ],
   "handled_keys": [
     "status:269:2026-09-14T11:30:07.403957Z",
     "recap:3",
@@ -7048,9 +7118,9 @@
     }
   ],
   "form_spotlight": {
-    "last_at": "2026-11-28T12:33:14.584548+00:00",
-    "next": "hot",
-    "day": "2026-11-28",
+    "last_at": "2026-12-03T11:49:23.524686+00:00",
+    "next": "cold",
+    "day": "2026-12-03",
     "count": 1,
     "last_picks": {
       "cold": [
@@ -7062,10 +7132,10 @@
       ],
       "hot": [
         "Wirtz",
-        "Barry",
+        "Barnes",
         "McBurnie",
-        "Van Hecke",
-        "Evanilson"
+        "Hill",
+        "Gibbs-White"
       ]
     }
   }
