@@ -151,7 +151,7 @@
       "team": "ARS",
       "now_cost": 52,
       "status": "i",
-      "news": "Hamstring injury - Unknown return date",
+      "news": "Hamstring injury - Expected back 13 Dec",
       "news_added": "2026-11-16T19:00:05.154377Z"
     },
     "20": {
@@ -455,7 +455,7 @@
       "team": "AVL",
       "now_cost": 43,
       "status": "i",
-      "news": "Hamstring injury - Expected back 2 Jan",
+      "news": "Hamstring injury - Expected back 13 Dec",
       "news_added": "2026-10-10T18:00:10.750593Z"
     },
     "597": {
@@ -1079,7 +1079,7 @@
       "team": "BHA",
       "now_cost": 59,
       "status": "i",
-      "news": "Hamstring injury - Expected back 5 Dec",
+      "news": "Hamstring injury - Unknown return date",
       "news_added": "2026-07-24T18:30:10.661894Z"
     },
     "122": {
@@ -1150,8 +1150,8 @@
       "web_name": "Wieffer",
       "team": "BHA",
       "now_cost": 48,
-      "status": "d",
-      "news": "Ankle injury - 75% chance of playing",
+      "status": "a",
+      "news": "",
       "news_added": "2026-11-29T18:30:05.336382Z"
     },
     "132": {
@@ -1446,8 +1446,8 @@
       "web_name": "Gittens",
       "team": "CHE",
       "now_cost": 58,
-      "status": "i",
-      "news": "Ankle injury - Unknown return date",
+      "status": "a",
+      "news": "",
       "news_added": "2026-09-26T05:30:09.245832Z"
     },
     "159": {
@@ -3030,9 +3030,9 @@
       "web_name": "Furlong",
       "team": "IPS",
       "now_cost": 39,
-      "status": "a",
-      "news": "",
-      "news_added": null
+      "status": "d",
+      "news": "Knee injury - 50% chance of playing",
+      "news_added": "2026-12-04T14:30:06.267186Z"
     },
     "309": {
       "web_name": "N\u00fa\u00f1ez",
@@ -3222,9 +3222,9 @@
       "web_name": "Palacios",
       "team": "IPS",
       "now_cost": 50,
-      "status": "a",
-      "news": "",
-      "news_added": null
+      "status": "i",
+      "news": "Hamstring injury - Unknown return date",
+      "news_added": "2026-12-04T14:30:06.538624Z"
     },
     "640": {
       "web_name": "Flemming",
@@ -3982,8 +3982,8 @@
       "web_name": "Anderson",
       "team": "MCI",
       "now_cost": 62,
-      "status": "d",
-      "news": "Hip injury - 75% chance of playing",
+      "status": "a",
+      "news": "",
       "news_added": "2026-12-02T21:30:06.372340Z"
     },
     "587": {
@@ -4151,7 +4151,7 @@
       "team": "MUN",
       "now_cost": 43,
       "status": "d",
-      "news": "Illness - 50% chance of playing",
+      "news": "Illness - 75% chance of playing",
       "news_added": "2026-11-30T16:30:06.615649Z"
     },
     "423": {
@@ -4534,8 +4534,8 @@
       "web_name": "Fernandez-Pardo",
       "team": "NEW",
       "now_cost": 58,
-      "status": "i",
-      "news": "Foot injury - Unknown return date",
+      "status": "d",
+      "news": "Foot injury - 75% chance of playing",
       "news_added": "2026-11-29T14:30:06.094566Z"
     },
     "659": {
@@ -4630,8 +4630,8 @@
       "web_name": "Milenkovi\u0107",
       "team": "NFO",
       "now_cost": 54,
-      "status": "d",
-      "news": "Illness - 75% chance of playing",
+      "status": "a",
+      "news": "",
       "news_added": "2026-12-02T19:30:06.130822Z"
     },
     "472": {
@@ -4742,8 +4742,8 @@
       "web_name": "McAtee",
       "team": "NFO",
       "now_cost": 55,
-      "status": "d",
-      "news": "Hamstring injury - 75% chance of playing",
+      "status": "i",
+      "news": "Hamstring injury - Expected back 2 Jan",
       "news_added": "2026-12-02T20:00:06.129898Z"
     },
     "487": {
@@ -5419,7 +5419,7 @@
       "news_added": null
     }
   },
-  "last_snapshot_at": "2026-12-04T07:27:24.683954+00:00",
+  "last_snapshot_at": "2026-12-04T16:13:39.284248+00:00",
   "recapped_events": [
     1,
     2,
@@ -5431,9 +5431,69 @@
     8,
     9,
     10,
-    11
+    11,
+    12
   ],
-  "pending": [],
+  "pending": [
+    {
+      "key": "injury_batch:2:572dd2536599",
+      "story": {
+        "type": "injury_batch",
+        "key": "injury_batch:2:572dd2536599",
+        "injuries": [
+          {
+            "pid": "308",
+            "player": "Furlong",
+            "team": "IPS",
+            "status": "doubtful",
+            "news": "Knee injury - 50% chance of playing",
+            "category": "injury"
+          },
+          {
+            "pid": "619",
+            "player": "Palacios",
+            "team": "IPS",
+            "status": "injured",
+            "news": "Hamstring injury - Unknown return date",
+            "category": "injury"
+          }
+        ]
+      },
+      "image_path": "assets/generated/injury_batch_2_572dd2536599.png",
+      "caption": "\ud83d\udea8 INJURY UPDATES (2):\n\n\ud83d\udea8 Furlong (IPS) - doubtful: \"Knee injury - 50% chance of playing\"\n\ud83d\udea8 Palacios (IPS) - injured: \"Hamstring injury - Unknown return date\"\n\nTime for a transfer, or riding it out? #FPL #FantasyPremierLeague #PremierLeague #FantasyFootball\n\nMore like this on the feed -- give us a follow.",
+      "created_at": "2026-12-04T16:13:39.331059+00:00",
+      "auto": true
+    },
+    {
+      "key": "deadline:14:24h",
+      "story": {
+        "type": "deadline_reminder",
+        "key": "deadline:14:24h",
+        "gw": 14,
+        "bucket": "24h",
+        "hours_until": 18.8
+      },
+      "image_path": "assets/generated/deadline_14_24h.png",
+      "caption": "\u23f0 GW14 deadline in 24h! Transfers, captain, chip calls -- lock it in NOW.\n\n#FPL #FPLTwitter #FPLTips #FantasyPremierLeague\n\nIs your team any good? Free AI rating: fantasycoach.org/rate-my-team",
+      "created_at": "2026-12-04T16:13:39.364933+00:00",
+      "auto": true
+    },
+    {
+      "key": "recap:13",
+      "story": {
+        "type": "gw_recap",
+        "key": "recap:13",
+        "gw": 13,
+        "most_captained": "Haaland",
+        "highest_score": 111,
+        "most_selected": "Haaland"
+      },
+      "image_path": "assets/generated/recap_13.png",
+      "caption": "\ud83d\udd25 GW13 is in the books. Top score: 111 pts. Most captained: Haaland.\n\nHow does your squad compare? #FPL #FPLTwitter #FPLFamily #FantasyPremierLeague\n\nRate your FPL team out of 10, free: fantasycoach.org/rate-my-team",
+      "created_at": "2026-12-04T16:13:39.401157+00:00",
+      "auto": true
+    }
+  ],
   "handled_keys": [
     "status:269:2026-09-14T11:30:07.403957Z",
     "recap:3",
