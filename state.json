@@ -5433,61 +5433,7 @@
     10,
     11
   ],
-  "pending": [
-    {
-      "key": "form_hot:5:34212b0dbf42",
-      "story": {
-        "type": "form_hot",
-        "key": "form_hot:5:34212b0dbf42",
-        "players": [
-          {
-            "name": "Wirtz",
-            "team": "LIV",
-            "form": 11.0,
-            "total_points": 77,
-            "price_millions": 7.8,
-            "selected": 27.6
-          },
-          {
-            "name": "Barnes",
-            "team": "NEW",
-            "form": 8.2,
-            "total_points": 75,
-            "price_millions": 6.2,
-            "selected": 11.9
-          },
-          {
-            "name": "McBurnie",
-            "team": "HUL",
-            "form": 8.2,
-            "total_points": 69,
-            "price_millions": 5.6,
-            "selected": 3.4
-          },
-          {
-            "name": "Hill",
-            "team": "BOU",
-            "form": 7.5,
-            "total_points": 68,
-            "price_millions": 5.8,
-            "selected": 7.0
-          },
-          {
-            "name": "Gibbs-White",
-            "team": "NFO",
-            "form": 7.0,
-            "total_points": 62,
-            "price_millions": 7.9,
-            "selected": 12.1
-          }
-        ]
-      },
-      "image_path": "assets/generated/form_hot_5_34212b0dbf42.png",
-      "caption": "\ud83d\udd25 IN FORM: the players averaging the most points per game lately.\n\n1. Wirtz (LIV) - 11.0 pts/game, \u00a37.8m\n2. Barnes (NEW) - 8.2 pts/game, \u00a36.2m\n3. McBurnie (HUL) - 8.2 pts/game, \u00a35.6m\n4. Hill (BOU) - 7.5 pts/game, \u00a35.8m\n5. Gibbs-White (NFO) - 7.0 pts/game, \u00a37.9m\n\nTime to jump on one of them, or too late? #FPL #FPLTips #FantasyPremierLeague #FPLFamily\n\nFollowing along? Hit follow so you don't miss what's next.",
-      "created_at": "2026-12-03T11:49:23.584647+00:00",
-      "auto": true
-    }
-  ],
+  "pending": [],
   "handled_keys": [
     "status:269:2026-09-14T11:30:07.403957Z",
     "recap:3",
@@ -5775,7 +5721,8 @@
     "injury_batch:6:8735bbc4424f",
     "injury_batch:1:ba613d1fc0d9",
     "deadline:13:24h",
-    "recap:12"
+    "recap:12",
+    "form_hot:5:34212b0dbf42"
   ],
   "post_log": [
     {
