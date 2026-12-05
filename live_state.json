@@ -8772,22 +8772,6 @@
   ],
   "live_queue": [
     {
-      "key": "goal:134:157:1",
-      "story": {
-        "type": "goal",
-        "key": "goal:134:157:1",
-        "player": "Est\u00eav\u00e3o",
-        "team": "CHE",
-        "home": "CHE",
-        "away": "LIV",
-        "minute": 87,
-        "score": "2-0"
-      },
-      "image_path": "assets/generated/live_goal_134_157_1.png",
-      "caption": "\u26bd GOAL! 87' Est\u00eav\u00e3o (CHE)! CHE 2-0 LIV.\n\nNailed on captain material? #FPL #FantasyPremierLeague #FPLTwitter #FPLFamily #CHE\n\nFollowing along? Hit follow so you don't miss what's next.",
-      "queued_at": "2026-12-05T14:23:10.179167+00:00"
-    },
-    {
       "key": "goalupdate:assist:134:159:1",
       "story": {
         "type": "goal_update",
