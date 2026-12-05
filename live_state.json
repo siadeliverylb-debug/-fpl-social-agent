@@ -1840,7 +1840,8 @@
       "136:260:yellow_cards": 1,
       "131:588:yellow_cards": 1,
       "137:428:goals_scored": 2,
-      "137:426:assists": 2
+      "137:426:assists": 2,
+      "131:36:yellow_cards": 1
     },
     "last_goal": {
       "40:h": {
@@ -4008,7 +4009,8 @@
       "137:416": true,
       "131:213": true,
       "136:303": true,
-      "132:285": true
+      "132:285": true,
+      "136:327": true
     },
     "subs_baselined": {
       "31": true,
