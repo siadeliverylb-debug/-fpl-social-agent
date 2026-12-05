@@ -8790,54 +8790,6 @@
   ],
   "live_queue": [
     {
-      "key": "kickoff:131",
-      "story": {
-        "type": "kickoff",
-        "key": "kickoff:131",
-        "home": "AVL",
-        "away": "CRY"
-      },
-      "image_path": "assets/generated/live_kickoff_131.png",
-      "caption": "\u26bd KICK-OFF: AVL vs CRY.\n\nLet's see what this one brings. #FPL #FantasyFootball #FPLTips #PremierLeague\n\nFollow for the next one.",
-      "queued_at": "2026-12-05T15:01:05.950036+00:00"
-    },
-    {
-      "key": "kickoff:132",
-      "story": {
-        "type": "kickoff",
-        "key": "kickoff:132",
-        "home": "BOU",
-        "away": "HUL"
-      },
-      "image_path": "assets/generated/live_kickoff_132.png",
-      "caption": "\u26bd KICK-OFF: BOU vs HUL.\n\nAny of your players out there? #FPL #FPLTwitter #PremierLeague #FPLCommunity\n\nFollowing along? Hit follow so you don't miss what's next.",
-      "queued_at": "2026-12-05T15:01:05.990284+00:00"
-    },
-    {
-      "key": "kickoff:136",
-      "story": {
-        "type": "kickoff",
-        "key": "kickoff:136",
-        "home": "LEE",
-        "away": "IPS"
-      },
-      "image_path": "assets/generated/live_kickoff_136.png",
-      "caption": "\u26bd KICK-OFF: LEE vs IPS.\n\nLet's see what this one brings. #FPL #FantasyFootball #FantasyPremierLeague #FPLCommunity\n\nAsk SIA, our free AI FPL coach, about your team: fantasycoach.org",
-      "queued_at": "2026-12-05T15:01:06.030581+00:00"
-    },
-    {
-      "key": "kickoff:137",
-      "story": {
-        "type": "kickoff",
-        "key": "kickoff:137",
-        "home": "MUN",
-        "away": "COV"
-      },
-      "image_path": "assets/generated/live_kickoff_137.png",
-      "caption": "\u26bd KICK-OFF: MUN vs COV.\n\nLet's see what this one brings. #FPL #FPLFamily #FantasyPremierLeague #PremierLeague\n\nMore like this on the feed -- give us a follow.",
-      "queued_at": "2026-12-05T15:01:06.071573+00:00"
-    },
-    {
       "key": "goal:136:346:1",
       "story": {
         "type": "goal",
