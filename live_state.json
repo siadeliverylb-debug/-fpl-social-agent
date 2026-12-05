@@ -1830,7 +1830,9 @@
       "131:647:yellow_cards": 1,
       "131:643:yellow_cards": 1,
       "132:286:goals_scored": 1,
-      "136:267:yellow_cards": 1
+      "136:267:yellow_cards": 1,
+      "136:571:goals_scored": 1,
+      "136:313:assists": 1
     },
     "last_goal": {
       "40:h": {
@@ -2612,6 +2614,12 @@
         "team": "HUL",
         "assisted_by": null,
         "score": "0-2"
+      },
+      "136:a": {
+        "player": "Florentino",
+        "team": "IPS",
+        "assisted_by": "Clarke",
+        "score": "1-1"
       }
     },
     "posted_score": {
@@ -3029,7 +3037,7 @@
       ],
       "136": [
         1,
-        0
+        1
       ],
       "137": [
         0,
@@ -3964,7 +3972,10 @@
       "136:313": true,
       "136:335": true,
       "136:562": true,
-      "131:241": true
+      "131:241": true,
+      "132:74": true,
+      "132:280": true,
+      "132:632": true
     },
     "subs_baselined": {
       "31": true,
@@ -4824,7 +4835,8 @@
       "132:69": true,
       "132:73": true,
       "132:589": true,
-      "132:617": true
+      "132:617": true,
+      "131:647": true
     },
     "bonus_posted": {
       "31": true,
@@ -4969,16 +4981,6 @@
         "value": 1,
         "since": "2026-12-05T15:31:03.069910+00:00",
         "minute": 29
-      },
-      "136:571:goals_scored": {
-        "value": 1,
-        "since": "2026-12-05T16:29:22.396182+00:00",
-        "minute": 68
-      },
-      "136:313:assists": {
-        "value": 1,
-        "since": "2026-12-05T16:29:22.396193+00:00",
-        "minute": 68
       }
     },
     "event_tracking": {
@@ -8883,6 +8885,23 @@
       "image_path": "assets/generated/live_goal_132_286_1.png",
       "caption": "\u26bd GOAL! 67' Belloumi (HUL)! BOU 0-2 HUL.\n\nNailed on captain material? #FPL #FPLFamily #FPLCommunity #PremierLeague #HUL\n\nFollow for the next one.",
       "queued_at": "2026-12-05T16:30:47.053070+00:00"
+    },
+    {
+      "key": "goal:136:571:1",
+      "story": {
+        "type": "goal",
+        "key": "goal:136:571:1",
+        "player": "Florentino",
+        "team": "IPS",
+        "home": "LEE",
+        "away": "IPS",
+        "minute": 68,
+        "score": "1-1",
+        "assisted_by": "Clarke"
+      },
+      "image_path": "assets/generated/live_goal_136_571_1.png",
+      "caption": "\u26bd GOAL! 68' Florentino (IPS)! Assisted by Clarke. LEE 1-1 IPS.\n\nBig green arrow incoming for whoever owns him. #FPL #FantasyPremierLeague #FPLCommunity #PremierLeague #IPS\n\nAsk SIA, our free AI FPL coach, about your team: fantasycoach.org",
+      "queued_at": "2026-12-05T16:32:53.315265+00:00"
     }
   ]
 }
