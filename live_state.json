@@ -1809,7 +1809,8 @@
       "134:170:yellow_cards": 1,
       "134:170:goals_scored": 1,
       "134:154:assists": 1,
-      "134:377:yellow_cards": 1
+      "134:377:yellow_cards": 1,
+      "134:157:goals_scored": 1
     },
     "last_goal": {
       "40:h": {
@@ -2569,10 +2570,10 @@
         "score": "1-1"
       },
       "134:h": {
-        "player": "Emegha",
+        "player": "Est\u00eav\u00e3o",
         "team": "CHE",
-        "assisted_by": "Palmer",
-        "score": "1-0"
+        "assisted_by": null,
+        "score": "2-0"
       }
     },
     "posted_score": {
@@ -2977,7 +2978,7 @@
         1
       ],
       "134": [
-        1,
+        2,
         0
       ],
       "131": [
@@ -4878,11 +4879,6 @@
         "value": 1,
         "since": "2026-11-29T15:18:20.887920+00:00",
         "minute": 49
-      },
-      "134:157:goals_scored": {
-        "value": 1,
-        "since": "2026-12-05T14:19:41.564047+00:00",
-        "minute": 87
       },
       "134:159:assists": {
         "value": 1,
@@ -8809,6 +8805,22 @@
       "image_path": "assets/generated/live_goalupdate_assist_134_154_1.png",
       "caption": "\ud83d\udcdd UPDATE (85'): Emegha's goal (CHE) was assisted by Palmer! CHE 1-0 LIV.\n\n#FPL #FantasyFootball #FantasyPremierLeague #FPLCommunity #CHE\n\nAsk SIA, our free AI FPL coach, about your team: fantasycoach.org",
       "queued_at": "2026-12-05T14:18:58.451293+00:00"
+    },
+    {
+      "key": "goal:134:157:1",
+      "story": {
+        "type": "goal",
+        "key": "goal:134:157:1",
+        "player": "Est\u00eav\u00e3o",
+        "team": "CHE",
+        "home": "CHE",
+        "away": "LIV",
+        "minute": 87,
+        "score": "2-0"
+      },
+      "image_path": "assets/generated/live_goal_134_157_1.png",
+      "caption": "\u26bd GOAL! 87' Est\u00eav\u00e3o (CHE)! CHE 2-0 LIV.\n\nNailed on captain material? #FPL #FantasyPremierLeague #FPLTwitter #FPLFamily #CHE\n\nFollowing along? Hit follow so you don't miss what's next.",
+      "queued_at": "2026-12-05T14:23:10.179167+00:00"
     }
   ]
 }
