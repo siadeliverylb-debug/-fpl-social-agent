@@ -8833,22 +8833,6 @@
   ],
   "live_queue": [
     {
-      "key": "goal:131:223:2",
-      "story": {
-        "type": "goal",
-        "key": "goal:131:223:2",
-        "player": "Mateta",
-        "team": "CRY",
-        "home": "AVL",
-        "away": "CRY",
-        "minute": 42,
-        "score": "0-3"
-      },
-      "image_path": "assets/generated/live_goal_131_223_2.png",
-      "caption": "\u26bd GOAL! 42' Mateta (CRY)! AVL 0-3 CRY.\n\nBig green arrow incoming for whoever owns him. #FPL #FPLCommunity #FPLFamily #FPLTips #CRY\n\nFollow for the next one.",
-      "queued_at": "2026-12-05T15:47:06.225592+00:00"
-    },
-    {
       "key": "goalupdate:assist:131:211:1",
       "story": {
         "type": "goal_update",
