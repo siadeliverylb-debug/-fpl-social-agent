@@ -8830,22 +8830,6 @@
   ],
   "live_queue": [
     {
-      "key": "goal:132:589:1",
-      "story": {
-        "type": "goal",
-        "key": "goal:132:589:1",
-        "player": "Gourna-Douath",
-        "team": "HUL",
-        "home": "BOU",
-        "away": "HUL",
-        "minute": 29,
-        "score": "0-1"
-      },
-      "image_path": "assets/generated/live_goal_132_589_1.png",
-      "caption": "\u26bd GOAL! 29' Gourna-Douath (HUL)! BOU 0-1 HUL.\n\nNailed on captain material? #FPL #FPLTips #FPLCommunity #FantasyPremierLeague #HUL\n\nFree AI advice for your own squad: fantasycoach.org",
-      "queued_at": "2026-12-05T15:33:50.053556+00:00"
-    },
-    {
       "key": "goal:131:211:1",
       "story": {
         "type": "goal",
