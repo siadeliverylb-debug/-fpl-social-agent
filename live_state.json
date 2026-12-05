@@ -1821,7 +1821,8 @@
       "132:589:goals_scored": 1,
       "131:211:goals_scored": 1,
       "131:211:yellow_cards": 1,
-      "131:647:assists": 1
+      "131:647:assists": 1,
+      "131:211:assists": 1
     },
     "last_goal": {
       "40:h": {
@@ -2595,7 +2596,7 @@
       "131:a": {
         "player": "Mateta",
         "team": "CRY",
-        "assisted_by": null,
+        "assisted_by": "Yeremy",
         "score": "0-3"
       },
       "132:a": {
@@ -4937,11 +4938,6 @@
         "value": 1,
         "since": "2026-12-05T15:31:03.069910+00:00",
         "minute": 29
-      },
-      "131:211:assists": {
-        "value": 1,
-        "since": "2026-12-05T15:44:20.007509+00:00",
-        "minute": 43
       }
     },
     "event_tracking": {
@@ -8895,6 +8891,23 @@
       "image_path": "assets/generated/live_goal_131_223_2.png",
       "caption": "\u26bd GOAL! 42' Mateta (CRY)! AVL 0-3 CRY.\n\nBig green arrow incoming for whoever owns him. #FPL #FPLCommunity #FPLFamily #FPLTips #CRY\n\nFollow for the next one.",
       "queued_at": "2026-12-05T15:47:06.225592+00:00"
+    },
+    {
+      "key": "goalupdate:assist:131:211:1",
+      "story": {
+        "type": "goal_update",
+        "key": "goalupdate:assist:131:211:1",
+        "player": "Mateta",
+        "team": "CRY",
+        "assisted_by": "Yeremy",
+        "home": "AVL",
+        "away": "CRY",
+        "score": "0-3",
+        "minute": 45
+      },
+      "image_path": "assets/generated/live_goalupdate_assist_131_211_1.png",
+      "caption": "\ud83d\udcdd UPDATE (45'): Mateta's goal (CRY) was assisted by Yeremy! AVL 0-3 CRY.\n\n#FPL #FPLCommunity #FantasyPremierLeague #FPLTips #CRY\n\nFollowing along? Hit follow so you don't miss what's next.",
+      "queued_at": "2026-12-05T15:47:48.878935+00:00"
     }
   ]
 }
