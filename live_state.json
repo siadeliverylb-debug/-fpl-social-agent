@@ -1813,7 +1813,7 @@
       "134:157:goals_scored": 1,
       "134:159:assists": 1,
       "136:592:yellow_cards": 1,
-      "136:346:goals_scored": 1,
+      "136:346:goals_scored": 2,
       "136:598:assists": 1,
       "132:589:yellow_cards": 1,
       "131:223:goals_scored": 2,
@@ -1841,7 +1841,8 @@
       "131:588:yellow_cards": 1,
       "137:428:goals_scored": 2,
       "137:426:assists": 2,
-      "131:36:yellow_cards": 1
+      "131:36:yellow_cards": 1,
+      "136:347:assists": 1
     },
     "last_goal": {
       "40:h": {
@@ -2609,8 +2610,8 @@
       "136:h": {
         "player": "Calvert-Lewin",
         "team": "LEE",
-        "assisted_by": "Elvedi",
-        "score": "1-0"
+        "assisted_by": "Nmecha",
+        "score": "2-1"
       },
       "131:a": {
         "player": "Mateta",
@@ -3057,7 +3058,7 @@
         2
       ],
       "136": [
-        1,
+        2,
         1
       ],
       "137": [
@@ -5040,16 +5041,6 @@
         "value": 1,
         "since": "2026-12-05T16:48:15.190230+00:00",
         "minute": 87
-      },
-      "136:346:goals_scored": {
-        "value": 2,
-        "since": "2026-12-05T16:51:46.496025+00:00",
-        "minute": 90
-      },
-      "136:347:assists": {
-        "value": 1,
-        "since": "2026-12-05T16:51:46.496038+00:00",
-        "minute": 90
       }
     },
     "event_tracking": {
@@ -9047,6 +9038,23 @@
       "image_path": "assets/generated/live_assist_137_426_2.png",
       "caption": "\ud83c\udfaf ASSIST! 10' B.Fernandes (MUN) with the assist! MUN 2-0 COV.\n\nUnderrated FPL pick, or expected? #FPL #FPLTips #PremierLeague #FantasyPremierLeague #MUN\n\nFollowing along? Hit follow so you don't miss what's next.",
       "queued_at": "2026-12-05T16:53:11.752937+00:00"
+    },
+    {
+      "key": "goal:136:346:2",
+      "story": {
+        "type": "goal",
+        "key": "goal:136:346:2",
+        "player": "Calvert-Lewin",
+        "team": "LEE",
+        "home": "LEE",
+        "away": "IPS",
+        "minute": 90,
+        "score": "2-1",
+        "assisted_by": "Nmecha"
+      },
+      "image_path": "assets/generated/live_goal_136_346_2.png",
+      "caption": "\u26bd GOAL! 90' Calvert-Lewin (LEE)! Assisted by Nmecha. LEE 2-1 IPS.\n\nNailed on captain material? #FPL #FPLTips #FPLTwitter #FPLFamily #LEE\n\nFollow @fantasycoachai so you don't miss the next update.",
+      "queued_at": "2026-12-05T16:55:17.766829+00:00"
     }
   ]
 }
