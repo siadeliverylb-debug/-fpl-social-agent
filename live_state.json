@@ -1812,7 +1812,8 @@
       "134:377:yellow_cards": 1,
       "134:157:goals_scored": 1,
       "134:159:assists": 1,
-      "136:592:yellow_cards": 1
+      "136:592:yellow_cards": 1,
+      "136:346:goals_scored": 1
     },
     "last_goal": {
       "40:h": {
@@ -2576,6 +2577,12 @@
         "team": "CHE",
         "assisted_by": "Caicedo",
         "score": "2-0"
+      },
+      "136:h": {
+        "player": "Calvert-Lewin",
+        "team": "LEE",
+        "assisted_by": null,
+        "score": "1-0"
       }
     },
     "posted_score": {
@@ -2992,7 +2999,7 @@
         0
       ],
       "136": [
-        0,
+        1,
         0
       ],
       "137": [
@@ -4883,11 +4890,6 @@
         "value": 1,
         "since": "2026-11-29T15:18:20.887920+00:00",
         "minute": 49
-      },
-      "136:346:goals_scored": {
-        "value": 1,
-        "since": "2026-12-05T15:05:58.045233+00:00",
-        "minute": 5
       },
       "136:598:assists": {
         "value": 1,
@@ -8829,6 +8831,22 @@
       "image_path": "assets/generated/live_kickoff_137.png",
       "caption": "\u26bd KICK-OFF: MUN vs COV.\n\nLet's see what this one brings. #FPL #FPLFamily #FantasyPremierLeague #PremierLeague\n\nMore like this on the feed -- give us a follow.",
       "queued_at": "2026-12-05T15:01:06.071573+00:00"
+    },
+    {
+      "key": "goal:136:346:1",
+      "story": {
+        "type": "goal",
+        "key": "goal:136:346:1",
+        "player": "Calvert-Lewin",
+        "team": "LEE",
+        "home": "LEE",
+        "away": "IPS",
+        "minute": 5,
+        "score": "1-0"
+      },
+      "image_path": "assets/generated/live_goal_136_346_1.png",
+      "caption": "\u26bd GOAL! 5' Calvert-Lewin (LEE)! LEE 1-0 IPS.\n\nBig green arrow incoming for whoever owns him. #FPL #FPLTwitter #FPLTips #PremierLeague #LEE\n\nTurn on notifications to catch these as they land.",
+      "queued_at": "2026-12-05T15:09:28.903471+00:00"
     }
   ]
 }
