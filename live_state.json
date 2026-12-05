@@ -407,11 +407,11 @@
       },
       "131": {
         "started": true,
-        "finished_provisional": false
+        "finished_provisional": true
       },
       "132": {
         "started": true,
-        "finished_provisional": false
+        "finished_provisional": true
       },
       "136": {
         "started": true,
@@ -1842,7 +1842,9 @@
       "137:428:goals_scored": 2,
       "137:426:assists": 2,
       "131:36:yellow_cards": 1,
-      "136:347:assists": 1
+      "136:347:assists": 1,
+      "131:631:goals_scored": 1,
+      "131:41:assists": 1
     },
     "last_goal": {
       "40:h": {
@@ -2632,10 +2634,10 @@
         "score": "1-1"
       },
       "131:h": {
-        "player": "Madjo",
+        "player": "Mbaye",
         "team": "AVL",
-        "assisted_by": "Mbaye",
-        "score": "2-3"
+        "assisted_by": "Buend\u00eda",
+        "score": "3-3"
       },
       "137:h": {
         "player": "Cunha",
@@ -3050,7 +3052,7 @@
         0
       ],
       "131": [
-        2,
+        3,
         3
       ],
       "132": [
@@ -4985,7 +4987,9 @@
       "129": true,
       "130": true,
       "134": true,
-      "136": true
+      "136": true,
+      "131": true,
+      "132": true
     },
     "goal_pending": {
       "44:204:goals_scored": {
@@ -5042,16 +5046,6 @@
         "value": 1,
         "since": "2026-12-05T16:48:15.190230+00:00",
         "minute": 87
-      },
-      "131:631:goals_scored": {
-        "value": 1,
-        "since": "2026-12-05T16:56:42.168840+00:00",
-        "minute": 90
-      },
-      "131:41:assists": {
-        "value": 1,
-        "since": "2026-12-05T16:56:42.168856+00:00",
-        "minute": 90
       }
     },
     "event_tracking": {
@@ -9095,6 +9089,109 @@
       "image_path": "assets/generated/live_bonus_136.png",
       "caption": "\ud83c\udf81 BONUS POINTS confirmed: LEE 2-1 IPS.\nCalvert-Lewin +3, Florentino +2, Elvedi +1.\n\n#FPL #FPLCommunity #FantasyFootball #PremierLeague #LEEvIPS\n\nFollow @fantasycoachai so you don't miss the next update.",
       "queued_at": "2026-12-05T16:56:42.331611+00:00"
+    },
+    {
+      "key": "goal:131:631:1",
+      "story": {
+        "type": "goal",
+        "key": "goal:131:631:1",
+        "player": "Mbaye",
+        "team": "AVL",
+        "home": "AVL",
+        "away": "CRY",
+        "minute": 90,
+        "score": "3-3",
+        "assisted_by": "Buend\u00eda"
+      },
+      "image_path": "assets/generated/live_goal_131_631_1.png",
+      "caption": "\u26bd GOAL! 90' Mbaye (AVL)! Assisted by Buend\u00eda. AVL 3-3 CRY.\n\nWho's benefiting from that in FPL? #FPL #PremierLeague #FPLCommunity #FantasyPremierLeague #AVL\n\nFollowing along? Hit follow so you don't miss what's next.",
+      "queued_at": "2026-12-05T16:57:24.943069+00:00"
+    },
+    {
+      "key": "fulltime:131",
+      "story": {
+        "type": "full_time",
+        "key": "fulltime:131",
+        "home": "AVL",
+        "away": "CRY",
+        "score": "3-3",
+        "minute": 90
+      },
+      "image_path": "assets/generated/live_fulltime_131.png",
+      "caption": "\ud83d\udccb FULL-TIME (90'): AVL 3-3 CRY.\n\nAny big returns from this one? #FPL #FPLTips #FantasyPremierLeague #FPLCommunity\n\nFree AI advice for your own squad: fantasycoach.org",
+      "queued_at": "2026-12-05T16:57:24.983091+00:00"
+    },
+    {
+      "key": "bonus:131",
+      "story": {
+        "type": "bonus_points",
+        "key": "bonus:131",
+        "home": "AVL",
+        "away": "CRY",
+        "score": "3-3",
+        "players": [
+          {
+            "name": "Mateta",
+            "points": 3
+          },
+          {
+            "name": "Yeremy",
+            "points": 2
+          },
+          {
+            "name": "Mbaye",
+            "points": 1
+          }
+        ]
+      },
+      "image_path": "assets/generated/live_bonus_131.png",
+      "caption": "\ud83c\udf81 BONUS POINTS confirmed: AVL 3-3 CRY.\nMateta +3, Yeremy +2, Mbaye +1.\n\n#FPL #FantasyPremierLeague #FPLTwitter #FPLCommunity #AVLvCRY\n\nFollow @fantasycoachai so you don't miss the next update.",
+      "queued_at": "2026-12-05T16:57:25.023506+00:00"
+    },
+    {
+      "key": "fulltime:132",
+      "story": {
+        "type": "full_time",
+        "key": "fulltime:132",
+        "home": "BOU",
+        "away": "HUL",
+        "score": "0-2",
+        "minute": 90
+      },
+      "image_path": "assets/generated/live_fulltime_132.png",
+      "caption": "\ud83d\udccb FULL-TIME (90'): BOU 0-2 HUL.\n\nBonus points still to be confirmed. #FPL #FPLTwitter #FPLCommunity #FPLFamily\n\nRate your FPL team out of 10, free: fantasycoach.org/rate-my-team",
+      "queued_at": "2026-12-05T16:57:25.064238+00:00"
+    },
+    {
+      "key": "bonus:132",
+      "story": {
+        "type": "bonus_points",
+        "key": "bonus:132",
+        "home": "BOU",
+        "away": "HUL",
+        "score": "0-2",
+        "players": [
+          {
+            "name": "Tzolakis",
+            "points": 3
+          },
+          {
+            "name": "Gourna-Douath",
+            "points": 2
+          },
+          {
+            "name": "Ajayi",
+            "points": 1
+          },
+          {
+            "name": "Belloumi",
+            "points": 1
+          }
+        ]
+      },
+      "image_path": "assets/generated/live_bonus_132.png",
+      "caption": "\ud83c\udf81 BONUS POINTS confirmed: BOU 0-2 HUL.\nTzolakis +3, Gourna-Douath +2, Ajayi +1, Belloumi +1.\n\n#FPL #FPLFamily #FantasyPremierLeague #FPLTips #BOUvHUL\n\nAsk SIA, our free AI FPL coach, about your team: fantasycoach.org",
+      "queued_at": "2026-12-05T16:57:25.105579+00:00"
     }
   ]
 }
