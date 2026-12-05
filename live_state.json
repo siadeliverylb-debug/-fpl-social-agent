@@ -1839,7 +1839,8 @@
       "131:631:assists": 1,
       "136:260:yellow_cards": 1,
       "131:588:yellow_cards": 1,
-      "137:428:goals_scored": 2
+      "137:428:goals_scored": 2,
+      "137:426:assists": 2
     },
     "last_goal": {
       "40:h": {
@@ -5027,11 +5028,6 @@
         "value": 1,
         "since": "2026-12-05T16:39:11.866612+00:00",
         "minute": 79
-      },
-      "137:426:assists": {
-        "value": 2,
-        "since": "2026-12-05T16:49:39.583084+00:00",
-        "minute": 10
       },
       "132:77:goals_scored": {
         "value": 1,
@@ -8942,23 +8938,6 @@
   ],
   "live_queue": [
     {
-      "key": "goal:136:571:1",
-      "story": {
-        "type": "goal",
-        "key": "goal:136:571:1",
-        "player": "Florentino",
-        "team": "IPS",
-        "home": "LEE",
-        "away": "IPS",
-        "minute": 68,
-        "score": "1-1",
-        "assisted_by": "Clarke"
-      },
-      "image_path": "assets/generated/live_goal_136_571_1.png",
-      "caption": "\u26bd GOAL! 68' Florentino (IPS)! Assisted by Clarke. LEE 1-1 IPS.\n\nBig green arrow incoming for whoever owns him. #FPL #FantasyPremierLeague #FPLCommunity #PremierLeague #IPS\n\nAsk SIA, our free AI FPL coach, about your team: fantasycoach.org",
-      "queued_at": "2026-12-05T16:32:53.315265+00:00"
-    },
-    {
       "key": "kickoff:137",
       "story": {
         "type": "kickoff",
@@ -9034,6 +9013,38 @@
       "image_path": "assets/generated/live_goal_137_428_2.png",
       "caption": "\u26bd GOAL! 9' Cunha (MUN)! MUN 2-0 COV.\n\nBig green arrow incoming for whoever owns him. #FPL #FantasyFootball #FPLTips #PremierLeague #MUN\n\nFree AI advice for your own squad: fantasycoach.org",
       "queued_at": "2026-12-05T16:52:29.184740+00:00"
+    },
+    {
+      "key": "assist:137:426:1",
+      "story": {
+        "type": "assist",
+        "key": "assist:137:426:1",
+        "player": "B.Fernandes",
+        "team": "MUN",
+        "home": "MUN",
+        "away": "COV",
+        "minute": 10,
+        "score": "2-0"
+      },
+      "image_path": "assets/generated/live_assist_137_426_1.png",
+      "caption": "\ud83c\udfaf ASSIST! 10' B.Fernandes (MUN) with the assist! MUN 2-0 COV.\n\nUnderrated FPL pick, or expected? #FPL #FPLFamily #FantasyPremierLeague #FPLTips #MUN\n\nTurn on notifications to catch these as they land.",
+      "queued_at": "2026-12-05T16:53:11.712164+00:00"
+    },
+    {
+      "key": "assist:137:426:2",
+      "story": {
+        "type": "assist",
+        "key": "assist:137:426:2",
+        "player": "B.Fernandes",
+        "team": "MUN",
+        "home": "MUN",
+        "away": "COV",
+        "minute": 10,
+        "score": "2-0"
+      },
+      "image_path": "assets/generated/live_assist_137_426_2.png",
+      "caption": "\ud83c\udfaf ASSIST! 10' B.Fernandes (MUN) with the assist! MUN 2-0 COV.\n\nUnderrated FPL pick, or expected? #FPL #FPLTips #PremierLeague #FantasyPremierLeague #MUN\n\nFollowing along? Hit follow so you don't miss what's next.",
+      "queued_at": "2026-12-05T16:53:11.752937+00:00"
     }
   ]
 }
