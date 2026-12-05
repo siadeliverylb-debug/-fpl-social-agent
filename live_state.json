@@ -1804,7 +1804,9 @@
       "134:358:defensive_contribution": 3,
       "134:368:defensive_contribution": 2,
       "134:379:defensive_contribution": 1,
-      "134:627:red_cards": 1
+      "134:627:red_cards": 1,
+      "134:28:yellow_cards": 1,
+      "134:170:yellow_cards": 1
     },
     "last_goal": {
       "40:h": {
