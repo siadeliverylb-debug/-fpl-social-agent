@@ -418,7 +418,7 @@
         "finished_provisional": false
       },
       "137": {
-        "started": false,
+        "started": true,
         "finished_provisional": false
       },
       "139": {
@@ -8907,6 +8907,18 @@
       "image_path": "assets/generated/live_goal_136_571_1.png",
       "caption": "\u26bd GOAL! 68' Florentino (IPS)! Assisted by Clarke. LEE 1-1 IPS.\n\nBig green arrow incoming for whoever owns him. #FPL #FantasyPremierLeague #FPLCommunity #PremierLeague #IPS\n\nAsk SIA, our free AI FPL coach, about your team: fantasycoach.org",
       "queued_at": "2026-12-05T16:32:53.315265+00:00"
+    },
+    {
+      "key": "kickoff:137",
+      "story": {
+        "type": "kickoff",
+        "key": "kickoff:137",
+        "home": "MUN",
+        "away": "COV"
+      },
+      "image_path": "assets/generated/live_kickoff_137.png",
+      "caption": "\u26bd KICK-OFF: MUN vs COV.\n\nLet's see what this one brings. #FPL #FPLTips #FantasyFootball #FPLFamily\n\nFollowing along? Hit follow so you don't miss what's next.",
+      "queued_at": "2026-12-05T16:35:41.883864+00:00"
     }
   ]
 }
