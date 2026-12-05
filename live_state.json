@@ -9050,22 +9050,6 @@
   ],
   "live_queue": [
     {
-      "key": "goal:133:106:1",
-      "story": {
-        "type": "goal",
-        "key": "goal:133:106:1",
-        "player": "Thiago",
-        "team": "BRE",
-        "home": "BRE",
-        "away": "MCI",
-        "minute": 88,
-        "score": "1-1"
-      },
-      "image_path": "assets/generated/live_goal_133_106_1.png",
-      "caption": "\u26bd GOAL! 88' Thiago (BRE)! BRE 1-1 MCI.\n\nWho's benefiting from that in FPL? #FPL #FPLCommunity #FPLFamily #FantasyPremierLeague #BRE\n\nTurn on notifications to catch these as they land.",
-      "queued_at": "2026-12-05T21:52:21.873901+00:00"
-    },
-    {
       "key": "fulltime:133",
       "story": {
         "type": "full_time",
