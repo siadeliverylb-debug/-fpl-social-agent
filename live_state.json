@@ -8936,22 +8936,6 @@
   ],
   "live_queue": [
     {
-      "key": "goal:131:52:1",
-      "story": {
-        "type": "goal",
-        "key": "goal:131:52:1",
-        "player": "Alysson",
-        "team": "AVL",
-        "home": "AVL",
-        "away": "CRY",
-        "minute": 79,
-        "score": "1-3"
-      },
-      "image_path": "assets/generated/live_goal_131_52_1.png",
-      "caption": "\u26bd GOAL! 79' Alysson (AVL)! AVL 1-3 CRY.\n\nBig green arrow incoming for whoever owns him. #FPL #FPLCommunity #FantasyFootball #FantasyPremierLeague #AVL\n\nAsk SIA, our free AI FPL coach, about your team: fantasycoach.org",
-      "queued_at": "2026-12-05T16:42:40.743627+00:00"
-    },
-    {
       "key": "goal:131:582:1",
       "story": {
         "type": "goal",
