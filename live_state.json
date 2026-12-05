@@ -8834,22 +8834,6 @@
   ],
   "live_queue": [
     {
-      "key": "goal:131:223:1",
-      "story": {
-        "type": "goal",
-        "key": "goal:131:223:1",
-        "player": "Mateta",
-        "team": "CRY",
-        "home": "AVL",
-        "away": "CRY",
-        "minute": 13,
-        "score": "0-1"
-      },
-      "image_path": "assets/generated/live_goal_131_223_1.png",
-      "caption": "\u26bd GOAL! 13' Mateta (CRY)! AVL 0-1 CRY.\n\nHave him in your team? #FPL #FantasyFootball #FPLFamily #FantasyPremierLeague #CRY\n\nFollow for the next one.",
-      "queued_at": "2026-12-05T15:18:32.638951+00:00"
-    },
-    {
       "key": "goalupdate:assist:131:153:1",
       "story": {
         "type": "goal_update",
