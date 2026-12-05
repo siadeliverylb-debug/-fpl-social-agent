@@ -4922,6 +4922,11 @@
         "value": 1,
         "since": "2026-11-29T15:18:20.887920+00:00",
         "minute": 49
+      },
+      "132:589:goals_scored": {
+        "value": 1,
+        "since": "2026-12-05T15:30:20.720571+00:00",
+        "minute": 29
       }
     },
     "event_tracking": {
@@ -8811,23 +8816,6 @@
     }
   ],
   "live_queue": [
-    {
-      "key": "goalupdate:assist:136:598:1",
-      "story": {
-        "type": "goal_update",
-        "key": "goalupdate:assist:136:598:1",
-        "player": "Calvert-Lewin",
-        "team": "LEE",
-        "assisted_by": "Elvedi",
-        "home": "LEE",
-        "away": "IPS",
-        "score": "1-0",
-        "minute": 8
-      },
-      "image_path": "assets/generated/live_goalupdate_assist_136_598_1.png",
-      "caption": "\ud83d\udcdd UPDATE (8'): Calvert-Lewin's goal (LEE) was assisted by Elvedi! LEE 1-0 IPS.\n\n#FPL #FPLTips #FPLTwitter #FantasyFootball #LEE\n\nFollowing along? Hit follow so you don't miss what's next.",
-      "queued_at": "2026-12-05T15:10:12.467279+00:00"
-    },
     {
       "key": "goal:131:223:1",
       "story": {
