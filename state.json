@@ -1535,7 +1535,7 @@
       "team": "CHE",
       "now_cost": 45,
       "status": "i",
-      "news": "Unspecified injury - Unknown return date",
+      "news": "Thigh injury - Unknown return date",
       "news_added": "2026-12-01T14:30:05.580941Z"
     },
     "568": {
@@ -3542,9 +3542,9 @@
       "web_name": "Frimpong",
       "team": "LIV",
       "now_cost": 51,
-      "status": "a",
-      "news": "",
-      "news_added": "2026-10-17T15:30:09.979166Z"
+      "status": "d",
+      "news": "Illness - 75% chance of playing",
+      "news_added": "2026-12-05T12:30:05.588486Z"
     },
     "358": {
       "web_name": "Kerkez",
@@ -5419,7 +5419,7 @@
       "news_added": null
     }
   },
-  "last_snapshot_at": "2026-12-05T04:33:12.977449+00:00",
+  "last_snapshot_at": "2026-12-05T13:54:36.246203+00:00",
   "recapped_events": [
     1,
     2,
@@ -5520,6 +5520,27 @@
       "image_path": "assets/generated/injury_batch_2_c54f3e8dea04.png",
       "caption": "\ud83d\udea8 INJURY UPDATES (2):\n\n\ud83d\udea8 Crooks (HUL) - doubtful: \"Head injury - 75% chance of playing\"\n\ud83d\udea8 Mendy (HUL) - doubtful: \"Head injury - 75% chance of playing\"\n\nDoes this wreck your GW plan? #FPL #FPLTwitter #FPLCommunity #FPLTips\n\nMore like this on the feed -- give us a follow.",
       "created_at": "2026-12-04T23:23:40.924359+00:00",
+      "auto": true
+    },
+    {
+      "key": "injury_batch:1:86970064ea53",
+      "story": {
+        "type": "injury_batch",
+        "key": "injury_batch:1:86970064ea53",
+        "injuries": [
+          {
+            "pid": "357",
+            "player": "Frimpong",
+            "team": "LIV",
+            "status": "doubtful",
+            "news": "Illness - 75% chance of playing",
+            "category": "injury"
+          }
+        ]
+      },
+      "image_path": "assets/generated/injury_batch_1_86970064ea53.png",
+      "caption": "\ud83d\udea8 INJURY UPDATES (1):\n\n\ud83d\udea8 Frimpong (LIV) - doubtful: \"Illness - 75% chance of playing\"\n\nDoes this wreck your GW plan? #FPL #PremierLeague #FantasyFootball #FPLCommunity\n\nFollowing along? Hit follow so you don't miss what's next.",
+      "created_at": "2026-12-05T13:54:36.307636+00:00",
       "auto": true
     }
   ],
