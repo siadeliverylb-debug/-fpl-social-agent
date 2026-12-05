@@ -1844,7 +1844,8 @@
       "131:36:yellow_cards": 1,
       "136:347:assists": 1,
       "131:631:goals_scored": 1,
-      "131:41:assists": 1
+      "131:41:assists": 1,
+      "137:426:goals_scored": 1
     },
     "last_goal": {
       "40:h": {
@@ -2640,10 +2641,10 @@
         "score": "3-3"
       },
       "137:h": {
-        "player": "Cunha",
+        "player": "B.Fernandes",
         "team": "MUN",
         "assisted_by": null,
-        "score": "2-0"
+        "score": "3-0"
       }
     },
     "posted_score": {
@@ -3064,7 +3065,7 @@
         1
       ],
       "137": [
-        2,
+        3,
         0
       ],
       "139": [
@@ -5046,11 +5047,6 @@
         "value": 1,
         "since": "2026-12-05T16:48:15.190230+00:00",
         "minute": 87
-      },
-      "137:426:goals_scored": {
-        "value": 1,
-        "since": "2026-12-05T17:09:10.151949+00:00",
-        "minute": 30
       },
       "137:417:assists": {
         "value": 1,
@@ -8946,38 +8942,6 @@
   ],
   "live_queue": [
     {
-      "key": "goal:137:428:1",
-      "story": {
-        "type": "goal",
-        "key": "goal:137:428:1",
-        "player": "Cunha",
-        "team": "MUN",
-        "home": "MUN",
-        "away": "COV",
-        "minute": 9,
-        "score": "1-0"
-      },
-      "image_path": "assets/generated/live_goal_137_428_1.png",
-      "caption": "\u26bd GOAL! 9' Cunha (MUN)! MUN 1-0 COV.\n\nBig green arrow incoming for whoever owns him. #FPL #PremierLeague #FantasyPremierLeague #FPLCommunity #MUN\n\nFollow for the next one.",
-      "queued_at": "2026-12-05T16:52:29.144308+00:00"
-    },
-    {
-      "key": "goal:137:428:2",
-      "story": {
-        "type": "goal",
-        "key": "goal:137:428:2",
-        "player": "Cunha",
-        "team": "MUN",
-        "home": "MUN",
-        "away": "COV",
-        "minute": 9,
-        "score": "2-0"
-      },
-      "image_path": "assets/generated/live_goal_137_428_2.png",
-      "caption": "\u26bd GOAL! 9' Cunha (MUN)! MUN 2-0 COV.\n\nBig green arrow incoming for whoever owns him. #FPL #FantasyFootball #FPLTips #PremierLeague #MUN\n\nFree AI advice for your own squad: fantasycoach.org",
-      "queued_at": "2026-12-05T16:52:29.184740+00:00"
-    },
-    {
       "key": "assist:137:426:1",
       "story": {
         "type": "assist",
@@ -9169,6 +9133,22 @@
       "image_path": "assets/generated/live_bonus_132.png",
       "caption": "\ud83c\udf81 BONUS POINTS confirmed: BOU 0-2 HUL.\nTzolakis +3, Gourna-Douath +2, Ajayi +1, Belloumi +1.\n\n#FPL #FPLFamily #FantasyPremierLeague #FPLTips #BOUvHUL\n\nAsk SIA, our free AI FPL coach, about your team: fantasycoach.org",
       "queued_at": "2026-12-05T16:57:25.105579+00:00"
+    },
+    {
+      "key": "goal:137:426:1",
+      "story": {
+        "type": "goal",
+        "key": "goal:137:426:1",
+        "player": "B.Fernandes",
+        "team": "MUN",
+        "home": "MUN",
+        "away": "COV",
+        "minute": 30,
+        "score": "3-0"
+      },
+      "image_path": "assets/generated/live_goal_137_426_1.png",
+      "caption": "\u26bd GOAL! 30' B.Fernandes (MUN)! MUN 3-0 COV.\n\nNailed on captain material? #FPL #FPLTips #FPLFamily #PremierLeague #MUN\n\nFollow @fantasycoachai so you don't miss the next update.",
+      "queued_at": "2026-12-05T17:12:38.297887+00:00"
     }
   ]
 }
