@@ -9048,23 +9048,6 @@
   ],
   "live_queue": [
     {
-      "key": "goal:133:411:1",
-      "story": {
-        "type": "goal",
-        "key": "goal:133:411:1",
-        "player": "Haaland",
-        "team": "MCI",
-        "home": "BRE",
-        "away": "MCI",
-        "minute": 72,
-        "score": "0-1",
-        "assisted_by": "O'Reilly"
-      },
-      "image_path": "assets/generated/live_goal_133_411_1.png",
-      "caption": "\u26bd GOAL! 72' Haaland (MCI)! Assisted by O'Reilly. BRE 0-1 MCI.\n\nHave him in your team? #FPL #FPLTips #PremierLeague #FPLFamily #MCI\n\nAsk SIA, our free AI FPL coach, about your team: fantasycoach.org",
-      "queued_at": "2026-12-05T21:35:42.376982+00:00"
-    },
-    {
       "key": "goal:133:106:1",
       "story": {
         "type": "goal",
