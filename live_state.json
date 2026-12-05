@@ -1845,7 +1845,8 @@
       "136:347:assists": 1,
       "131:631:goals_scored": 1,
       "131:41:assists": 1,
-      "137:426:goals_scored": 1
+      "137:426:goals_scored": 1,
+      "137:417:assists": 1
     },
     "last_goal": {
       "40:h": {
@@ -2643,7 +2644,7 @@
       "137:h": {
         "player": "B.Fernandes",
         "team": "MUN",
-        "assisted_by": null,
+        "assisted_by": "Dalot",
         "score": "3-0"
       }
     },
@@ -5047,11 +5048,6 @@
         "value": 1,
         "since": "2026-12-05T16:48:15.190230+00:00",
         "minute": 87
-      },
-      "137:417:assists": {
-        "value": 1,
-        "since": "2026-12-05T17:09:52.301677+00:00",
-        "minute": 30
       }
     },
     "event_tracking": {
@@ -8942,38 +8938,6 @@
   ],
   "live_queue": [
     {
-      "key": "assist:137:426:1",
-      "story": {
-        "type": "assist",
-        "key": "assist:137:426:1",
-        "player": "B.Fernandes",
-        "team": "MUN",
-        "home": "MUN",
-        "away": "COV",
-        "minute": 10,
-        "score": "2-0"
-      },
-      "image_path": "assets/generated/live_assist_137_426_1.png",
-      "caption": "\ud83c\udfaf ASSIST! 10' B.Fernandes (MUN) with the assist! MUN 2-0 COV.\n\nUnderrated FPL pick, or expected? #FPL #FPLFamily #FantasyPremierLeague #FPLTips #MUN\n\nTurn on notifications to catch these as they land.",
-      "queued_at": "2026-12-05T16:53:11.712164+00:00"
-    },
-    {
-      "key": "assist:137:426:2",
-      "story": {
-        "type": "assist",
-        "key": "assist:137:426:2",
-        "player": "B.Fernandes",
-        "team": "MUN",
-        "home": "MUN",
-        "away": "COV",
-        "minute": 10,
-        "score": "2-0"
-      },
-      "image_path": "assets/generated/live_assist_137_426_2.png",
-      "caption": "\ud83c\udfaf ASSIST! 10' B.Fernandes (MUN) with the assist! MUN 2-0 COV.\n\nUnderrated FPL pick, or expected? #FPL #FPLTips #PremierLeague #FantasyPremierLeague #MUN\n\nFollowing along? Hit follow so you don't miss what's next.",
-      "queued_at": "2026-12-05T16:53:11.752937+00:00"
-    },
-    {
       "key": "goal:136:346:2",
       "story": {
         "type": "goal",
@@ -9149,6 +9113,23 @@
       "image_path": "assets/generated/live_goal_137_426_1.png",
       "caption": "\u26bd GOAL! 30' B.Fernandes (MUN)! MUN 3-0 COV.\n\nNailed on captain material? #FPL #FPLTips #FPLFamily #PremierLeague #MUN\n\nFollow @fantasycoachai so you don't miss the next update.",
       "queued_at": "2026-12-05T17:12:38.297887+00:00"
+    },
+    {
+      "key": "goalupdate:assist:137:417:1",
+      "story": {
+        "type": "goal_update",
+        "key": "goalupdate:assist:137:417:1",
+        "player": "B.Fernandes",
+        "team": "MUN",
+        "assisted_by": "Dalot",
+        "home": "MUN",
+        "away": "COV",
+        "score": "3-0",
+        "minute": 33
+      },
+      "image_path": "assets/generated/live_goalupdate_assist_137_417_1.png",
+      "caption": "\ud83d\udcdd UPDATE (33'): B.Fernandes's goal (MUN) was assisted by Dalot! MUN 3-0 COV.\n\n#FPL #FPLTwitter #PremierLeague #FantasyFootball #MUN\n\nFollowing along? Hit follow so you don't miss what's next.",
+      "queued_at": "2026-12-05T17:13:20.500126+00:00"
     }
   ]
 }
