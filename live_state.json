@@ -8962,18 +8962,5 @@
       "ig": "skipped (live event)"
     }
   ],
-  "live_queue": [
-    {
-      "key": "kickoff:139",
-      "story": {
-        "type": "kickoff",
-        "key": "kickoff:139",
-        "home": "NFO",
-        "away": "BHA"
-      },
-      "image_path": "assets/generated/live_kickoff_139.png",
-      "caption": "\u26bd KICK-OFF: NFO vs BHA.\n\nWho are you backing for returns? #FPL #FantasyPremierLeague #PremierLeague #FPLTips\n\nFollowing along? Hit follow so you don't miss what's next.",
-      "queued_at": "2026-12-05T17:30:35.647928+00:00"
-    }
-  ]
+  "live_queue": []
 }
