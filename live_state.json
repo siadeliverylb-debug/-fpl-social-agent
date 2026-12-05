@@ -1808,7 +1808,8 @@
       "134:28:yellow_cards": 1,
       "134:170:yellow_cards": 1,
       "134:170:goals_scored": 1,
-      "134:154:assists": 1
+      "134:154:assists": 1,
+      "134:377:yellow_cards": 1
     },
     "last_goal": {
       "40:h": {
@@ -4734,7 +4735,11 @@
       "134:136": true,
       "134:372": true,
       "134:379": true,
-      "134:152": true
+      "134:152": true,
+      "134:154": true,
+      "134:156": true,
+      "134:366": true,
+      "134:579": true
     },
     "bonus_posted": {
       "31": true,
@@ -4873,6 +4878,11 @@
         "value": 1,
         "since": "2026-11-29T15:18:20.887920+00:00",
         "minute": 49
+      },
+      "134:157:goals_scored": {
+        "value": 1,
+        "since": "2026-12-05T14:19:41.564047+00:00",
+        "minute": 87
       }
     },
     "event_tracking": {
