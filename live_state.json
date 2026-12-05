@@ -1820,7 +1820,8 @@
       "131:153:assists": 1,
       "132:589:goals_scored": 1,
       "131:211:goals_scored": 1,
-      "131:211:yellow_cards": 1
+      "131:211:yellow_cards": 1,
+      "131:647:assists": 1
     },
     "last_goal": {
       "40:h": {
@@ -2594,7 +2595,7 @@
       "131:a": {
         "player": "Yeremy",
         "team": "CRY",
-        "assisted_by": null,
+        "assisted_by": "Osorio",
         "score": "0-2"
       },
       "132:a": {
@@ -4936,11 +4937,6 @@
         "value": 1,
         "since": "2026-12-05T15:31:03.069910+00:00",
         "minute": 29
-      },
-      "131:647:assists": {
-        "value": 1,
-        "since": "2026-12-05T15:38:01.184178+00:00",
-        "minute": 35
       }
     },
     "event_tracking": {
@@ -8861,6 +8857,23 @@
       "image_path": "assets/generated/live_goal_131_211_1.png",
       "caption": "\u26bd GOAL! 35' Yeremy (CRY)! AVL 0-2 CRY.\n\nHave him in your team? #FPL #FantasyFootball #FantasyPremierLeague #FPLTwitter #CRY\n\nFollow for the next one.",
       "queued_at": "2026-12-05T15:40:49.947021+00:00"
+    },
+    {
+      "key": "goalupdate:assist:131:647:1",
+      "story": {
+        "type": "goal_update",
+        "key": "goalupdate:assist:131:647:1",
+        "player": "Yeremy",
+        "team": "CRY",
+        "assisted_by": "Osorio",
+        "home": "AVL",
+        "away": "CRY",
+        "score": "0-2",
+        "minute": 39
+      },
+      "image_path": "assets/generated/live_goalupdate_assist_131_647_1.png",
+      "caption": "\ud83d\udcdd UPDATE (39'): Yeremy's goal (CRY) was assisted by Osorio! AVL 0-2 CRY.\n\n#FPL #FantasyFootball #FantasyPremierLeague #FPLFamily #CRY\n\nFree AI advice for your own squad: fantasycoach.org",
+      "queued_at": "2026-12-05T15:41:32.447365+00:00"
     }
   ]
 }
