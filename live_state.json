@@ -8772,22 +8772,6 @@
   ],
   "live_queue": [
     {
-      "key": "goal:134:170:1",
-      "story": {
-        "type": "goal",
-        "key": "goal:134:170:1",
-        "player": "Emegha",
-        "team": "CHE",
-        "home": "CHE",
-        "away": "LIV",
-        "minute": 82,
-        "score": "1-0"
-      },
-      "image_path": "assets/generated/live_goal_134_170_1.png",
-      "caption": "\u26bd GOAL! 82' Emegha (CHE)! CHE 1-0 LIV.\n\nWho's benefiting from that in FPL? #FPL #FantasyFootball #FantasyPremierLeague #FPLTips #CHE\n\nFree AI advice for your own squad: fantasycoach.org",
-      "queued_at": "2026-12-05T14:18:15.096231+00:00"
-    },
-    {
       "key": "goalupdate:assist:134:154:1",
       "story": {
         "type": "goal_update",
