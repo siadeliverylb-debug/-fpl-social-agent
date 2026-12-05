@@ -403,7 +403,7 @@
       },
       "134": {
         "started": true,
-        "finished_provisional": false
+        "finished_provisional": true
       },
       "131": {
         "started": false,
@@ -4844,7 +4844,8 @@
       "122": true,
       "123": true,
       "129": true,
-      "130": true
+      "130": true,
+      "134": true
     },
     "goal_pending": {
       "44:204:goals_scored": {
@@ -8835,6 +8836,47 @@
       "image_path": "assets/generated/live_goalupdate_assist_134_159_1.png",
       "caption": "\ud83d\udcdd UPDATE (90'): Est\u00eav\u00e3o's goal (CHE) was assisted by Caicedo! CHE 2-0 LIV.\n\n#FPL #FPLCommunity #FPLFamily #FantasyPremierLeague #CHE\n\nRate your FPL team out of 10, free: fantasycoach.org/rate-my-team",
       "queued_at": "2026-12-05T14:24:34.098491+00:00"
+    },
+    {
+      "key": "fulltime:134",
+      "story": {
+        "type": "full_time",
+        "key": "fulltime:134",
+        "home": "CHE",
+        "away": "LIV",
+        "score": "2-0",
+        "minute": 90
+      },
+      "image_path": "assets/generated/live_fulltime_134.png",
+      "caption": "\ud83d\udccb FULL-TIME (90'): CHE 2-0 LIV.\n\nAny big returns from this one? #FPL #FantasyPremierLeague #FPLCommunity #PremierLeague\n\nTurn on notifications to catch these as they land.",
+      "queued_at": "2026-12-05T14:28:43.279733+00:00"
+    },
+    {
+      "key": "bonus:134",
+      "story": {
+        "type": "bonus_points",
+        "key": "bonus:134",
+        "home": "CHE",
+        "away": "LIV",
+        "score": "2-0",
+        "players": [
+          {
+            "name": "Caicedo",
+            "points": 3
+          },
+          {
+            "name": "Neto",
+            "points": 2
+          },
+          {
+            "name": "Est\u00eav\u00e3o",
+            "points": 2
+          }
+        ]
+      },
+      "image_path": "assets/generated/live_bonus_134.png",
+      "caption": "\ud83c\udf81 BONUS POINTS confirmed: CHE 2-0 LIV.\nCaicedo +3, Neto +2, Est\u00eav\u00e3o +2.\n\n#FPL #FPLTips #PremierLeague #FPLFamily #CHEvLIV\n\nAsk SIA, our free AI FPL coach, about your team: fantasycoach.org",
+      "queued_at": "2026-12-05T14:28:43.320055+00:00"
     }
   ]
 }
