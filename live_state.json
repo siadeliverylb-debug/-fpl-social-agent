@@ -1806,7 +1806,8 @@
       "134:379:defensive_contribution": 1,
       "134:627:red_cards": 1,
       "134:28:yellow_cards": 1,
-      "134:170:yellow_cards": 1
+      "134:170:yellow_cards": 1,
+      "134:170:goals_scored": 1
     },
     "last_goal": {
       "40:h": {
@@ -2564,6 +2565,12 @@
         "team": "FUL",
         "assisted_by": "Robinson",
         "score": "1-1"
+      },
+      "134:h": {
+        "player": "Emegha",
+        "team": "CHE",
+        "assisted_by": null,
+        "score": "1-0"
       }
     },
     "posted_score": {
@@ -2968,7 +2975,7 @@
         1
       ],
       "134": [
-        0,
+        1,
         0
       ],
       "131": [
@@ -4865,11 +4872,6 @@
         "value": 1,
         "since": "2026-11-29T15:18:20.887920+00:00",
         "minute": 49
-      },
-      "134:170:goals_scored": {
-        "value": 1,
-        "since": "2026-12-05T14:14:45.441605+00:00",
-        "minute": 82
       },
       "134:154:assists": {
         "value": 1,
@@ -8763,5 +8765,22 @@
       "ig": "skipped (live event)"
     }
   ],
-  "live_queue": []
+  "live_queue": [
+    {
+      "key": "goal:134:170:1",
+      "story": {
+        "type": "goal",
+        "key": "goal:134:170:1",
+        "player": "Emegha",
+        "team": "CHE",
+        "home": "CHE",
+        "away": "LIV",
+        "minute": 82,
+        "score": "1-0"
+      },
+      "image_path": "assets/generated/live_goal_134_170_1.png",
+      "caption": "\u26bd GOAL! 82' Emegha (CHE)! CHE 1-0 LIV.\n\nWho's benefiting from that in FPL? #FPL #FantasyFootball #FantasyPremierLeague #FPLTips #CHE\n\nFree AI advice for your own squad: fantasycoach.org",
+      "queued_at": "2026-12-05T14:18:15.096231+00:00"
+    }
+  ]
 }
