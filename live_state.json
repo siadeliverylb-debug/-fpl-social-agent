@@ -8929,22 +8929,6 @@
   ],
   "live_queue": [
     {
-      "key": "goal:132:286:1",
-      "story": {
-        "type": "goal",
-        "key": "goal:132:286:1",
-        "player": "Belloumi",
-        "team": "HUL",
-        "home": "BOU",
-        "away": "HUL",
-        "minute": 67,
-        "score": "0-2"
-      },
-      "image_path": "assets/generated/live_goal_132_286_1.png",
-      "caption": "\u26bd GOAL! 67' Belloumi (HUL)! BOU 0-2 HUL.\n\nNailed on captain material? #FPL #FPLFamily #FPLCommunity #PremierLeague #HUL\n\nFollow for the next one.",
-      "queued_at": "2026-12-05T16:30:47.053070+00:00"
-    },
-    {
       "key": "goal:136:571:1",
       "story": {
         "type": "goal",
