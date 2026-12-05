@@ -1807,7 +1807,8 @@
       "134:627:red_cards": 1,
       "134:28:yellow_cards": 1,
       "134:170:yellow_cards": 1,
-      "134:170:goals_scored": 1
+      "134:170:goals_scored": 1,
+      "134:154:assists": 1
     },
     "last_goal": {
       "40:h": {
@@ -2569,7 +2570,7 @@
       "134:h": {
         "player": "Emegha",
         "team": "CHE",
-        "assisted_by": null,
+        "assisted_by": "Palmer",
         "score": "1-0"
       }
     },
@@ -4872,11 +4873,6 @@
         "value": 1,
         "since": "2026-11-29T15:18:20.887920+00:00",
         "minute": 49
-      },
-      "134:154:assists": {
-        "value": 1,
-        "since": "2026-12-05T14:15:27.540144+00:00",
-        "minute": 82
       }
     },
     "event_tracking": {
@@ -8781,6 +8777,23 @@
       "image_path": "assets/generated/live_goal_134_170_1.png",
       "caption": "\u26bd GOAL! 82' Emegha (CHE)! CHE 1-0 LIV.\n\nWho's benefiting from that in FPL? #FPL #FantasyFootball #FantasyPremierLeague #FPLTips #CHE\n\nFree AI advice for your own squad: fantasycoach.org",
       "queued_at": "2026-12-05T14:18:15.096231+00:00"
+    },
+    {
+      "key": "goalupdate:assist:134:154:1",
+      "story": {
+        "type": "goal_update",
+        "key": "goalupdate:assist:134:154:1",
+        "player": "Emegha",
+        "team": "CHE",
+        "assisted_by": "Palmer",
+        "home": "CHE",
+        "away": "LIV",
+        "score": "1-0",
+        "minute": 85
+      },
+      "image_path": "assets/generated/live_goalupdate_assist_134_154_1.png",
+      "caption": "\ud83d\udcdd UPDATE (85'): Emegha's goal (CHE) was assisted by Palmer! CHE 1-0 LIV.\n\n#FPL #FantasyFootball #FantasyPremierLeague #FPLCommunity #CHE\n\nAsk SIA, our free AI FPL coach, about your team: fantasycoach.org",
+      "queued_at": "2026-12-05T14:18:58.451293+00:00"
     }
   ]
 }
