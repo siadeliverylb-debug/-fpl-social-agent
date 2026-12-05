@@ -1827,7 +1827,9 @@
       "136:591:yellow_cards": 1,
       "131:203:yellow_cards": 1,
       "132:69:yellow_cards": 1,
-      "131:647:yellow_cards": 1
+      "131:647:yellow_cards": 1,
+      "131:643:yellow_cards": 1,
+      "132:286:goals_scored": 1
     },
     "last_goal": {
       "40:h": {
@@ -2605,10 +2607,10 @@
         "score": "0-3"
       },
       "132:a": {
-        "player": "Gourna-Douath",
+        "player": "Belloumi",
         "team": "HUL",
         "assisted_by": null,
-        "score": "0-1"
+        "score": "0-2"
       }
     },
     "posted_score": {
@@ -3022,7 +3024,7 @@
       ],
       "132": [
         0,
-        1
+        2
       ],
       "136": [
         1,
@@ -4966,11 +4968,6 @@
         "value": 1,
         "since": "2026-12-05T15:31:03.069910+00:00",
         "minute": 29
-      },
-      "132:286:goals_scored": {
-        "value": 1,
-        "since": "2026-12-05T16:27:17.951502+00:00",
-        "minute": 67
       },
       "136:571:goals_scored": {
         "value": 1,
@@ -8869,5 +8866,22 @@
       "ig": "skipped (live event)"
     }
   ],
-  "live_queue": []
+  "live_queue": [
+    {
+      "key": "goal:132:286:1",
+      "story": {
+        "type": "goal",
+        "key": "goal:132:286:1",
+        "player": "Belloumi",
+        "team": "HUL",
+        "home": "BOU",
+        "away": "HUL",
+        "minute": 67,
+        "score": "0-2"
+      },
+      "image_path": "assets/generated/live_goal_132_286_1.png",
+      "caption": "\u26bd GOAL! 67' Belloumi (HUL)! BOU 0-2 HUL.\n\nNailed on captain material? #FPL #FPLFamily #FPLCommunity #PremierLeague #HUL\n\nFollow for the next one.",
+      "queued_at": "2026-12-05T16:30:47.053070+00:00"
+    }
+  ]
 }
