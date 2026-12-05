@@ -1837,7 +1837,8 @@
       "131:52:goals_scored": 1,
       "131:582:goals_scored": 1,
       "131:631:assists": 1,
-      "136:260:yellow_cards": 1
+      "136:260:yellow_cards": 1,
+      "131:588:yellow_cards": 1
     },
     "last_goal": {
       "40:h": {
@@ -5039,6 +5040,16 @@
         "value": 1,
         "since": "2026-12-05T16:48:15.190230+00:00",
         "minute": 87
+      },
+      "136:346:goals_scored": {
+        "value": 2,
+        "since": "2026-12-05T16:51:46.496025+00:00",
+        "minute": 90
+      },
+      "136:347:assists": {
+        "value": 1,
+        "since": "2026-12-05T16:51:46.496038+00:00",
+        "minute": 90
       }
     },
     "event_tracking": {
