@@ -422,7 +422,7 @@
         "finished_provisional": false
       },
       "139": {
-        "started": false,
+        "started": true,
         "finished_provisional": false
       },
       "133": {
@@ -8969,6 +8969,18 @@
       "image_path": "assets/generated/live_goalupdate_assist_137_417_1.png",
       "caption": "\ud83d\udcdd UPDATE (33'): B.Fernandes's goal (MUN) was assisted by Dalot! MUN 3-0 COV.\n\n#FPL #FPLTwitter #PremierLeague #FantasyFootball #MUN\n\nFollowing along? Hit follow so you don't miss what's next.",
       "queued_at": "2026-12-05T17:13:20.500126+00:00"
+    },
+    {
+      "key": "kickoff:139",
+      "story": {
+        "type": "kickoff",
+        "key": "kickoff:139",
+        "home": "NFO",
+        "away": "BHA"
+      },
+      "image_path": "assets/generated/live_kickoff_139.png",
+      "caption": "\u26bd KICK-OFF: NFO vs BHA.\n\nWho are you backing for returns? #FPL #FantasyPremierLeague #PremierLeague #FPLTips\n\nFollowing along? Hit follow so you don't miss what's next.",
+      "queued_at": "2026-12-05T17:30:35.647928+00:00"
     }
   ]
 }
