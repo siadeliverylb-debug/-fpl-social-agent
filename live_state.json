@@ -8812,22 +8812,6 @@
   ],
   "live_queue": [
     {
-      "key": "goal:136:346:1",
-      "story": {
-        "type": "goal",
-        "key": "goal:136:346:1",
-        "player": "Calvert-Lewin",
-        "team": "LEE",
-        "home": "LEE",
-        "away": "IPS",
-        "minute": 5,
-        "score": "1-0"
-      },
-      "image_path": "assets/generated/live_goal_136_346_1.png",
-      "caption": "\u26bd GOAL! 5' Calvert-Lewin (LEE)! LEE 1-0 IPS.\n\nBig green arrow incoming for whoever owns him. #FPL #FPLTwitter #FPLTips #PremierLeague #LEE\n\nTurn on notifications to catch these as they land.",
-      "queued_at": "2026-12-05T15:09:28.903471+00:00"
-    },
-    {
       "key": "goalupdate:assist:136:598:1",
       "story": {
         "type": "goal_update",
