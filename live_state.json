@@ -8830,23 +8830,6 @@
   ],
   "live_queue": [
     {
-      "key": "goalupdate:assist:131:647:1",
-      "story": {
-        "type": "goal_update",
-        "key": "goalupdate:assist:131:647:1",
-        "player": "Yeremy",
-        "team": "CRY",
-        "assisted_by": "Osorio",
-        "home": "AVL",
-        "away": "CRY",
-        "score": "0-2",
-        "minute": 39
-      },
-      "image_path": "assets/generated/live_goalupdate_assist_131_647_1.png",
-      "caption": "\ud83d\udcdd UPDATE (39'): Yeremy's goal (CRY) was assisted by Osorio! AVL 0-2 CRY.\n\n#FPL #FantasyFootball #FantasyPremierLeague #FPLFamily #CRY\n\nFree AI advice for your own squad: fantasycoach.org",
-      "queued_at": "2026-12-05T15:41:32.447365+00:00"
-    },
-    {
       "key": "goal:131:223:2",
       "story": {
         "type": "goal",
