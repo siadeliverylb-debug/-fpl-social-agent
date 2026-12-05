@@ -1817,7 +1817,8 @@
       "136:598:assists": 1,
       "132:589:yellow_cards": 1,
       "131:223:goals_scored": 1,
-      "131:153:assists": 1
+      "131:153:assists": 1,
+      "132:589:goals_scored": 1
     },
     "last_goal": {
       "40:h": {
@@ -2593,6 +2594,12 @@
         "team": "CRY",
         "assisted_by": "Disasi",
         "score": "0-1"
+      },
+      "132:a": {
+        "player": "Gourna-Douath",
+        "team": "HUL",
+        "assisted_by": null,
+        "score": "0-1"
       }
     },
     "posted_score": {
@@ -3006,7 +3013,7 @@
       ],
       "132": [
         0,
-        0
+        1
       ],
       "136": [
         1,
@@ -4922,11 +4929,6 @@
         "value": 1,
         "since": "2026-11-29T15:18:20.887920+00:00",
         "minute": 49
-      },
-      "132:589:goals_scored": {
-        "value": 1,
-        "since": "2026-12-05T15:30:20.720571+00:00",
-        "minute": 29
       },
       "132:642:assists": {
         "value": 1,
@@ -8853,6 +8855,22 @@
       "image_path": "assets/generated/live_goalupdate_assist_131_153_1.png",
       "caption": "\ud83d\udcdd UPDATE (14'): Mateta's goal (CRY) was assisted by Disasi! AVL 0-1 CRY.\n\n#FPL #PremierLeague #FPLCommunity #FantasyPremierLeague #CRY\n\nIs your team any good? Free AI rating: fantasycoach.org/rate-my-team",
       "queued_at": "2026-12-05T15:19:15.608665+00:00"
+    },
+    {
+      "key": "goal:132:589:1",
+      "story": {
+        "type": "goal",
+        "key": "goal:132:589:1",
+        "player": "Gourna-Douath",
+        "team": "HUL",
+        "home": "BOU",
+        "away": "HUL",
+        "minute": 29,
+        "score": "0-1"
+      },
+      "image_path": "assets/generated/live_goal_132_589_1.png",
+      "caption": "\u26bd GOAL! 29' Gourna-Douath (HUL)! BOU 0-1 HUL.\n\nNailed on captain material? #FPL #FPLTips #FPLCommunity #FantasyPremierLeague #HUL\n\nFree AI advice for your own squad: fantasycoach.org",
+      "queued_at": "2026-12-05T15:33:50.053556+00:00"
     }
   ]
 }
