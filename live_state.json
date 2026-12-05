@@ -1846,7 +1846,8 @@
       "131:631:goals_scored": 1,
       "131:41:assists": 1,
       "137:426:goals_scored": 1,
-      "137:417:assists": 1
+      "137:417:assists": 1,
+      "137:183:goals_scored": 1
     },
     "last_goal": {
       "40:h": {
@@ -2646,6 +2647,12 @@
         "team": "MUN",
         "assisted_by": "Dalot",
         "score": "3-0"
+      },
+      "137:a": {
+        "player": "Rudoni",
+        "team": "COV",
+        "assisted_by": null,
+        "score": "3-1"
       }
     },
     "posted_score": {
@@ -3067,7 +3074,7 @@
       ],
       "137": [
         3,
-        0
+        1
       ],
       "139": [
         0,
@@ -5074,11 +5081,6 @@
         "value": 1,
         "since": "2026-12-05T16:48:15.190230+00:00",
         "minute": 87
-      },
-      "137:183:goals_scored": {
-        "value": 1,
-        "since": "2026-12-05T17:52:01.994532+00:00",
-        "minute": 53
       }
     },
     "event_tracking": {
@@ -8967,5 +8969,22 @@
       "ig": "skipped (live event)"
     }
   ],
-  "live_queue": []
+  "live_queue": [
+    {
+      "key": "goal:137:183:1",
+      "story": {
+        "type": "goal",
+        "key": "goal:137:183:1",
+        "player": "Rudoni",
+        "team": "COV",
+        "home": "MUN",
+        "away": "COV",
+        "minute": 53,
+        "score": "3-1"
+      },
+      "image_path": "assets/generated/live_goal_137_183_1.png",
+      "caption": "\u26bd GOAL! 53' Rudoni (COV)! MUN 3-1 COV.\n\nBig green arrow incoming for whoever owns him. #FPL #FPLTwitter #PremierLeague #FantasyFootball #COV\n\nFollowing along? Hit follow so you don't miss what's next.",
+      "queued_at": "2026-12-05T17:55:27.906879+00:00"
+    }
+  ]
 }
