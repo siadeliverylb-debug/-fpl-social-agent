@@ -8834,23 +8834,6 @@
   ],
   "live_queue": [
     {
-      "key": "goalupdate:assist:131:153:1",
-      "story": {
-        "type": "goal_update",
-        "key": "goalupdate:assist:131:153:1",
-        "player": "Mateta",
-        "team": "CRY",
-        "assisted_by": "Disasi",
-        "home": "AVL",
-        "away": "CRY",
-        "score": "0-1",
-        "minute": 14
-      },
-      "image_path": "assets/generated/live_goalupdate_assist_131_153_1.png",
-      "caption": "\ud83d\udcdd UPDATE (14'): Mateta's goal (CRY) was assisted by Disasi! AVL 0-1 CRY.\n\n#FPL #PremierLeague #FPLCommunity #FantasyPremierLeague #CRY\n\nIs your team any good? Free AI rating: fantasycoach.org/rate-my-team",
-      "queued_at": "2026-12-05T15:19:15.608665+00:00"
-    },
-    {
       "key": "goal:132:589:1",
       "story": {
         "type": "goal",
