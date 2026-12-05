@@ -1818,7 +1818,9 @@
       "132:589:yellow_cards": 1,
       "131:223:goals_scored": 1,
       "131:153:assists": 1,
-      "132:589:goals_scored": 1
+      "132:589:goals_scored": 1,
+      "131:211:goals_scored": 1,
+      "131:211:yellow_cards": 1
     },
     "last_goal": {
       "40:h": {
@@ -2590,10 +2592,10 @@
         "score": "1-0"
       },
       "131:a": {
-        "player": "Mateta",
+        "player": "Yeremy",
         "team": "CRY",
-        "assisted_by": "Disasi",
-        "score": "0-1"
+        "assisted_by": null,
+        "score": "0-2"
       },
       "132:a": {
         "player": "Gourna-Douath",
@@ -3009,7 +3011,7 @@
       ],
       "131": [
         0,
-        1
+        2
       ],
       "132": [
         0,
@@ -4934,11 +4936,6 @@
         "value": 1,
         "since": "2026-12-05T15:31:03.069910+00:00",
         "minute": 29
-      },
-      "131:211:goals_scored": {
-        "value": 1,
-        "since": "2026-12-05T15:37:18.881256+00:00",
-        "minute": 35
       },
       "131:647:assists": {
         "value": 1,
@@ -8848,6 +8845,22 @@
       "image_path": "assets/generated/live_goal_132_589_1.png",
       "caption": "\u26bd GOAL! 29' Gourna-Douath (HUL)! BOU 0-1 HUL.\n\nNailed on captain material? #FPL #FPLTips #FPLCommunity #FantasyPremierLeague #HUL\n\nFree AI advice for your own squad: fantasycoach.org",
       "queued_at": "2026-12-05T15:33:50.053556+00:00"
+    },
+    {
+      "key": "goal:131:211:1",
+      "story": {
+        "type": "goal",
+        "key": "goal:131:211:1",
+        "player": "Yeremy",
+        "team": "CRY",
+        "home": "AVL",
+        "away": "CRY",
+        "minute": 35,
+        "score": "0-2"
+      },
+      "image_path": "assets/generated/live_goal_131_211_1.png",
+      "caption": "\u26bd GOAL! 35' Yeremy (CRY)! AVL 0-2 CRY.\n\nHave him in your team? #FPL #FantasyFootball #FantasyPremierLeague #FPLTwitter #CRY\n\nFollow for the next one.",
+      "queued_at": "2026-12-05T15:40:49.947021+00:00"
     }
   ]
 }
