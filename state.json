@@ -1270,9 +1270,9 @@
       "web_name": "Andr\u00e9s",
       "team": "BHA",
       "now_cost": 55,
-      "status": "a",
-      "news": "",
-      "news_added": "2026-11-14T15:00:05.235535Z"
+      "status": "s",
+      "news": "Suspended until 20 Dec",
+      "news_added": "2026-12-05T19:30:06.458669Z"
     },
     "652": {
       "web_name": "Azeez",
@@ -2654,8 +2654,8 @@
       "web_name": "Hughes",
       "team": "HUL",
       "now_cost": 39,
-      "status": "d",
-      "news": "Groin injury - 50% chance of playing",
+      "status": "a",
+      "news": "",
       "news_added": "2026-08-02T09:00:11.030017Z"
     },
     "279": {
@@ -2686,8 +2686,8 @@
       "web_name": "Giles",
       "team": "HUL",
       "now_cost": 40,
-      "status": "d",
-      "news": "Thigh injury - 75% chance of playing",
+      "status": "a",
+      "news": "",
       "news_added": "2026-12-03T20:00:06.178533Z"
     },
     "283": {
@@ -2742,8 +2742,8 @@
       "web_name": "Crooks",
       "team": "HUL",
       "now_cost": 43,
-      "status": "d",
-      "news": "Head injury - 75% chance of playing",
+      "status": "a",
+      "news": "",
       "news_added": "2026-12-04T18:30:05.945586Z"
     },
     "290": {
@@ -2790,8 +2790,8 @@
       "web_name": "McBurnie",
       "team": "HUL",
       "now_cost": 56,
-      "status": "s",
-      "news": "Suspended until 14 Dec",
+      "status": "a",
+      "news": "",
       "news_added": "2026-12-02T21:30:06.230465Z"
     },
     "296": {
@@ -2886,8 +2886,8 @@
       "web_name": "Mendy",
       "team": "HUL",
       "now_cost": 41,
-      "status": "d",
-      "news": "Head injury - 75% chance of playing",
+      "status": "a",
+      "news": "",
       "news_added": "2026-12-04T18:30:06.286524Z"
     },
     "589": {
@@ -2926,8 +2926,8 @@
       "web_name": "Norton-Cuffy",
       "team": "HUL",
       "now_cost": 39,
-      "status": "d",
-      "news": "Knee injury - 75% chance of playing",
+      "status": "a",
+      "news": "",
       "news_added": "2026-12-03T20:00:06.462766Z"
     },
     "642": {
@@ -3278,8 +3278,8 @@
       "web_name": "Gudmundsson",
       "team": "LEE",
       "now_cost": 45,
-      "status": "d",
-      "news": "Back injury - 50% chance of playing",
+      "status": "a",
+      "news": "",
       "news_added": "2026-12-02T19:30:06.084503Z"
     },
     "332": {
@@ -3318,9 +3318,9 @@
       "web_name": "Okafor",
       "team": "LEE",
       "now_cost": 58,
-      "status": "a",
-      "news": "",
-      "news_added": "2026-10-31T20:00:10.014132Z"
+      "status": "d",
+      "news": "Knock - 75% chance of playing",
+      "news_added": "2026-12-05T19:00:05.944794Z"
     },
     "337": {
       "web_name": "Aaronson",
@@ -3662,9 +3662,9 @@
       "web_name": "Mac Allister",
       "team": "LIV",
       "now_cost": 54,
-      "status": "a",
-      "news": "",
-      "news_added": null
+      "status": "s",
+      "news": "Suspended until 19 Dec",
+      "news_added": "2026-12-05T14:00:06.577452Z"
     },
     "373": {
       "web_name": "C.Jones",
@@ -3766,9 +3766,9 @@
       "web_name": "Barcola",
       "team": "LIV",
       "now_cost": 81,
-      "status": "a",
-      "news": "",
-      "news_added": null
+      "status": "s",
+      "news": "Suspended until 19 Dec",
+      "news_added": "2026-12-05T14:00:06.817305Z"
     },
     "155": {
       "web_name": "Enzo",
@@ -3934,9 +3934,9 @@
       "web_name": "Kova\u010di\u0107",
       "team": "MCI",
       "now_cost": 53,
-      "status": "a",
-      "news": "",
-      "news_added": "2026-10-19T15:30:09.126343Z"
+      "status": "d",
+      "news": "Unspecified injury - 75% chance of playing",
+      "news_added": "2026-12-05T21:30:05.970410Z"
     },
     "407": {
       "web_name": "Echeverri",
@@ -4118,9 +4118,9 @@
       "web_name": "Maguire",
       "team": "MUN",
       "now_cost": 45,
-      "status": "a",
-      "news": "",
-      "news_added": "2026-11-28T21:00:05.849057Z"
+      "status": "d",
+      "news": "Unspecified injury - 75% chance of playing",
+      "news_added": "2026-12-05T19:00:06.023910Z"
     },
     "419": {
       "web_name": "Martinez",
@@ -4134,9 +4134,9 @@
       "web_name": "Yoro",
       "team": "MUN",
       "now_cost": 48,
-      "status": "a",
-      "news": "",
-      "news_added": "2026-11-22T17:00:05.657366Z"
+      "status": "d",
+      "news": "Hamstring injury - 75% chance of playing",
+      "news_added": "2026-12-05T17:00:06.700257Z"
     },
     "421": {
       "web_name": "Heaven",
@@ -4150,8 +4150,8 @@
       "web_name": "Mazraoui",
       "team": "MUN",
       "now_cost": 43,
-      "status": "d",
-      "news": "Illness - 75% chance of playing",
+      "status": "a",
+      "news": "",
       "news_added": "2026-11-30T16:30:06.615649Z"
     },
     "423": {
@@ -4582,8 +4582,8 @@
       "web_name": "Delap",
       "team": "NFO",
       "now_cost": 53,
-      "status": "s",
-      "news": "Suspended until 13 Dec",
+      "status": "a",
+      "news": "",
       "news_added": "2026-12-02T21:00:06.141878Z"
     },
     "201": {
@@ -5419,7 +5419,7 @@
       "news_added": null
     }
   },
-  "last_snapshot_at": "2026-12-05T13:54:36.246203+00:00",
+  "last_snapshot_at": "2026-12-05T21:37:42.744178+00:00",
   "recapped_events": [
     1,
     2,
@@ -5541,6 +5541,68 @@
       "image_path": "assets/generated/injury_batch_1_86970064ea53.png",
       "caption": "\ud83d\udea8 INJURY UPDATES (1):\n\n\ud83d\udea8 Frimpong (LIV) - doubtful: \"Illness - 75% chance of playing\"\n\nDoes this wreck your GW plan? #FPL #PremierLeague #FantasyFootball #FPLCommunity\n\nFollowing along? Hit follow so you don't miss what's next.",
       "created_at": "2026-12-05T13:54:36.307636+00:00",
+      "auto": true
+    },
+    {
+      "key": "status:639:2026-12-05T19:30:06.458669Z",
+      "story": {
+        "type": "status_change",
+        "key": "status:639:2026-12-05T19:30:06.458669Z",
+        "pid": "639",
+        "player": "Andr\u00e9s",
+        "team": "BHA",
+        "status": "suspended",
+        "news": "Suspended until 20 Dec",
+        "category": "suspension"
+      },
+      "image_path": "assets/generated/status_639_2026-12-05T19_30_06.458669Z.png",
+      "caption": "\ud83d\udfe5 SUSPENDED: Andr\u00e9s (BHA) is suspended.\n\"Suspended until 20 Dec\"\n\nWho's covering for him while he's out? #FPL #FPLCommunity #FantasyPremierLeague #FPLFamily\n\nFollow for the next one.",
+      "created_at": "2026-12-05T21:37:42.799479+00:00",
+      "auto": true
+    },
+    {
+      "key": "injury_batch:4:35c4dd551207",
+      "story": {
+        "type": "injury_batch",
+        "key": "injury_batch:4:35c4dd551207",
+        "injuries": [
+          {
+            "pid": "406",
+            "player": "Kova\u010di\u0107",
+            "team": "MCI",
+            "status": "doubtful",
+            "news": "Unspecified injury - 75% chance of playing",
+            "category": "injury"
+          },
+          {
+            "pid": "418",
+            "player": "Maguire",
+            "team": "MUN",
+            "status": "doubtful",
+            "news": "Unspecified injury - 75% chance of playing",
+            "category": "injury"
+          },
+          {
+            "pid": "336",
+            "player": "Okafor",
+            "team": "LEE",
+            "status": "doubtful",
+            "news": "Knock - 75% chance of playing",
+            "category": "injury"
+          },
+          {
+            "pid": "420",
+            "player": "Yoro",
+            "team": "MUN",
+            "status": "doubtful",
+            "news": "Hamstring injury - 75% chance of playing",
+            "category": "injury"
+          }
+        ]
+      },
+      "image_path": "assets/generated/injury_batch_4_35c4dd551207.png",
+      "caption": "\ud83d\udea8 INJURY UPDATES (4):\n\n\ud83d\udea8 Kova\u010di\u0107 (MCI) - doubtful: \"Unspecified injury - 75% chance of playing\"\n\ud83d\udea8 Maguire (MUN) - doubtful: \"Unspecified injury - 75% chance of playing\"\n\ud83d\udea8 Okafor (LEE) - doubtful: \"Knock - 75% chance of playing\"\n\ud83d\udea8 Yoro (MUN) - doubtful: \"Hamstring injury - 75% chance of playing\"\n\nTime for a transfer, or riding it out? #FPL #FPLTwitter #FPLCommunity #FPLFamily\n\nFollowing along? Hit follow so you don't miss what's next.",
+      "created_at": "2026-12-05T21:37:42.843945+00:00",
       "auto": true
     }
   ],
