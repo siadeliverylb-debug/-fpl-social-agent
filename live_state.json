@@ -1833,7 +1833,8 @@
       "136:267:yellow_cards": 1,
       "136:571:goals_scored": 1,
       "136:313:assists": 1,
-      "132:289:yellow_cards": 1
+      "132:289:yellow_cards": 1,
+      "131:52:goals_scored": 1
     },
     "last_goal": {
       "40:h": {
@@ -2621,6 +2622,12 @@
         "team": "IPS",
         "assisted_by": "Clarke",
         "score": "1-1"
+      },
+      "131:h": {
+        "player": "Alysson",
+        "team": "AVL",
+        "assisted_by": null,
+        "score": "1-3"
       }
     },
     "posted_score": {
@@ -3029,7 +3036,7 @@
         0
       ],
       "131": [
-        0,
+        1,
         3
       ],
       "132": [
@@ -4852,7 +4859,9 @@
       "132:642": true,
       "132:68": true,
       "131:211": true,
-      "131:643": true
+      "131:643": true,
+      "131:45": true,
+      "131:223": true
     },
     "bonus_posted": {
       "31": true,
@@ -4997,11 +5006,6 @@
         "value": 1,
         "since": "2026-12-05T15:31:03.069910+00:00",
         "minute": 29
-      },
-      "131:52:goals_scored": {
-        "value": 1,
-        "since": "2026-12-05T16:39:11.866597+00:00",
-        "minute": 79
       },
       "131:630:assists": {
         "value": 1,
@@ -8940,6 +8944,22 @@
       "image_path": "assets/generated/live_kickoff_137.png",
       "caption": "\u26bd KICK-OFF: MUN vs COV.\n\nLet's see what this one brings. #FPL #FPLTips #FantasyFootball #FPLFamily\n\nFollowing along? Hit follow so you don't miss what's next.",
       "queued_at": "2026-12-05T16:35:41.883864+00:00"
+    },
+    {
+      "key": "goal:131:52:1",
+      "story": {
+        "type": "goal",
+        "key": "goal:131:52:1",
+        "player": "Alysson",
+        "team": "AVL",
+        "home": "AVL",
+        "away": "CRY",
+        "minute": 79,
+        "score": "1-3"
+      },
+      "image_path": "assets/generated/live_goal_131_52_1.png",
+      "caption": "\u26bd GOAL! 79' Alysson (AVL)! AVL 1-3 CRY.\n\nBig green arrow incoming for whoever owns him. #FPL #FPLCommunity #FantasyFootball #FantasyPremierLeague #AVL\n\nAsk SIA, our free AI FPL coach, about your team: fantasycoach.org",
+      "queued_at": "2026-12-05T16:42:40.743627+00:00"
     }
   ]
 }
