@@ -1815,7 +1815,8 @@
       "136:592:yellow_cards": 1,
       "136:346:goals_scored": 1,
       "136:598:assists": 1,
-      "132:589:yellow_cards": 1
+      "132:589:yellow_cards": 1,
+      "131:223:goals_scored": 1
     },
     "last_goal": {
       "40:h": {
@@ -2585,6 +2586,12 @@
         "team": "LEE",
         "assisted_by": "Elvedi",
         "score": "1-0"
+      },
+      "131:a": {
+        "player": "Mateta",
+        "team": "CRY",
+        "assisted_by": null,
+        "score": "0-1"
       }
     },
     "posted_score": {
@@ -2994,7 +3001,7 @@
       ],
       "131": [
         0,
-        0
+        1
       ],
       "132": [
         0,
@@ -4892,11 +4899,6 @@
         "value": 1,
         "since": "2026-11-29T15:18:20.887920+00:00",
         "minute": 49
-      },
-      "131:223:goals_scored": {
-        "value": 1,
-        "since": "2026-12-05T15:15:03.690869+00:00",
-        "minute": 13
       },
       "131:153:assists": {
         "value": 1,
@@ -8871,6 +8873,22 @@
       "image_path": "assets/generated/live_goalupdate_assist_136_598_1.png",
       "caption": "\ud83d\udcdd UPDATE (8'): Calvert-Lewin's goal (LEE) was assisted by Elvedi! LEE 1-0 IPS.\n\n#FPL #FPLTips #FPLTwitter #FantasyFootball #LEE\n\nFollowing along? Hit follow so you don't miss what's next.",
       "queued_at": "2026-12-05T15:10:12.467279+00:00"
+    },
+    {
+      "key": "goal:131:223:1",
+      "story": {
+        "type": "goal",
+        "key": "goal:131:223:1",
+        "player": "Mateta",
+        "team": "CRY",
+        "home": "AVL",
+        "away": "CRY",
+        "minute": 13,
+        "score": "0-1"
+      },
+      "image_path": "assets/generated/live_goal_131_223_1.png",
+      "caption": "\u26bd GOAL! 13' Mateta (CRY)! AVL 0-1 CRY.\n\nHave him in your team? #FPL #FantasyFootball #FPLFamily #FantasyPremierLeague #CRY\n\nFollow for the next one.",
+      "queued_at": "2026-12-05T15:18:32.638951+00:00"
     }
   ]
 }
