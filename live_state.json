@@ -1856,7 +1856,8 @@
       "139:614:yellow_cards": 1,
       "133:411:goals_scored": 1,
       "133:387:assists": 1,
-      "133:481:yellow_cards": 1
+      "133:481:yellow_cards": 1,
+      "133:106:goals_scored": 1
     },
     "last_goal": {
       "40:h": {
@@ -2668,6 +2669,12 @@
         "team": "MCI",
         "assisted_by": "O'Reilly",
         "score": "0-1"
+      },
+      "133:h": {
+        "player": "Thiago",
+        "team": "BRE",
+        "assisted_by": null,
+        "score": "1-1"
       }
     },
     "posted_score": {
@@ -3096,7 +3103,7 @@
         0
       ],
       "133": [
-        0,
+        1,
         1
       ],
       "135": [
@@ -5151,11 +5158,6 @@
         "value": 1,
         "since": "2026-12-05T16:48:15.190230+00:00",
         "minute": 87
-      },
-      "133:106:goals_scored": {
-        "value": 1,
-        "since": "2026-12-05T21:48:54.054611+00:00",
-        "minute": 88
       }
     },
     "event_tracking": {
@@ -9046,59 +9048,6 @@
   ],
   "live_queue": [
     {
-      "key": "fulltime:139",
-      "story": {
-        "type": "full_time",
-        "key": "fulltime:139",
-        "home": "NFO",
-        "away": "BHA",
-        "score": "0-0",
-        "minute": 90
-      },
-      "image_path": "assets/generated/live_fulltime_139.png",
-      "caption": "\ud83d\udccb FULL-TIME (90'): NFO 0-0 BHA.\n\nAny big returns from this one? #FPL #FPLCommunity #FPLTips #PremierLeague\n\nFollowing along? Hit follow so you don't miss what's next.",
-      "queued_at": "2026-12-05T21:32:13.286046+00:00"
-    },
-    {
-      "key": "bonus:139",
-      "story": {
-        "type": "bonus_points",
-        "key": "bonus:139",
-        "home": "NFO",
-        "away": "BHA",
-        "score": "0-0",
-        "players": [
-          {
-            "name": "Murillo",
-            "points": 3
-          },
-          {
-            "name": "Verbruggen",
-            "points": 3
-          },
-          {
-            "name": "Vuskovic",
-            "points": 3
-          }
-        ]
-      },
-      "image_path": "assets/generated/live_bonus_139.png",
-      "caption": "\ud83c\udf81 BONUS POINTS confirmed: NFO 0-0 BHA.\nMurillo +3, Verbruggen +3, Vuskovic +3.\n\n#FPL #FantasyFootball #FantasyPremierLeague #FPLCommunity #NFOvBHA\n\nFollow @fantasycoachai so you don't miss the next update.",
-      "queued_at": "2026-12-05T21:32:13.319053+00:00"
-    },
-    {
-      "key": "kickoff:133",
-      "story": {
-        "type": "kickoff",
-        "key": "kickoff:133",
-        "home": "BRE",
-        "away": "MCI"
-      },
-      "image_path": "assets/generated/live_kickoff_133.png",
-      "caption": "\u26bd KICK-OFF: BRE vs MCI.\n\nAny of your players out there? #FPL #FPLTwitter #FantasyPremierLeague #FPLCommunity\n\nIs your team any good? Free AI rating: fantasycoach.org/rate-my-team",
-      "queued_at": "2026-12-05T21:32:13.352837+00:00"
-    },
-    {
       "key": "goal:133:411:1",
       "story": {
         "type": "goal",
@@ -9114,6 +9063,22 @@
       "image_path": "assets/generated/live_goal_133_411_1.png",
       "caption": "\u26bd GOAL! 72' Haaland (MCI)! Assisted by O'Reilly. BRE 0-1 MCI.\n\nHave him in your team? #FPL #FPLTips #PremierLeague #FPLFamily #MCI\n\nAsk SIA, our free AI FPL coach, about your team: fantasycoach.org",
       "queued_at": "2026-12-05T21:35:42.376982+00:00"
+    },
+    {
+      "key": "goal:133:106:1",
+      "story": {
+        "type": "goal",
+        "key": "goal:133:106:1",
+        "player": "Thiago",
+        "team": "BRE",
+        "home": "BRE",
+        "away": "MCI",
+        "minute": 88,
+        "score": "1-1"
+      },
+      "image_path": "assets/generated/live_goal_133_106_1.png",
+      "caption": "\u26bd GOAL! 88' Thiago (BRE)! BRE 1-1 MCI.\n\nWho's benefiting from that in FPL? #FPL #FPLCommunity #FPLFamily #FantasyPremierLeague #BRE\n\nTurn on notifications to catch these as they land.",
+      "queued_at": "2026-12-05T21:52:21.873901+00:00"
     }
   ]
 }
