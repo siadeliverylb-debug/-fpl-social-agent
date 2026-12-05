@@ -8938,22 +8938,6 @@
   ],
   "live_queue": [
     {
-      "key": "goal:137:426:1",
-      "story": {
-        "type": "goal",
-        "key": "goal:137:426:1",
-        "player": "B.Fernandes",
-        "team": "MUN",
-        "home": "MUN",
-        "away": "COV",
-        "minute": 30,
-        "score": "3-0"
-      },
-      "image_path": "assets/generated/live_goal_137_426_1.png",
-      "caption": "\u26bd GOAL! 30' B.Fernandes (MUN)! MUN 3-0 COV.\n\nNailed on captain material? #FPL #FPLTips #FPLFamily #PremierLeague #MUN\n\nFollow @fantasycoachai so you don't miss the next update.",
-      "queued_at": "2026-12-05T17:12:38.297887+00:00"
-    },
-    {
       "key": "goalupdate:assist:137:417:1",
       "story": {
         "type": "goal_update",
