@@ -9000,47 +9000,5 @@
       "ig": "skipped (live event)"
     }
   ],
-  "live_queue": [
-    {
-      "key": "fulltime:137",
-      "story": {
-        "type": "full_time",
-        "key": "fulltime:137",
-        "home": "MUN",
-        "away": "COV",
-        "score": "3-1",
-        "minute": 90
-      },
-      "image_path": "assets/generated/live_fulltime_137.png",
-      "caption": "\ud83d\udccb FULL-TIME (90'): MUN 3-1 COV.\n\nHow did your FPL assets do? #FPL #FPLFamily #FPLCommunity #PremierLeague\n\nMore like this on the feed -- give us a follow.",
-      "queued_at": "2026-12-05T18:36:46.872572+00:00"
-    },
-    {
-      "key": "bonus:137",
-      "story": {
-        "type": "bonus_points",
-        "key": "bonus:137",
-        "home": "MUN",
-        "away": "COV",
-        "score": "3-1",
-        "players": [
-          {
-            "name": "B.Fernandes",
-            "points": 3
-          },
-          {
-            "name": "Cunha",
-            "points": 2
-          },
-          {
-            "name": "Rudoni",
-            "points": 1
-          }
-        ]
-      },
-      "image_path": "assets/generated/live_bonus_137.png",
-      "caption": "\ud83c\udf81 BONUS POINTS confirmed: MUN 3-1 COV.\nB.Fernandes +3, Cunha +2, Rudoni +1.\n\n#FPL #FPLTwitter #FantasyPremierLeague #FPLCommunity #MUNvCOV\n\nFollow for the next one.",
-      "queued_at": "2026-12-05T18:36:46.913553+00:00"
-    }
-  ]
+  "live_queue": []
 }
