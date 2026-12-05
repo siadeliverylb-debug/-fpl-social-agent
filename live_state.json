@@ -8992,22 +8992,5 @@
       "ig": "skipped (live event)"
     }
   ],
-  "live_queue": [
-    {
-      "key": "goal:137:183:1",
-      "story": {
-        "type": "goal",
-        "key": "goal:137:183:1",
-        "player": "Rudoni",
-        "team": "COV",
-        "home": "MUN",
-        "away": "COV",
-        "minute": 53,
-        "score": "3-1"
-      },
-      "image_path": "assets/generated/live_goal_137_183_1.png",
-      "caption": "\u26bd GOAL! 53' Rudoni (COV)! MUN 3-1 COV.\n\nBig green arrow incoming for whoever owns him. #FPL #FPLTwitter #PremierLeague #FantasyFootball #COV\n\nFollowing along? Hit follow so you don't miss what's next.",
-      "queued_at": "2026-12-05T17:55:27.906879+00:00"
-    }
-  ]
+  "live_queue": []
 }
