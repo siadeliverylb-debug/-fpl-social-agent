@@ -8938,23 +8938,6 @@
   ],
   "live_queue": [
     {
-      "key": "goal:136:346:2",
-      "story": {
-        "type": "goal",
-        "key": "goal:136:346:2",
-        "player": "Calvert-Lewin",
-        "team": "LEE",
-        "home": "LEE",
-        "away": "IPS",
-        "minute": 90,
-        "score": "2-1",
-        "assisted_by": "Nmecha"
-      },
-      "image_path": "assets/generated/live_goal_136_346_2.png",
-      "caption": "\u26bd GOAL! 90' Calvert-Lewin (LEE)! Assisted by Nmecha. LEE 2-1 IPS.\n\nNailed on captain material? #FPL #FPLTips #FPLTwitter #FPLFamily #LEE\n\nFollow @fantasycoachai so you don't miss the next update.",
-      "queued_at": "2026-12-05T16:55:17.766829+00:00"
-    },
-    {
       "key": "fulltime:136",
       "story": {
         "type": "full_time",
