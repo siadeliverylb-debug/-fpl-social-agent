@@ -8747,22 +8747,5 @@
       "ig": "skipped (live event)"
     }
   ],
-  "live_queue": [
-    {
-      "key": "red_card:134:627:1",
-      "story": {
-        "type": "red_card",
-        "key": "red_card:134:627:1",
-        "player": "Barcola",
-        "team": "LIV",
-        "home": "CHE",
-        "away": "LIV",
-        "minute": 60,
-        "score": "0-0"
-      },
-      "image_path": "assets/generated/live_red_card_134_627_1.png",
-      "caption": "\ud83d\udfe5 RED CARD! 60' Barcola (LIV) is sent off! CHE 0-0 LIV.\n\nThat's a missed fixture (or more) coming up. #FPL #FPLTips #FPLFamily #FantasyPremierLeague #LIV\n\nFree AI advice for your own squad: fantasycoach.org",
-      "queued_at": "2026-12-05T13:53:15.012723+00:00"
-    }
-  ]
+  "live_queue": []
 }
