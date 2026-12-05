@@ -400,6 +400,46 @@
       "130": {
         "started": true,
         "finished_provisional": true
+      },
+      "134": {
+        "started": true,
+        "finished_provisional": false
+      },
+      "131": {
+        "started": false,
+        "finished_provisional": false
+      },
+      "132": {
+        "started": false,
+        "finished_provisional": false
+      },
+      "136": {
+        "started": false,
+        "finished_provisional": false
+      },
+      "137": {
+        "started": false,
+        "finished_provisional": false
+      },
+      "139": {
+        "started": false,
+        "finished_provisional": false
+      },
+      "133": {
+        "started": false,
+        "finished_provisional": false
+      },
+      "135": {
+        "started": false,
+        "finished_provisional": false
+      },
+      "138": {
+        "started": false,
+        "finished_provisional": false
+      },
+      "140": {
+        "started": false,
+        "finished_provisional": false
       }
     },
     "stats": {
@@ -1710,7 +1750,60 @@
       "130:254:assists": 1,
       "130:112:yellow_cards": 1,
       "130:250:yellow_cards": 1,
-      "130:650:yellow_cards": 1
+      "130:650:yellow_cards": 1,
+      "134:159:goals_scored": 1,
+      "134:156:assists": 1,
+      "134:149:yellow_cards": 1,
+      "134:154:yellow_cards": 1,
+      "134:372:yellow_cards": 1,
+      "134:579:yellow_cards": 1,
+      "134:627:yellow_cards": 1,
+      "134:28:saves": 1,
+      "134:350:saves": 2,
+      "134:159:bonus": 3,
+      "134:156:bonus": 2,
+      "134:379:bonus": 1,
+      "134:159:bps": 32,
+      "134:156:bps": 16,
+      "134:28:bps": 8,
+      "134:161:bps": 8,
+      "134:136:bps": 7,
+      "134:40:bps": 5,
+      "134:151:bps": 5,
+      "134:152:bps": 5,
+      "134:583:bps": 4,
+      "134:149:bps": -1,
+      "134:154:bps": -1,
+      "134:379:bps": 11,
+      "134:356:bps": 10,
+      "134:350:bps": 6,
+      "134:362:bps": 6,
+      "134:368:bps": 6,
+      "134:372:bps": 6,
+      "134:377:bps": 6,
+      "134:627:bps": 3,
+      "134:366:bps": 1,
+      "134:358:bps": -1,
+      "134:159:defensive_contribution": 10,
+      "134:151:defensive_contribution": 6,
+      "134:161:defensive_contribution": 6,
+      "134:152:defensive_contribution": 4,
+      "134:154:defensive_contribution": 4,
+      "134:136:defensive_contribution": 3,
+      "134:156:defensive_contribution": 3,
+      "134:40:defensive_contribution": 2,
+      "134:583:defensive_contribution": 2,
+      "134:149:defensive_contribution": 1,
+      "134:579:defensive_contribution": 10,
+      "134:372:defensive_contribution": 8,
+      "134:627:defensive_contribution": 7,
+      "134:366:defensive_contribution": 6,
+      "134:377:defensive_contribution": 5,
+      "134:356:defensive_contribution": 4,
+      "134:362:defensive_contribution": 4,
+      "134:358:defensive_contribution": 3,
+      "134:368:defensive_contribution": 2,
+      "134:379:defensive_contribution": 1
     },
     "last_goal": {
       "40:h": {
@@ -2870,6 +2963,46 @@
       "130": [
         1,
         1
+      ],
+      "134": [
+        0,
+        0
+      ],
+      "131": [
+        0,
+        0
+      ],
+      "132": [
+        0,
+        0
+      ],
+      "136": [
+        0,
+        0
+      ],
+      "137": [
+        0,
+        0
+      ],
+      "139": [
+        0,
+        0
+      ],
+      "133": [
+        0,
+        0
+      ],
+      "135": [
+        0,
+        0
+      ],
+      "138": [
+        0,
+        0
+      ],
+      "140": [
+        0,
+        0
       ]
     },
     "subs_seen": {
@@ -3859,7 +3992,17 @@
       "122": true,
       "123": true,
       "129": true,
-      "130": true
+      "130": true,
+      "134": true,
+      "131": true,
+      "132": true,
+      "136": true,
+      "137": true,
+      "139": true,
+      "133": true,
+      "135": true,
+      "138": true,
+      "140": true
     },
     "subs_off_seen": {
       "31:34": true,
@@ -4709,9 +4852,9 @@
       }
     },
     "event_tracking": {
-      "prev": 12,
-      "prev_since": "2026-12-02T10:43:58.062347+00:00",
-      "current": 13
+      "prev": 13,
+      "prev_since": "2026-12-05T13:45:42.420864+00:00",
+      "current": 14
     }
   },
   "live_post_log": [
