@@ -29,7 +29,7 @@
     "4": {
       "web_name": "Gabriel",
       "team": "ARS",
-      "now_cost": 81,
+      "now_cost": 82,
       "status": "a",
       "news": "",
       "news_added": null
@@ -389,7 +389,7 @@
     "52": {
       "web_name": "Alysson",
       "team": "AVL",
-      "now_cost": 49,
+      "now_cost": 50,
       "status": "a",
       "news": "",
       "news_added": "2026-09-19T11:30:09.355376Z"
@@ -541,7 +541,7 @@
     "58": {
       "web_name": "Forster",
       "team": "BOU",
-      "now_cost": 40,
+      "now_cost": 39,
       "status": "a",
       "news": "",
       "news_added": null
@@ -621,7 +621,7 @@
     "68": {
       "web_name": "Tavernier",
       "team": "BOU",
-      "now_cost": 69,
+      "now_cost": 70,
       "status": "a",
       "news": "",
       "news_added": null
@@ -685,7 +685,7 @@
     "76": {
       "web_name": "T\u00f3th.A",
       "team": "BOU",
-      "now_cost": 49,
+      "now_cost": 48,
       "status": "i",
       "news": "Hamstring injury - Unknown return date",
       "news_added": "2026-10-23T11:30:09.133819Z"
@@ -709,7 +709,7 @@
     "79": {
       "web_name": "Evanilson",
       "team": "BOU",
-      "now_cost": 67,
+      "now_cost": 68,
       "status": "a",
       "news": "",
       "news_added": null
@@ -749,7 +749,7 @@
     "608": {
       "web_name": "Jebbison",
       "team": "BOU",
-      "now_cost": 50,
+      "now_cost": 49,
       "status": "a",
       "news": "",
       "news_added": null
@@ -853,7 +853,7 @@
     "94": {
       "web_name": "Schade",
       "team": "BRE",
-      "now_cost": 60,
+      "now_cost": 59,
       "status": "a",
       "news": "",
       "news_added": "2026-10-10T16:30:08.848962Z"
@@ -1197,7 +1197,7 @@
     "138": {
       "web_name": "Kostoulas",
       "team": "BHA",
-      "now_cost": 56,
+      "now_cost": 55,
       "status": "a",
       "news": "",
       "news_added": null
@@ -1733,7 +1733,7 @@
     "187": {
       "web_name": "Eccles",
       "team": "COV",
-      "now_cost": 48,
+      "now_cost": 47,
       "status": "i",
       "news": "Ankle injury - Unknown return date",
       "news_added": "2026-09-10T18:30:08.877110Z"
@@ -2173,7 +2173,7 @@
     "209": {
       "web_name": "Johnson",
       "team": "EVE",
-      "now_cost": 58,
+      "now_cost": 57,
       "status": "a",
       "news": "",
       "news_added": null
@@ -2525,7 +2525,7 @@
     "272": {
       "web_name": "Kusi-Asare",
       "team": "FUL",
-      "now_cost": 43,
+      "now_cost": 42,
       "status": "a",
       "news": "",
       "news_added": null
@@ -2645,7 +2645,7 @@
     "277": {
       "web_name": "Egan",
       "team": "HUL",
-      "now_cost": 40,
+      "now_cost": 39,
       "status": "a",
       "news": "",
       "news_added": null
@@ -3389,7 +3389,7 @@
     "346": {
       "web_name": "Calvert-Lewin",
       "team": "LEE",
-      "now_cost": 61,
+      "now_cost": 62,
       "status": "a",
       "news": "",
       "news_added": "2026-11-05T18:30:07.960444Z"
@@ -3421,7 +3421,7 @@
     "385": {
       "web_name": "Trafford",
       "team": "LEE",
-      "now_cost": 51,
+      "now_cost": 52,
       "status": "a",
       "news": "",
       "news_added": null
@@ -3445,7 +3445,7 @@
     "604": {
       "web_name": "Cresswell",
       "team": "LEE",
-      "now_cost": 45,
+      "now_cost": 44,
       "status": "a",
       "news": "",
       "news_added": null
@@ -3613,7 +3613,7 @@
     "366": {
       "web_name": "Wirtz",
       "team": "LIV",
-      "now_cost": 78,
+      "now_cost": 79,
       "status": "a",
       "news": "",
       "news_added": "2026-10-25T17:00:09.888666Z"
@@ -3621,7 +3621,7 @@
     "367": {
       "web_name": "Gakpo",
       "team": "LIV",
-      "now_cost": 71,
+      "now_cost": 70,
       "status": "i",
       "news": "Calf injury - Expected back 5 Dec",
       "news_added": "2026-11-22T16:30:05.520808Z"
@@ -3733,7 +3733,7 @@
     "381": {
       "web_name": "Koumas",
       "team": "LIV",
-      "now_cost": 50,
+      "now_cost": 49,
       "status": "a",
       "news": "",
       "news_added": null
@@ -4397,7 +4397,7 @@
     "453": {
       "web_name": "Barnes",
       "team": "NEW",
-      "now_cost": 62,
+      "now_cost": 63,
       "status": "a",
       "news": "",
       "news_added": null
@@ -4597,7 +4597,7 @@
     "467": {
       "web_name": "Sels",
       "team": "NFO",
-      "now_cost": 50,
+      "now_cost": 49,
       "status": "a",
       "news": "",
       "news_added": null
@@ -4885,7 +4885,7 @@
     "497": {
       "web_name": "Dubravka",
       "team": "TOT",
-      "now_cost": 39,
+      "now_cost": 38,
       "status": "a",
       "news": "",
       "news_added": null
@@ -4973,7 +4973,7 @@
     "510": {
       "web_name": "Rowswell",
       "team": "TOT",
-      "now_cost": 40,
+      "now_cost": 39,
       "status": "a",
       "news": "",
       "news_added": null
@@ -4989,7 +4989,7 @@
     "512": {
       "web_name": "Kudus",
       "team": "TOT",
-      "now_cost": 66,
+      "now_cost": 65,
       "status": "a",
       "news": "",
       "news_added": "2026-07-23T12:01:23.848657Z"
@@ -5045,7 +5045,7 @@
     "519": {
       "web_name": "Gallagher",
       "team": "TOT",
-      "now_cost": 53,
+      "now_cost": 52,
       "status": "a",
       "news": "",
       "news_added": null
@@ -5277,7 +5277,7 @@
     "544": {
       "web_name": "Xhaka",
       "team": "SUN",
-      "now_cost": 53,
+      "now_cost": 52,
       "status": "i",
       "news": "Calf injury - Unknown return date",
       "news_added": "2026-11-08T14:30:09.504002Z"
@@ -5419,7 +5419,7 @@
       "news_added": null
     }
   },
-  "last_snapshot_at": "2026-12-04T23:23:40.850872+00:00",
+  "last_snapshot_at": "2026-12-05T04:33:12.977449+00:00",
   "recapped_events": [
     1,
     2,
