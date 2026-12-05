@@ -423,10 +423,10 @@
       },
       "139": {
         "started": true,
-        "finished_provisional": false
+        "finished_provisional": true
       },
       "133": {
-        "started": false,
+        "started": true,
         "finished_provisional": false
       },
       "135": {
@@ -1851,7 +1851,9 @@
       "137:91:yellow_cards": 1,
       "137:584:yellow_cards": 1,
       "137:415:yellow_cards": 1,
-      "139:639:yellow_cards": 1
+      "139:639:yellow_cards": 1,
+      "139:581:yellow_cards": 1,
+      "139:614:yellow_cards": 1
     },
     "last_goal": {
       "40:h": {
@@ -4042,7 +4044,14 @@
       "139:478": true,
       "139:123": true,
       "139:138": true,
-      "139:482": true
+      "139:482": true,
+      "133:94": true,
+      "133:102": true,
+      "133:391": true,
+      "133:398": true,
+      "133:400": true,
+      "133:616": true,
+      "133:620": true
     },
     "subs_baselined": {
       "31": true,
@@ -4955,7 +4964,14 @@
       "137:185": true,
       "137:188": true,
       "137:194": true,
-      "137:656": true
+      "137:656": true,
+      "133:86": true,
+      "133:105": true,
+      "133:155": true,
+      "133:237": true,
+      "133:397": true,
+      "133:406": true,
+      "133:565": true
     },
     "bonus_posted": {
       "31": true,
@@ -5062,7 +5078,8 @@
       "136": true,
       "131": true,
       "132": true,
-      "137": true
+      "137": true,
+      "139": true
     },
     "goal_pending": {
       "44:204:goals_scored": {
@@ -5119,6 +5136,16 @@
         "value": 1,
         "since": "2026-12-05T16:48:15.190230+00:00",
         "minute": 87
+      },
+      "133:411:goals_scored": {
+        "value": 1,
+        "since": "2026-12-05T21:32:13.120939+00:00",
+        "minute": 72
+      },
+      "133:387:assists": {
+        "value": 1,
+        "since": "2026-12-05T21:32:13.120964+00:00",
+        "minute": 72
       }
     },
     "event_tracking": {
@@ -9007,5 +9034,59 @@
       "ig": "skipped (live event)"
     }
   ],
-  "live_queue": []
+  "live_queue": [
+    {
+      "key": "fulltime:139",
+      "story": {
+        "type": "full_time",
+        "key": "fulltime:139",
+        "home": "NFO",
+        "away": "BHA",
+        "score": "0-0",
+        "minute": 90
+      },
+      "image_path": "assets/generated/live_fulltime_139.png",
+      "caption": "\ud83d\udccb FULL-TIME (90'): NFO 0-0 BHA.\n\nAny big returns from this one? #FPL #FPLCommunity #FPLTips #PremierLeague\n\nFollowing along? Hit follow so you don't miss what's next.",
+      "queued_at": "2026-12-05T21:32:13.286046+00:00"
+    },
+    {
+      "key": "bonus:139",
+      "story": {
+        "type": "bonus_points",
+        "key": "bonus:139",
+        "home": "NFO",
+        "away": "BHA",
+        "score": "0-0",
+        "players": [
+          {
+            "name": "Murillo",
+            "points": 3
+          },
+          {
+            "name": "Verbruggen",
+            "points": 3
+          },
+          {
+            "name": "Vuskovic",
+            "points": 3
+          }
+        ]
+      },
+      "image_path": "assets/generated/live_bonus_139.png",
+      "caption": "\ud83c\udf81 BONUS POINTS confirmed: NFO 0-0 BHA.\nMurillo +3, Verbruggen +3, Vuskovic +3.\n\n#FPL #FantasyFootball #FantasyPremierLeague #FPLCommunity #NFOvBHA\n\nFollow @fantasycoachai so you don't miss the next update.",
+      "queued_at": "2026-12-05T21:32:13.319053+00:00"
+    },
+    {
+      "key": "kickoff:133",
+      "story": {
+        "type": "kickoff",
+        "key": "kickoff:133",
+        "home": "BRE",
+        "away": "MCI"
+      },
+      "image_path": "assets/generated/live_kickoff_133.png",
+      "caption": "\u26bd KICK-OFF: BRE vs MCI.\n\nAny of your players out there? #FPL #FPLTwitter #FantasyPremierLeague #FPLCommunity\n\nIs your team any good? Free AI rating: fantasycoach.org/rate-my-team",
+      "queued_at": "2026-12-05T21:32:13.352837+00:00"
+    }
+  ]
 }
