@@ -262,9 +262,9 @@
       "web_name": "Mings",
       "team": "AVL",
       "now_cost": 45,
-      "status": "a",
-      "news": "",
-      "news_added": null
+      "status": "d",
+      "news": "Hamstring injury - 75% chance of playing",
+      "news_added": "2026-12-06T10:00:05.141137Z"
     },
     "34": {
       "web_name": "Pau",
@@ -5435,7 +5435,7 @@
       "news_added": null
     }
   },
-  "last_snapshot_at": "2026-12-06T02:51:16.962563+00:00",
+  "last_snapshot_at": "2026-12-06T11:06:06.887749+00:00",
   "recapped_events": [
     1,
     2,
@@ -5640,6 +5640,27 @@
       "image_path": "assets/generated/injury_batch_1_a785bdbf3c99.png",
       "caption": "\ud83d\udea8 INJURY UPDATES (1):\n\n\ud83d\udea8 Shaw (MUN) - doubtful: \"Unspecified injury - 50% chance of playing\"\n\nDoes this wreck your GW plan? #FPL #FantasyPremierLeague #FPLTwitter #FPLFamily\n\nFollowing along? Hit follow so you don't miss what's next.",
       "created_at": "2026-12-06T02:51:17.035343+00:00",
+      "auto": true
+    },
+    {
+      "key": "injury_batch:1:b6692ea5df92",
+      "story": {
+        "type": "injury_batch",
+        "key": "injury_batch:1:b6692ea5df92",
+        "injuries": [
+          {
+            "pid": "33",
+            "player": "Mings",
+            "team": "AVL",
+            "status": "doubtful",
+            "news": "Hamstring injury - 75% chance of playing",
+            "category": "injury"
+          }
+        ]
+      },
+      "image_path": "assets/generated/injury_batch_1_b6692ea5df92.png",
+      "caption": "\ud83d\udea8 INJURY UPDATES (1):\n\n\ud83d\udea8 Mings (AVL) - doubtful: \"Hamstring injury - 75% chance of playing\"\n\nDoes this wreck your GW plan? #FPL #FPLFamily #FantasyPremierLeague #FantasyFootball\n\nFollowing along? Hit follow so you don't miss what's next.",
+      "created_at": "2026-12-06T11:06:06.959792+00:00",
       "auto": true
     }
   ],
