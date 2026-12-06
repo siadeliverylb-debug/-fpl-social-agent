@@ -430,16 +430,16 @@
         "finished_provisional": true
       },
       "135": {
-        "started": false,
-        "finished_provisional": false
+        "started": true,
+        "finished_provisional": true
       },
       "138": {
-        "started": false,
-        "finished_provisional": false
+        "started": true,
+        "finished_provisional": true
       },
       "140": {
-        "started": false,
-        "finished_provisional": false
+        "started": true,
+        "finished_provisional": true
       }
     },
     "stats": {
@@ -1858,7 +1858,32 @@
       "133:387:assists": 1,
       "133:481:yellow_cards": 1,
       "133:106:goals_scored": 1,
-      "133:102:yellow_cards": 1
+      "133:102:yellow_cards": 1,
+      "135:236:goals_scored": 1,
+      "135:249:goals_scored": 1,
+      "135:256:goals_scored": 1,
+      "135:635:goals_scored": 1,
+      "135:230:assists": 1,
+      "135:245:assists": 1,
+      "135:271:assists": 1,
+      "135:580:assists": 1,
+      "135:245:yellow_cards": 1,
+      "135:257:yellow_cards": 1,
+      "135:271:yellow_cards": 1,
+      "138:534:goals_scored": 1,
+      "138:553:assists": 1,
+      "138:448:yellow_cards": 1,
+      "138:501:yellow_cards": 1,
+      "138:533:yellow_cards": 1,
+      "138:534:yellow_cards": 1,
+      "138:593:red_cards": 1,
+      "140:512:goals_scored": 1,
+      "140:4:goals_scored": 1,
+      "140:502:assists": 1,
+      "140:13:assists": 1,
+      "140:455:yellow_cards": 1,
+      "140:515:yellow_cards": 1,
+      "140:31:yellow_cards": 1
     },
     "last_goal": {
       "40:h": {
@@ -2676,6 +2701,36 @@
         "team": "BRE",
         "assisted_by": null,
         "score": "1-1"
+      },
+      "135:h": {
+        "player": "Barry",
+        "team": "EVE",
+        "assisted_by": null,
+        "score": "2-0"
+      },
+      "135:a": {
+        "player": "Larsson",
+        "team": "FUL",
+        "assisted_by": null,
+        "score": "2-2"
+      },
+      "138:a": {
+        "player": "Hume",
+        "team": "SUN",
+        "assisted_by": "Isidor",
+        "score": "0-1"
+      },
+      "140:h": {
+        "player": "Kudus",
+        "team": "TOT",
+        "assisted_by": "Robertson",
+        "score": "1-0"
+      },
+      "140:a": {
+        "player": "Gabriel",
+        "team": "ARS",
+        "assisted_by": "Rice",
+        "score": "1-1"
       }
     },
     "posted_score": {
@@ -3108,16 +3163,16 @@
         1
       ],
       "135": [
-        0,
-        0
+        2,
+        2
       ],
       "138": [
         0,
-        0
+        1
       ],
       "140": [
-        0,
-        0
+        1,
+        1
       ]
     },
     "subs_seen": {
@@ -4071,7 +4126,30 @@
       "133:620": true,
       "133:399": true,
       "133:97": true,
-      "133:100": true
+      "133:100": true,
+      "135:242": true,
+      "135:244": true,
+      "135:256": true,
+      "135:261": true,
+      "135:263": true,
+      "135:266": true,
+      "135:268": true,
+      "138:405": true,
+      "138:457": true,
+      "138:458": true,
+      "138:551": true,
+      "138:593": true,
+      "138:634": true,
+      "138:668": true,
+      "140:7": true,
+      "140:9": true,
+      "140:17": true,
+      "140:20": true,
+      "140:25": true,
+      "140:401": true,
+      "140:520": true,
+      "140:521": true,
+      "140:522": true
     },
     "subs_baselined": {
       "31": true,
@@ -5103,7 +5181,10 @@
       "132": true,
       "137": true,
       "139": true,
-      "133": true
+      "133": true,
+      "135": true,
+      "138": true,
+      "140": true
     },
     "goal_pending": {
       "44:204:goals_scored": {
@@ -9048,5 +9129,360 @@
       "ig": "skipped (live event)"
     }
   ],
-  "live_queue": []
+  "live_queue": [
+    {
+      "key": "kickoff:135",
+      "story": {
+        "type": "kickoff",
+        "key": "kickoff:135",
+        "home": "EVE",
+        "away": "FUL"
+      },
+      "image_path": "assets/generated/live_kickoff_135.png",
+      "caption": "\u26bd KICK-OFF: EVE vs FUL.\n\nWho are you backing for returns? #FPL #FantasyFootball #FPLCommunity #FantasyPremierLeague\n\nIs your team any good? Free AI rating: fantasycoach.org/rate-my-team",
+      "queued_at": "2026-12-06T18:55:21.167504+00:00"
+    },
+    {
+      "key": "goal:135:236:1",
+      "story": {
+        "type": "goal",
+        "key": "goal:135:236:1",
+        "player": "Dewsbury-Hall",
+        "team": "EVE",
+        "home": "EVE",
+        "away": "FUL",
+        "minute": 90,
+        "score": "1-0"
+      },
+      "image_path": "assets/generated/live_goal_135_236_1.png",
+      "caption": "\u26bd GOAL! 90' Dewsbury-Hall (EVE)! EVE 1-0 FUL.\n\nNailed on captain material? #FPL #FPLCommunity #FPLFamily #FPLTwitter #EVE\n\nFree AI advice for your own squad: fantasycoach.org",
+      "queued_at": "2026-12-06T18:55:21.212485+00:00"
+    },
+    {
+      "key": "goal:135:249:1",
+      "story": {
+        "type": "goal",
+        "key": "goal:135:249:1",
+        "player": "Barry",
+        "team": "EVE",
+        "home": "EVE",
+        "away": "FUL",
+        "minute": 90,
+        "score": "2-0"
+      },
+      "image_path": "assets/generated/live_goal_135_249_1.png",
+      "caption": "\u26bd GOAL! 90' Barry (EVE)! EVE 2-0 FUL.\n\nBig green arrow incoming for whoever owns him. #FPL #FPLTwitter #FPLTips #FantasyPremierLeague #EVE\n\nIs your team any good? Free AI rating: fantasycoach.org/rate-my-team",
+      "queued_at": "2026-12-06T18:55:21.258360+00:00"
+    },
+    {
+      "key": "assist:135:230:1",
+      "story": {
+        "type": "assist",
+        "key": "assist:135:230:1",
+        "player": "Branthwaite",
+        "team": "EVE",
+        "home": "EVE",
+        "away": "FUL",
+        "minute": 90,
+        "score": "2-0"
+      },
+      "image_path": "assets/generated/live_assist_135_230_1.png",
+      "caption": "\ud83c\udfaf ASSIST! 90' Branthwaite (EVE) with the assist! EVE 2-0 FUL.\n\nAttacking returns keep coming for him. #FPL #FantasyPremierLeague #PremierLeague #FPLTwitter #EVE\n\nFollow @fantasycoachai so you don't miss the next update.",
+      "queued_at": "2026-12-06T18:55:21.303748+00:00"
+    },
+    {
+      "key": "assist:135:245:1",
+      "story": {
+        "type": "assist",
+        "key": "assist:135:245:1",
+        "player": "Dibling",
+        "team": "EVE",
+        "home": "EVE",
+        "away": "FUL",
+        "minute": 90,
+        "score": "2-0"
+      },
+      "image_path": "assets/generated/live_assist_135_245_1.png",
+      "caption": "\ud83c\udfaf ASSIST! 90' Dibling (EVE) with the assist! EVE 2-0 FUL.\n\nUnderrated FPL pick, or expected? #FPL #PremierLeague #FPLFamily #FPLTips #EVE\n\nAsk SIA, our free AI FPL coach, about your team: fantasycoach.org",
+      "queued_at": "2026-12-06T18:55:21.348924+00:00"
+    },
+    {
+      "key": "goal:135:256:1",
+      "story": {
+        "type": "goal",
+        "key": "goal:135:256:1",
+        "player": "Tete",
+        "team": "FUL",
+        "home": "EVE",
+        "away": "FUL",
+        "minute": 90,
+        "score": "2-1"
+      },
+      "image_path": "assets/generated/live_goal_135_256_1.png",
+      "caption": "\u26bd GOAL! 90' Tete (FUL)! EVE 2-1 FUL.\n\nBig green arrow incoming for whoever owns him. #FPL #FPLTwitter #PremierLeague #FPLFamily #FUL\n\nRate your FPL team out of 10, free: fantasycoach.org/rate-my-team",
+      "queued_at": "2026-12-06T18:55:21.394022+00:00"
+    },
+    {
+      "key": "goal:135:635:1",
+      "story": {
+        "type": "goal",
+        "key": "goal:135:635:1",
+        "player": "Larsson",
+        "team": "FUL",
+        "home": "EVE",
+        "away": "FUL",
+        "minute": 90,
+        "score": "2-2"
+      },
+      "image_path": "assets/generated/live_goal_135_635_1.png",
+      "caption": "\u26bd GOAL! 90' Larsson (FUL)! EVE 2-2 FUL.\n\nWho's benefiting from that in FPL? #FPL #FPLFamily #FantasyFootball #FPLTwitter #FUL\n\nFollowing along? Hit follow so you don't miss what's next.",
+      "queued_at": "2026-12-06T18:55:21.439336+00:00"
+    },
+    {
+      "key": "assist:135:271:1",
+      "story": {
+        "type": "assist",
+        "key": "assist:135:271:1",
+        "player": "Muniz",
+        "team": "FUL",
+        "home": "EVE",
+        "away": "FUL",
+        "minute": 90,
+        "score": "2-2"
+      },
+      "image_path": "assets/generated/live_assist_135_271_1.png",
+      "caption": "\ud83c\udfaf ASSIST! 90' Muniz (FUL) with the assist! EVE 2-2 FUL.\n\nUnderrated FPL pick, or expected? #FPL #FPLTwitter #FPLTips #FPLFamily #FUL\n\nFollow for the next one.",
+      "queued_at": "2026-12-06T18:55:21.485111+00:00"
+    },
+    {
+      "key": "assist:135:580:1",
+      "story": {
+        "type": "assist",
+        "key": "assist:135:580:1",
+        "player": "Charles",
+        "team": "FUL",
+        "home": "EVE",
+        "away": "FUL",
+        "minute": 90,
+        "score": "2-2"
+      },
+      "image_path": "assets/generated/live_assist_135_580_1.png",
+      "caption": "\ud83c\udfaf ASSIST! 90' Charles (FUL) with the assist! EVE 2-2 FUL.\n\nQuietly racking up the returns. #FPL #FPLTwitter #FPLCommunity #PremierLeague #FUL\n\nMore like this on the feed -- give us a follow.",
+      "queued_at": "2026-12-06T18:55:21.533425+00:00"
+    },
+    {
+      "key": "fulltime:135",
+      "story": {
+        "type": "full_time",
+        "key": "fulltime:135",
+        "home": "EVE",
+        "away": "FUL",
+        "score": "2-2",
+        "minute": 90
+      },
+      "image_path": "assets/generated/live_fulltime_135.png",
+      "caption": "\ud83d\udccb FULL-TIME (90'): EVE 2-2 FUL.\n\nHow did your FPL assets do? #FPL #FPLFamily #PremierLeague #FPLTwitter\n\nFree AI advice for your own squad: fantasycoach.org",
+      "queued_at": "2026-12-06T18:55:21.579077+00:00"
+    },
+    {
+      "key": "bonus:135",
+      "story": {
+        "type": "bonus_points",
+        "key": "bonus:135",
+        "home": "EVE",
+        "away": "FUL",
+        "score": "2-2",
+        "players": [
+          {
+            "name": "Dewsbury-Hall",
+            "points": 3
+          },
+          {
+            "name": "Barry",
+            "points": 2
+          },
+          {
+            "name": "Charles",
+            "points": 2
+          }
+        ]
+      },
+      "image_path": "assets/generated/live_bonus_135.png",
+      "caption": "\ud83c\udf81 BONUS POINTS confirmed: EVE 2-2 FUL.\nDewsbury-Hall +3, Barry +2, Charles +2.\n\n#FPL #FPLCommunity #FantasyFootball #FPLTwitter #EVEvFUL\n\nAsk SIA, our free AI FPL coach, about your team: fantasycoach.org",
+      "queued_at": "2026-12-06T18:55:21.624786+00:00"
+    },
+    {
+      "key": "kickoff:138",
+      "story": {
+        "type": "kickoff",
+        "key": "kickoff:138",
+        "home": "NEW",
+        "away": "SUN"
+      },
+      "image_path": "assets/generated/live_kickoff_138.png",
+      "caption": "\u26bd KICK-OFF: NEW vs SUN.\n\nLet's see what this one brings. #FPL #PremierLeague #FantasyFootball #FPLFamily\n\nFollow @fantasycoachai so you don't miss the next update.",
+      "queued_at": "2026-12-06T18:55:21.670549+00:00"
+    },
+    {
+      "key": "red_card:138:593:1",
+      "story": {
+        "type": "red_card",
+        "key": "red_card:138:593:1",
+        "player": "Dedi\u0107",
+        "team": "NEW",
+        "home": "NEW",
+        "away": "SUN",
+        "minute": 90,
+        "score": "0-0"
+      },
+      "image_path": "assets/generated/live_red_card_138_593_1.png",
+      "caption": "\ud83d\udfe5 RED CARD! 90' Dedi\u0107 (NEW) is sent off! NEW 0-0 SUN.\n\nThat's a missed fixture (or more) coming up. #FPL #FPLFamily #FPLCommunity #FantasyPremierLeague #NEW\n\nFollow for the next one.",
+      "queued_at": "2026-12-06T18:55:21.716408+00:00"
+    },
+    {
+      "key": "goal:138:534:1",
+      "story": {
+        "type": "goal",
+        "key": "goal:138:534:1",
+        "player": "Hume",
+        "team": "SUN",
+        "home": "NEW",
+        "away": "SUN",
+        "minute": 90,
+        "score": "0-1",
+        "assisted_by": "Isidor"
+      },
+      "image_path": "assets/generated/live_goal_138_534_1.png",
+      "caption": "\u26bd GOAL! 90' Hume (SUN)! Assisted by Isidor. NEW 0-1 SUN.\n\nBig green arrow incoming for whoever owns him. #FPL #FantasyPremierLeague #FPLTips #FPLFamily #SUN\n\nFree AI advice for your own squad: fantasycoach.org",
+      "queued_at": "2026-12-06T18:55:21.762915+00:00"
+    },
+    {
+      "key": "fulltime:138",
+      "story": {
+        "type": "full_time",
+        "key": "fulltime:138",
+        "home": "NEW",
+        "away": "SUN",
+        "score": "0-1",
+        "minute": 90
+      },
+      "image_path": "assets/generated/live_fulltime_138.png",
+      "caption": "\ud83d\udccb FULL-TIME (90'): NEW 0-1 SUN.\n\nHow did your FPL assets do? #FPL #FPLTips #FPLCommunity #FPLFamily\n\nMore like this on the feed -- give us a follow.",
+      "queued_at": "2026-12-06T18:55:21.808822+00:00"
+    },
+    {
+      "key": "bonus:138",
+      "story": {
+        "type": "bonus_points",
+        "key": "bonus:138",
+        "home": "NEW",
+        "away": "SUN",
+        "score": "0-1",
+        "players": [
+          {
+            "name": "Hume",
+            "points": 3
+          },
+          {
+            "name": "Roefs",
+            "points": 2
+          },
+          {
+            "name": "Mukiele",
+            "points": 1
+          }
+        ]
+      },
+      "image_path": "assets/generated/live_bonus_138.png",
+      "caption": "\ud83c\udf81 BONUS POINTS confirmed: NEW 0-1 SUN.\nHume +3, Roefs +2, Mukiele +1.\n\n#FPL #PremierLeague #FantasyFootball #FPLTips #NEWvSUN\n\nIs your team any good? Free AI rating: fantasycoach.org/rate-my-team",
+      "queued_at": "2026-12-06T18:55:21.854264+00:00"
+    },
+    {
+      "key": "kickoff:140",
+      "story": {
+        "type": "kickoff",
+        "key": "kickoff:140",
+        "home": "TOT",
+        "away": "ARS"
+      },
+      "image_path": "assets/generated/live_kickoff_140.png",
+      "caption": "\u26bd KICK-OFF: TOT vs ARS.\n\nAny of your players out there? #FPL #FantasyFootball #FPLCommunity #PremierLeague\n\nRate your FPL team out of 10, free: fantasycoach.org/rate-my-team",
+      "queued_at": "2026-12-06T18:55:21.900003+00:00"
+    },
+    {
+      "key": "goal:140:512:1",
+      "story": {
+        "type": "goal",
+        "key": "goal:140:512:1",
+        "player": "Kudus",
+        "team": "TOT",
+        "home": "TOT",
+        "away": "ARS",
+        "minute": 90,
+        "score": "1-0",
+        "assisted_by": "Robertson"
+      },
+      "image_path": "assets/generated/live_goal_140_512_1.png",
+      "caption": "\u26bd GOAL! 90' Kudus (TOT)! Assisted by Robertson. TOT 1-0 ARS.\n\nWho's benefiting from that in FPL? #FPL #FPLTwitter #FPLCommunity #FantasyFootball #TOT\n\nFollow @fantasycoachai so you don't miss the next update.",
+      "queued_at": "2026-12-06T18:55:21.946373+00:00"
+    },
+    {
+      "key": "goal:140:4:1",
+      "story": {
+        "type": "goal",
+        "key": "goal:140:4:1",
+        "player": "Gabriel",
+        "team": "ARS",
+        "home": "TOT",
+        "away": "ARS",
+        "minute": 90,
+        "score": "1-1",
+        "assisted_by": "Rice"
+      },
+      "image_path": "assets/generated/live_goal_140_4_1.png",
+      "caption": "\u26bd GOAL! 90' Gabriel (ARS)! Assisted by Rice. TOT 1-1 ARS.\n\nHave him in your team? #FPL #FantasyPremierLeague #FPLCommunity #FantasyFootball #ARS\n\nFollow for the next one.",
+      "queued_at": "2026-12-06T18:55:21.992992+00:00"
+    },
+    {
+      "key": "fulltime:140",
+      "story": {
+        "type": "full_time",
+        "key": "fulltime:140",
+        "home": "TOT",
+        "away": "ARS",
+        "score": "1-1",
+        "minute": 90
+      },
+      "image_path": "assets/generated/live_fulltime_140.png",
+      "caption": "\ud83d\udccb FULL-TIME (90'): TOT 1-1 ARS.\n\nBonus points still to be confirmed. #FPL #FantasyFootball #FPLCommunity #FantasyPremierLeague\n\nAsk SIA, our free AI FPL coach, about your team: fantasycoach.org",
+      "queued_at": "2026-12-06T18:55:22.037718+00:00"
+    },
+    {
+      "key": "bonus:140",
+      "story": {
+        "type": "bonus_points",
+        "key": "bonus:140",
+        "home": "TOT",
+        "away": "ARS",
+        "score": "1-1",
+        "players": [
+          {
+            "name": "Kudus",
+            "points": 3
+          },
+          {
+            "name": "Gabriel",
+            "points": 2
+          },
+          {
+            "name": "Rice",
+            "points": 2
+          }
+        ]
+      },
+      "image_path": "assets/generated/live_bonus_140.png",
+      "caption": "\ud83c\udf81 BONUS POINTS confirmed: TOT 1-1 ARS.\nKudus +3, Gabriel +2, Rice +2.\n\n#FPL #PremierLeague #FPLCommunity #FPLTips #TOTvARS\n\nMore like this on the feed -- give us a follow.",
+      "queued_at": "2026-12-06T18:55:22.082454+00:00"
+    }
+  ]
 }
