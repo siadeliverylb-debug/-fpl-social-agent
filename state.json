@@ -783,7 +783,7 @@
       "team": "BRE",
       "now_cost": 54,
       "status": "i",
-      "news": "Knee injury - Expected back 5 Dec",
+      "news": "Knee injury - Expected back 12 Dec",
       "news_added": "2026-11-16T19:00:05.204970Z"
     },
     "85": {
@@ -831,7 +831,7 @@
       "team": "BRE",
       "now_cost": 44,
       "status": "i",
-      "news": "Hamstring injury - Expected back 5 Dec",
+      "news": "Hamstring injury - Expected back 12 Dec",
       "news_added": "2026-11-17T11:00:05.107723Z"
     },
     "92": {
@@ -895,7 +895,7 @@
       "team": "BRE",
       "now_cost": 50,
       "status": "i",
-      "news": "Lack of match fitness - Expected back 5 Dec",
+      "news": "Lack of match fitness - Expected back 12 Dec",
       "news_added": "2026-07-23T12:01:23.384798Z"
     },
     "100": {
@@ -951,7 +951,7 @@
       "team": "BRE",
       "now_cost": 53,
       "status": "i",
-      "news": "Ankle injury - Expected back 5 Dec",
+      "news": "Ankle injury - Expected back 12 Dec",
       "news_added": "2026-11-28T16:30:05.448452Z"
     },
     "565": {
@@ -1959,7 +1959,7 @@
       "team": "CRY",
       "now_cost": 62,
       "status": "i",
-      "news": "Groin injury - Expected back 5 Dec",
+      "news": "Groin injury - Expected back 13 Dec",
       "news_added": "2026-10-27T10:30:09.385934Z"
     },
     "210": {
@@ -2206,8 +2206,8 @@
       "web_name": "Tarkowski",
       "team": "EVE",
       "now_cost": 61,
-      "status": "s",
-      "news": "Suspended until 13 Dec",
+      "status": "a",
+      "news": "",
       "news_added": "2026-11-23T21:00:06.268052Z"
     },
     "230": {
@@ -2430,9 +2430,9 @@
       "web_name": "Bassey",
       "team": "FUL",
       "now_cost": 45,
-      "status": "a",
-      "news": "",
-      "news_added": null
+      "status": "s",
+      "news": "Suspended until 19 Dec",
+      "news_added": "2026-12-06T14:30:06.430550Z"
     },
     "258": {
       "web_name": "Castagne",
@@ -2494,17 +2494,17 @@
       "web_name": "King",
       "team": "FUL",
       "now_cost": 52,
-      "status": "a",
-      "news": "",
-      "news_added": "2026-11-07T20:00:09.169385Z"
+      "status": "d",
+      "news": "Ankle injury - 75% chance of playing",
+      "news_added": "2026-12-06T17:00:06.555944Z"
     },
     "269": {
       "web_name": "Sessegnon",
       "team": "FUL",
       "now_cost": 43,
-      "status": "a",
-      "news": "",
-      "news_added": "2026-10-17T16:30:09.374216Z"
+      "status": "d",
+      "news": "Thigh injury - 75% chance of playing",
+      "news_added": "2026-12-06T14:30:06.458086Z"
     },
     "270": {
       "web_name": "Reed",
@@ -2574,9 +2574,9 @@
       "web_name": "Larsson",
       "team": "FUL",
       "now_cost": 50,
-      "status": "a",
-      "news": "",
-      "news_added": "2026-10-16T17:30:09.637224Z"
+      "status": "d",
+      "news": "Unspecified injury - 75% chance of playing",
+      "news_added": "2026-12-06T15:00:05.894880Z"
     },
     "636": {
       "web_name": "\u00c1ngel",
@@ -3623,7 +3623,7 @@
       "team": "LIV",
       "now_cost": 70,
       "status": "i",
-      "news": "Calf injury - Expected back 5 Dec",
+      "news": "Calf injury - Expected back 12 Dec",
       "news_added": "2026-11-22T16:30:05.520808Z"
     },
     "368": {
@@ -4390,9 +4390,9 @@
       "web_name": "Livramento",
       "team": "NEW",
       "now_cost": 48,
-      "status": "a",
-      "news": "",
-      "news_added": "2026-09-19T14:00:09.046677Z"
+      "status": "d",
+      "news": "Hamstring injury - 75% chance of playing",
+      "news_added": "2026-12-06T14:30:06.617747Z"
     },
     "451": {
       "web_name": "A.Murphy",
@@ -4438,8 +4438,8 @@
       "web_name": "Joelinton",
       "team": "NEW",
       "now_cost": 54,
-      "status": "d",
-      "news": "Unspecified injury - 50% chance of playing",
+      "status": "a",
+      "news": "",
       "news_added": "2026-11-05T16:57:40.468946Z"
     },
     "459": {
@@ -4526,9 +4526,9 @@
       "web_name": "Dedi\u0107",
       "team": "NEW",
       "now_cost": 43,
-      "status": "a",
-      "news": "",
-      "news_added": "2026-09-17T14:30:09.823731Z"
+      "status": "s",
+      "news": "Suspended until 19 Dec",
+      "news_added": "2026-12-06T15:00:05.854343Z"
     },
     "609": {
       "web_name": "Shahar",
@@ -4542,8 +4542,8 @@
       "web_name": "Fernandez-Pardo",
       "team": "NEW",
       "now_cost": 58,
-      "status": "d",
-      "news": "Foot injury - 75% chance of playing",
+      "status": "a",
+      "news": "",
       "news_added": "2026-11-29T14:30:06.094566Z"
     },
     "659": {
@@ -5206,8 +5206,8 @@
       "web_name": "Mukiele",
       "team": "SUN",
       "now_cost": 53,
-      "status": "d",
-      "news": "Leg injury - 75% chance of playing",
+      "status": "a",
+      "news": "",
       "news_added": "2026-12-02T21:30:06.432169Z"
     },
     "534": {
@@ -5435,7 +5435,7 @@
       "news_added": null
     }
   },
-  "last_snapshot_at": "2026-12-06T11:06:06.887749+00:00",
+  "last_snapshot_at": "2026-12-06T19:25:19.029211+00:00",
   "recapped_events": [
     1,
     2,
@@ -5661,6 +5661,85 @@
       "image_path": "assets/generated/injury_batch_1_b6692ea5df92.png",
       "caption": "\ud83d\udea8 INJURY UPDATES (1):\n\n\ud83d\udea8 Mings (AVL) - doubtful: \"Hamstring injury - 75% chance of playing\"\n\nDoes this wreck your GW plan? #FPL #FPLFamily #FantasyPremierLeague #FantasyFootball\n\nFollowing along? Hit follow so you don't miss what's next.",
       "created_at": "2026-12-06T11:06:06.959792+00:00",
+      "auto": true
+    },
+    {
+      "key": "status:257:2026-12-06T14:30:06.430550Z",
+      "story": {
+        "type": "status_change",
+        "key": "status:257:2026-12-06T14:30:06.430550Z",
+        "pid": "257",
+        "player": "Bassey",
+        "team": "FUL",
+        "status": "suspended",
+        "news": "Suspended until 19 Dec",
+        "category": "suspension"
+      },
+      "image_path": "assets/generated/status_257_2026-12-06T14_30_06.430550Z.png",
+      "caption": "\ud83d\udfe5 SUSPENDED: Bassey (FUL) is suspended.\n\"Suspended until 19 Dec\"\n\nCostly ban, or no big loss for his side? #FPL #FantasyFootball #FPLFamily #FPLCommunity\n\nIs your team any good? Free AI rating: fantasycoach.org/rate-my-team",
+      "created_at": "2026-12-06T19:25:19.086269+00:00",
+      "auto": true
+    },
+    {
+      "key": "status:593:2026-12-06T15:00:05.854343Z",
+      "story": {
+        "type": "status_change",
+        "key": "status:593:2026-12-06T15:00:05.854343Z",
+        "pid": "593",
+        "player": "Dedi\u0107",
+        "team": "NEW",
+        "status": "suspended",
+        "news": "Suspended until 19 Dec",
+        "category": "suspension"
+      },
+      "image_path": "assets/generated/status_593_2026-12-06T15_00_05.854343Z.png",
+      "caption": "\ud83d\udfe5 SUSPENDED: Dedi\u0107 (NEW) is suspended.\n\"Suspended until 19 Dec\"\n\nCostly ban, or no big loss for his side? #FPL #FPLTips #FPLFamily #FantasyPremierLeague\n\nFollow for the next one.",
+      "created_at": "2026-12-06T19:25:19.131863+00:00",
+      "auto": true
+    },
+    {
+      "key": "injury_batch:4:1b50c40ca4a2",
+      "story": {
+        "type": "injury_batch",
+        "key": "injury_batch:4:1b50c40ca4a2",
+        "injuries": [
+          {
+            "pid": "268",
+            "player": "King",
+            "team": "FUL",
+            "status": "doubtful",
+            "news": "Ankle injury - 75% chance of playing",
+            "category": "injury"
+          },
+          {
+            "pid": "635",
+            "player": "Larsson",
+            "team": "FUL",
+            "status": "doubtful",
+            "news": "Unspecified injury - 75% chance of playing",
+            "category": "injury"
+          },
+          {
+            "pid": "450",
+            "player": "Livramento",
+            "team": "NEW",
+            "status": "doubtful",
+            "news": "Hamstring injury - 75% chance of playing",
+            "category": "injury"
+          },
+          {
+            "pid": "269",
+            "player": "Sessegnon",
+            "team": "FUL",
+            "status": "doubtful",
+            "news": "Thigh injury - 75% chance of playing",
+            "category": "injury"
+          }
+        ]
+      },
+      "image_path": "assets/generated/injury_batch_4_1b50c40ca4a2.png",
+      "caption": "\ud83d\udea8 INJURY UPDATES (4):\n\n\ud83d\udea8 King (FUL) - doubtful: \"Ankle injury - 75% chance of playing\"\n\ud83d\udea8 Larsson (FUL) - doubtful: \"Unspecified injury - 75% chance of playing\"\n\ud83d\udea8 Livramento (NEW) - doubtful: \"Hamstring injury - 75% chance of playing\"\n\ud83d\udea8 Sessegnon (FUL) - doubtful: \"Thigh injury - 75% chance of playing\"\n\nRisk it, or play it safe this week? #FPL #PremierLeague #FPLTwitter #FPLFamily\n\nFollow @fantasycoachai so you don't miss the next update.",
+      "created_at": "2026-12-06T19:25:19.179611+00:00",
       "auto": true
     }
   ],
