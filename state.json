@@ -333,7 +333,7 @@
     "45": {
       "web_name": "McGinn",
       "team": "AVL",
-      "now_cost": 55,
+      "now_cost": 54,
       "status": "a",
       "news": "",
       "news_added": null
@@ -437,7 +437,7 @@
     "166": {
       "web_name": "N.Jackson",
       "team": "AVL",
-      "now_cost": 72,
+      "now_cost": 71,
       "status": "a",
       "news": "",
       "news_added": null
@@ -645,7 +645,7 @@
     "71": {
       "web_name": "Cook",
       "team": "BOU",
-      "now_cost": 49,
+      "now_cost": 48,
       "status": "a",
       "news": "",
       "news_added": null
@@ -741,7 +741,7 @@
     "573": {
       "web_name": "Sanchez",
       "team": "BOU",
-      "now_cost": 44,
+      "now_cost": 43,
       "status": "i",
       "news": "Ankle injury - Unknown return date",
       "news_added": "2026-11-05T21:30:08.441541Z"
@@ -845,7 +845,7 @@
     "93": {
       "web_name": "Schuster",
       "team": "BRE",
-      "now_cost": 44,
+      "now_cost": 43,
       "status": "a",
       "news": "",
       "news_added": "2026-10-10T18:00:10.423378Z"
@@ -957,7 +957,7 @@
     "565": {
       "web_name": "M.Sangar\u00e9",
       "team": "BRE",
-      "now_cost": 53,
+      "now_cost": 52,
       "status": "a",
       "news": "",
       "news_added": null
@@ -3325,7 +3325,7 @@
     "337": {
       "web_name": "Aaronson",
       "team": "LEE",
-      "now_cost": 52,
+      "now_cost": 51,
       "status": "a",
       "news": "",
       "news_added": null
@@ -3389,7 +3389,7 @@
     "346": {
       "web_name": "Calvert-Lewin",
       "team": "LEE",
-      "now_cost": 62,
+      "now_cost": 63,
       "status": "a",
       "news": "",
       "news_added": "2026-11-05T18:30:07.960444Z"
@@ -3613,7 +3613,7 @@
     "366": {
       "web_name": "Wirtz",
       "team": "LIV",
-      "now_cost": 79,
+      "now_cost": 80,
       "status": "a",
       "news": "",
       "news_added": "2026-10-25T17:00:09.888666Z"
@@ -3717,7 +3717,7 @@
     "379": {
       "web_name": "Isak",
       "team": "LIV",
-      "now_cost": 95,
+      "now_cost": 94,
       "status": "a",
       "news": "",
       "news_added": "2026-09-27T10:30:09.051435Z"
@@ -3909,7 +3909,7 @@
     "399": {
       "web_name": "Cherki",
       "team": "MCI",
-      "now_cost": 76,
+      "now_cost": 75,
       "status": "a",
       "news": "",
       "news_added": null
@@ -3981,7 +3981,7 @@
     "411": {
       "web_name": "Haaland",
       "team": "MCI",
-      "now_cost": 157,
+      "now_cost": 158,
       "status": "a",
       "news": "",
       "news_added": "2026-10-19T13:00:10.543876Z"
@@ -4238,9 +4238,9 @@
       "web_name": "Mainoo",
       "team": "MUN",
       "now_cost": 55,
-      "status": "a",
-      "news": "",
-      "news_added": "2026-10-12T21:30:09.006287Z"
+      "status": "d",
+      "news": "Illness - 75% chance of playing",
+      "news_added": "2026-12-06T21:00:06.667965Z"
     },
     "433": {
       "web_name": "Ugarte",
@@ -4757,7 +4757,7 @@
     "487": {
       "web_name": "Dominguez",
       "team": "NFO",
-      "now_cost": 48,
+      "now_cost": 47,
       "status": "i",
       "news": "Muscular injury - Expected back 30 Dec",
       "news_added": "2026-10-24T13:00:08.751863Z"
@@ -4869,7 +4869,7 @@
     "455": {
       "web_name": "Tonali",
       "team": "TOT",
-      "now_cost": 53,
+      "now_cost": 52,
       "status": "a",
       "news": "",
       "news_added": "2026-11-21T16:30:05.729405Z"
@@ -5023,7 +5023,7 @@
       "team": "TOT",
       "now_cost": 56,
       "status": "i",
-      "news": "Ankle injury - Expected back 6 Dec",
+      "news": "Ankle injury - Unknown return date",
       "news_added": "2026-11-07T18:30:09.104275Z"
     },
     "515": {
@@ -5435,7 +5435,7 @@
       "news_added": null
     }
   },
-  "last_snapshot_at": "2026-12-06T19:25:19.029211+00:00",
+  "last_snapshot_at": "2026-12-07T01:20:39.991621+00:00",
   "recapped_events": [
     1,
     2,
@@ -5740,6 +5740,27 @@
       "image_path": "assets/generated/injury_batch_4_1b50c40ca4a2.png",
       "caption": "\ud83d\udea8 INJURY UPDATES (4):\n\n\ud83d\udea8 King (FUL) - doubtful: \"Ankle injury - 75% chance of playing\"\n\ud83d\udea8 Larsson (FUL) - doubtful: \"Unspecified injury - 75% chance of playing\"\n\ud83d\udea8 Livramento (NEW) - doubtful: \"Hamstring injury - 75% chance of playing\"\n\ud83d\udea8 Sessegnon (FUL) - doubtful: \"Thigh injury - 75% chance of playing\"\n\nRisk it, or play it safe this week? #FPL #PremierLeague #FPLTwitter #FPLFamily\n\nFollow @fantasycoachai so you don't miss the next update.",
       "created_at": "2026-12-06T19:25:19.179611+00:00",
+      "auto": true
+    },
+    {
+      "key": "injury_batch:1:a2092f63a2f9",
+      "story": {
+        "type": "injury_batch",
+        "key": "injury_batch:1:a2092f63a2f9",
+        "injuries": [
+          {
+            "pid": "432",
+            "player": "Mainoo",
+            "team": "MUN",
+            "status": "doubtful",
+            "news": "Illness - 75% chance of playing",
+            "category": "injury"
+          }
+        ]
+      },
+      "image_path": "assets/generated/injury_batch_1_a2092f63a2f9.png",
+      "caption": "\ud83d\udea8 INJURY UPDATES (1):\n\n\ud83d\udea8 Mainoo (MUN) - doubtful: \"Illness - 75% chance of playing\"\n\nRisk it, or play it safe this week? #FPL #FantasyFootball #FantasyPremierLeague #FPLCommunity\n\nFollow @fantasycoachai so you don't miss the next update.",
+      "created_at": "2026-12-07T01:20:40.039939+00:00",
       "auto": true
     }
   ],
