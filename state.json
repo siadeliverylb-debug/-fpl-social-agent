@@ -4134,16 +4134,16 @@
       "web_name": "Martinez",
       "team": "MUN",
       "now_cost": 48,
-      "status": "a",
-      "news": "",
-      "news_added": "2026-10-31T14:00:08.592593Z"
+      "status": "d",
+      "news": "Unspecified injury - 75% chance of playing",
+      "news_added": "2026-12-07T15:00:06.115927Z"
     },
     "420": {
       "web_name": "Yoro",
       "team": "MUN",
       "now_cost": 48,
-      "status": "d",
-      "news": "Hamstring injury - 50% chance of playing",
+      "status": "i",
+      "news": "Hamstring injury - Unknown return date",
       "news_added": "2026-12-05T17:00:06.700257Z"
     },
     "421": {
@@ -4167,7 +4167,7 @@
       "team": "MUN",
       "now_cost": 42,
       "status": "d",
-      "news": "Unspecified injury - 50% chance of playing",
+      "news": "Unspecified injury - 75% chance of playing",
       "news_added": "2026-12-05T22:30:06.051830Z"
     },
     "424": {
@@ -4214,8 +4214,8 @@
       "web_name": "Rashford",
       "team": "MUN",
       "now_cost": 68,
-      "status": "i",
-      "news": "Hip injury - Unknown return date",
+      "status": "d",
+      "news": "Hip injury - 75% chance of playing",
       "news_added": "2026-10-20T20:00:09.925594Z"
     },
     "430": {
@@ -5435,7 +5435,7 @@
       "news_added": null
     }
   },
-  "last_snapshot_at": "2026-12-07T10:03:03.881455+00:00",
+  "last_snapshot_at": "2026-12-07T23:54:40.708672+00:00",
   "recapped_events": [
     1,
     2,
@@ -5448,9 +5448,26 @@
     9,
     10,
     11,
-    12
+    12,
+    13
   ],
-  "pending": [],
+  "pending": [
+    {
+      "key": "recap:14",
+      "story": {
+        "type": "gw_recap",
+        "key": "recap:14",
+        "gw": 14,
+        "most_captained": "Haaland",
+        "highest_score": 122,
+        "most_selected": "Haaland"
+      },
+      "image_path": "assets/generated/recap_14.png",
+      "caption": "\ud83d\udd25 GW14 is in the books. Top score: 122 pts. Most captained: Haaland.\n\nBeat it, matched it, or fell short? #FPL #FantasyPremierLeague #FantasyFootball #FPLTips\n\nFollow for the next one.",
+      "created_at": "2026-12-07T23:54:40.768601+00:00",
+      "auto": true
+    }
+  ],
   "handled_keys": [
     "status:269:2026-09-14T11:30:07.403957Z",
     "recap:3",
