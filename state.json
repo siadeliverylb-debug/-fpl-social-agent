@@ -262,8 +262,8 @@
       "web_name": "Mings",
       "team": "AVL",
       "now_cost": 45,
-      "status": "d",
-      "news": "Hamstring injury - 75% chance of playing",
+      "status": "a",
+      "news": "",
       "news_added": "2026-12-06T10:00:05.141137Z"
     },
     "34": {
@@ -3622,8 +3622,8 @@
       "web_name": "Gakpo",
       "team": "LIV",
       "now_cost": 70,
-      "status": "i",
-      "news": "Calf injury - Expected back 12 Dec",
+      "status": "d",
+      "news": "Calf injury - 50% chance of playing",
       "news_added": "2026-11-22T16:30:05.520808Z"
     },
     "368": {
@@ -4126,8 +4126,8 @@
       "web_name": "Maguire",
       "team": "MUN",
       "now_cost": 45,
-      "status": "d",
-      "news": "Unspecified injury - 50% chance of playing",
+      "status": "a",
+      "news": "",
       "news_added": "2026-12-05T19:00:06.023910Z"
     },
     "419": {
@@ -4166,8 +4166,8 @@
       "web_name": "Shaw",
       "team": "MUN",
       "now_cost": 42,
-      "status": "d",
-      "news": "Unspecified injury - 75% chance of playing",
+      "status": "a",
+      "news": "",
       "news_added": "2026-12-05T22:30:06.051830Z"
     },
     "424": {
@@ -5435,7 +5435,7 @@
       "news_added": null
     }
   },
-  "last_snapshot_at": "2026-12-08T08:55:44.252107+00:00",
+  "last_snapshot_at": "2026-12-08T21:01:13.016534+00:00",
   "recapped_events": [
     1,
     2,
