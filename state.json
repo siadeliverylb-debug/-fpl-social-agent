@@ -5451,23 +5451,7 @@
     12,
     13
   ],
-  "pending": [
-    {
-      "key": "recap:14",
-      "story": {
-        "type": "gw_recap",
-        "key": "recap:14",
-        "gw": 14,
-        "most_captained": "Haaland",
-        "highest_score": 122,
-        "most_selected": "Haaland"
-      },
-      "image_path": "assets/generated/recap_14.png",
-      "caption": "\ud83d\udd25 GW14 is in the books. Top score: 122 pts. Most captained: Haaland.\n\nBeat it, matched it, or fell short? #FPL #FantasyPremierLeague #FantasyFootball #FPLTips\n\nFollow for the next one.",
-      "created_at": "2026-12-07T23:54:40.768601+00:00",
-      "auto": true
-    }
-  ],
+  "pending": [],
   "handled_keys": [
     "status:269:2026-09-14T11:30:07.403957Z",
     "recap:3",
@@ -5769,7 +5753,8 @@
     "status:257:2026-12-06T14:30:06.430550Z",
     "status:593:2026-12-06T15:00:05.854343Z",
     "injury_batch:4:1b50c40ca4a2",
-    "injury_batch:1:a2092f63a2f9"
+    "injury_batch:1:a2092f63a2f9",
+    "recap:14"
   ],
   "post_log": [
     {
