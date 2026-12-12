@@ -85,7 +85,7 @@
     "11": {
       "web_name": "Mosquera",
       "team": "ARS",
-      "now_cost": 51,
+      "now_cost": 50,
       "status": "a",
       "news": "",
       "news_added": "2026-09-04T14:00:08.080310Z"
@@ -213,7 +213,7 @@
     "31": {
       "web_name": "Konsa",
       "team": "ARS",
-      "now_cost": 48,
+      "now_cost": 47,
       "status": "a",
       "news": "",
       "news_added": "2026-11-05T20:30:09.025008Z"
@@ -381,7 +381,7 @@
     "51": {
       "web_name": "George Hemmings",
       "team": "AVL",
-      "now_cost": 43,
+      "now_cost": 42,
       "status": "a",
       "news": "",
       "news_added": "2026-10-10T18:00:10.386738Z"
@@ -783,7 +783,7 @@
       "team": "BRE",
       "now_cost": 54,
       "status": "i",
-      "news": "Knee injury - Expected back 12 Dec",
+      "news": "Knee injury - Expected back 19 Dec",
       "news_added": "2026-11-16T19:00:05.204970Z"
     },
     "85": {
@@ -831,7 +831,7 @@
       "team": "BRE",
       "now_cost": 44,
       "status": "i",
-      "news": "Hamstring injury - Expected back 12 Dec",
+      "news": "Hamstring injury - Expected back 19 Dec",
       "news_added": "2026-11-17T11:00:05.107723Z"
     },
     "92": {
@@ -895,7 +895,7 @@
       "team": "BRE",
       "now_cost": 50,
       "status": "i",
-      "news": "Lack of match fitness - Expected back 12 Dec",
+      "news": "Lack of match fitness - Expected back 19 Dec",
       "news_added": "2026-07-23T12:01:23.384798Z"
     },
     "100": {
@@ -943,7 +943,7 @@
       "team": "BRE",
       "now_cost": 44,
       "status": "d",
-      "news": "Unspecified injury - 25% chance of playing",
+      "news": "Foot injury - 25% chance of playing",
       "news_added": "2026-09-14T14:00:09.985723Z"
     },
     "108": {
@@ -951,7 +951,7 @@
       "team": "BRE",
       "now_cost": 53,
       "status": "i",
-      "news": "Ankle injury - Expected back 12 Dec",
+      "news": "Ankle injury - Expected back 19 Dec",
       "news_added": "2026-11-28T16:30:05.448452Z"
     },
     "565": {
@@ -997,7 +997,7 @@
     "109": {
       "web_name": "Verbruggen",
       "team": "BHA",
-      "now_cost": 48,
+      "now_cost": 49,
       "status": "a",
       "news": "",
       "news_added": null
@@ -1005,7 +1005,7 @@
     "111": {
       "web_name": "Steele",
       "team": "BHA",
-      "now_cost": 39,
+      "now_cost": 38,
       "status": "a",
       "news": "",
       "news_added": null
@@ -1039,7 +1039,7 @@
       "team": "BHA",
       "now_cost": 45,
       "status": "i",
-      "news": "Unspecified injury - Unknown return date",
+      "news": "Hip injury - Unknown return date",
       "news_added": "2026-11-29T14:30:05.705898Z"
     },
     "117": {
@@ -1101,7 +1101,7 @@
     "124": {
       "web_name": "Gro\u00df",
       "team": "BHA",
-      "now_cost": 64,
+      "now_cost": 63,
       "status": "a",
       "news": "",
       "news_added": null
@@ -1197,7 +1197,7 @@
     "138": {
       "web_name": "Kostoulas",
       "team": "BHA",
-      "now_cost": 55,
+      "now_cost": 54,
       "status": "a",
       "news": "",
       "news_added": null
@@ -1221,7 +1221,7 @@
     "504": {
       "web_name": "Vuskovic",
       "team": "BHA",
-      "now_cost": 54,
+      "now_cost": 55,
       "status": "a",
       "news": "",
       "news_added": "2026-11-29T15:30:06.190202Z"
@@ -1247,7 +1247,7 @@
       "team": "BHA",
       "now_cost": 43,
       "status": "i",
-      "news": "Unspecified injury - Unknown return date",
+      "news": "Knee injury - Unknown return date",
       "news_added": "2026-11-23T14:30:06.034940Z"
     },
     "614": {
@@ -2325,7 +2325,7 @@
     "247": {
       "web_name": "Hackney",
       "team": "EVE",
-      "now_cost": 53,
+      "now_cost": 52,
       "status": "a",
       "news": "",
       "news_added": "2026-08-26T22:00:07.797766Z"
@@ -2455,7 +2455,7 @@
       "team": "FUL",
       "now_cost": 52,
       "status": "i",
-      "news": "Hip injury - Expected back 12 Dec",
+      "news": "Hip injury - Unknown return date",
       "news_added": "2026-11-20T11:30:05.541395Z"
     },
     "263": {
@@ -2837,7 +2837,7 @@
     "556": {
       "web_name": "Targett",
       "team": "HUL",
-      "now_cost": 39,
+      "now_cost": 38,
       "status": "i",
       "news": "Ankle injury - Unknown return date",
       "news_added": "2026-09-17T14:00:26.419938Z"
@@ -3125,7 +3125,7 @@
     "320": {
       "web_name": "Akpom",
       "team": "IPS",
-      "now_cost": 50,
+      "now_cost": 49,
       "status": "a",
       "news": "",
       "news_added": null
@@ -3173,7 +3173,7 @@
     "562": {
       "web_name": "Maeda",
       "team": "IPS",
-      "now_cost": 52,
+      "now_cost": 51,
       "status": "a",
       "news": "",
       "news_added": null
@@ -3765,7 +3765,7 @@
     "627": {
       "web_name": "Barcola",
       "team": "LIV",
-      "now_cost": 81,
+      "now_cost": 80,
       "status": "s",
       "news": "Suspended until 19 Dec",
       "news_added": "2026-12-05T14:00:06.817305Z"
@@ -3789,7 +3789,7 @@
     "237": {
       "web_name": "Ndiaye",
       "team": "MCI",
-      "now_cost": 57,
+      "now_cost": 56,
       "status": "a",
       "news": "",
       "news_added": null
@@ -3917,7 +3917,7 @@
     "400": {
       "web_name": "Doku",
       "team": "MCI",
-      "now_cost": 75,
+      "now_cost": 74,
       "status": "a",
       "news": "",
       "news_added": "2026-08-18T17:00:08.385597Z"
@@ -4197,7 +4197,7 @@
     "427": {
       "web_name": "Mbeumo",
       "team": "MUN",
-      "now_cost": 77,
+      "now_cost": 76,
       "status": "a",
       "news": "",
       "news_added": null
@@ -4205,7 +4205,7 @@
     "428": {
       "web_name": "Cunha",
       "team": "MUN",
-      "now_cost": 77,
+      "now_cost": 78,
       "status": "a",
       "news": "",
       "news_added": null
@@ -5279,7 +5279,7 @@
       "team": "SUN",
       "now_cost": 56,
       "status": "i",
-      "news": "Knee injury - Expected back 13 Dec",
+      "news": "Knee injury - Unknown return date",
       "news_added": "2026-11-29T17:00:06.022267Z"
     },
     "543": {
@@ -5435,7 +5435,7 @@
       "news_added": null
     }
   },
-  "last_snapshot_at": "2026-12-11T18:26:22.115639+00:00",
+  "last_snapshot_at": "2026-12-12T09:49:56.898310+00:00",
   "recapped_events": [
     1,
     2,
@@ -5451,7 +5451,61 @@
     12,
     13
   ],
-  "pending": [],
+  "pending": [
+    {
+      "key": "form_hot:5:2fd3a389172c",
+      "story": {
+        "type": "form_hot",
+        "key": "form_hot:5:2fd3a389172c",
+        "players": [
+          {
+            "name": "Wirtz",
+            "team": "LIV",
+            "form": 8.2,
+            "total_points": 79,
+            "price_millions": 8.0,
+            "selected": 35.4
+          },
+          {
+            "name": "Barnes",
+            "team": "NEW",
+            "form": 8.2,
+            "total_points": 77,
+            "price_millions": 6.4,
+            "selected": 24.2
+          },
+          {
+            "name": "Calvert-Lewin",
+            "team": "LEE",
+            "form": 7.8,
+            "total_points": 70,
+            "price_millions": 6.3,
+            "selected": 24.9
+          },
+          {
+            "name": "McBurnie",
+            "team": "HUL",
+            "form": 7.8,
+            "total_points": 69,
+            "price_millions": 5.6,
+            "selected": 3.5
+          },
+          {
+            "name": "Rudoni",
+            "team": "COV",
+            "form": 7.5,
+            "total_points": 69,
+            "price_millions": 5.1,
+            "selected": 4.7
+          }
+        ]
+      },
+      "image_path": "assets/generated/form_hot_5_2fd3a389172c.png",
+      "caption": "\ud83d\udd25 IN FORM: the players averaging the most points per game lately.\n\n1. Wirtz (LIV) - 8.2 pts/game, \u00a38.0m\n2. Barnes (NEW) - 8.2 pts/game, \u00a36.4m\n3. Calvert-Lewin (LEE) - 7.8 pts/game, \u00a36.3m\n4. McBurnie (HUL) - 7.8 pts/game, \u00a35.6m\n5. Rudoni (COV) - 7.5 pts/game, \u00a35.1m\n\nTime to jump on one of them, or too late? #FPL #FantasyFootball #PremierLeague #FPLTips\n\nFollow for the next one.",
+      "created_at": "2026-12-12T09:49:56.952672+00:00",
+      "auto": true
+    }
+  ],
   "handled_keys": [
     "status:269:2026-09-14T11:30:07.403957Z",
     "recap:3",
@@ -7102,9 +7156,9 @@
     }
   ],
   "form_spotlight": {
-    "last_at": "2026-12-09T19:53:17.411157+00:00",
-    "next": "hot",
-    "day": "2026-12-09",
+    "last_at": "2026-12-12T09:49:56.897614+00:00",
+    "next": "cold",
+    "day": "2026-12-12",
     "count": 1,
     "last_picks": {
       "cold": [
@@ -7117,9 +7171,9 @@
       "hot": [
         "Wirtz",
         "Barnes",
+        "Calvert-Lewin",
         "McBurnie",
-        "Hill",
-        "Gibbs-White"
+        "Rudoni"
       ]
     }
   }
