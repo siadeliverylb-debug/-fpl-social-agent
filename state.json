@@ -5451,75 +5451,7 @@
     12,
     13
   ],
-  "pending": [
-    {
-      "key": "injury_batch:5:ea6df963cada",
-      "story": {
-        "type": "injury_batch",
-        "key": "injury_batch:5:ea6df963cada",
-        "injuries": [
-          {
-            "pid": "337",
-            "player": "Aaronson",
-            "team": "LEE",
-            "status": "injured",
-            "news": "Foot injury - Unknown return date",
-            "category": "injury"
-          },
-          {
-            "pid": "491",
-            "player": "Igor Jesus",
-            "team": "NFO",
-            "status": "doubtful",
-            "news": "Illness - 75% chance of playing",
-            "category": "injury"
-          },
-          {
-            "pid": "347",
-            "player": "Nmecha",
-            "team": "LEE",
-            "status": "doubtful",
-            "news": "Illness - 75% chance of playing",
-            "category": "injury"
-          },
-          {
-            "pid": "93",
-            "player": "Schuster",
-            "team": "BRE",
-            "status": "injured",
-            "news": "Knock - Unknown return date",
-            "category": "injury"
-          },
-          {
-            "pid": "335",
-            "player": "Stach",
-            "team": "LEE",
-            "status": "doubtful",
-            "news": "Hip injury - 75% chance of playing",
-            "category": "injury"
-          }
-        ]
-      },
-      "image_path": "assets/generated/injury_batch_5_ea6df963cada.png",
-      "caption": "\ud83d\udea8 INJURY UPDATES (5):\n\n\ud83d\udea8 Aaronson (LEE) - injured: \"Foot injury - Unknown return date\"\n\ud83d\udea8 Igor Jesus (NFO) - doubtful: \"Illness - 75% chance of playing\"\n\ud83d\udea8 Nmecha (LEE) - doubtful: \"Illness - 75% chance of playing\"\n\ud83d\udea8 Schuster (BRE) - injured: \"Knock - Unknown return date\"\n\ud83d\udea8 Stach (LEE) - doubtful: \"Hip injury - 75% chance of playing\"\n\nRisk it, or play it safe this week? #FPL #FantasyPremierLeague #PremierLeague #FPLTwitter\n\nFollow for the next one.",
-      "created_at": "2026-12-11T18:26:22.192556+00:00",
-      "auto": true
-    },
-    {
-      "key": "deadline:15:24h",
-      "story": {
-        "type": "deadline_reminder",
-        "key": "deadline:15:24h",
-        "gw": 15,
-        "bucket": "24h",
-        "hours_until": 19.1
-      },
-      "image_path": "assets/generated/deadline_15_24h.png",
-      "caption": "\u23f0 GW15 deadline in 24h! Final call on your captain -- who's it going to be?\n\n#FPL #FPLFamily #FPLTwitter #FantasyFootball\n\nFollowing along? Hit follow so you don't miss what's next.",
-      "created_at": "2026-12-11T18:26:22.250578+00:00",
-      "auto": true
-    }
-  ],
+  "pending": [],
   "handled_keys": [
     "status:269:2026-09-14T11:30:07.403957Z",
     "recap:3",
@@ -5825,7 +5757,9 @@
     "recap:14",
     "form_cold:5:6f28c31c38af",
     "injury_batch:1:d20016547f48",
-    "injury_batch:1:9741f79aca77"
+    "injury_batch:1:9741f79aca77",
+    "injury_batch:5:ea6df963cada",
+    "deadline:15:24h"
   ],
   "post_log": [
     {
