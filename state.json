@@ -5475,66 +5475,7 @@
     12,
     13
   ],
-  "pending": [
-    {
-      "key": "injury_batch:2:082d9a1cbc60",
-      "story": {
-        "type": "injury_batch",
-        "key": "injury_batch:2:082d9a1cbc60",
-        "injuries": [
-          {
-            "pid": "454",
-            "player": "Elanga",
-            "team": "NEW",
-            "status": "doubtful",
-            "news": "Illness - 75% chance of playing",
-            "category": "injury"
-          },
-          {
-            "pid": "460",
-            "player": "Willock",
-            "team": "NEW",
-            "status": "doubtful",
-            "news": "Illness - 75% chance of playing",
-            "category": "injury"
-          }
-        ]
-      },
-      "image_path": "assets/generated/injury_batch_2_082d9a1cbc60.png",
-      "caption": "\ud83d\udea8 INJURY UPDATES (2):\n\n\ud83d\udea8 Elanga (NEW) - doubtful: \"Illness - 75% chance of playing\"\n\ud83d\udea8 Willock (NEW) - doubtful: \"Illness - 75% chance of playing\"\n\nTime for a transfer, or riding it out? #FPL #FPLFamily #FantasyPremierLeague #FPLCommunity\n\nMore like this on the feed -- give us a follow.",
-      "created_at": "2026-12-13T01:39:22.559052+00:00",
-      "auto": true
-    },
-    {
-      "key": "injury_batch:2:d8537d5dd51b",
-      "story": {
-        "type": "injury_batch",
-        "key": "injury_batch:2:d8537d5dd51b",
-        "injuries": [
-          {
-            "pid": "159",
-            "player": "Caicedo",
-            "team": "CHE",
-            "status": "doubtful",
-            "news": "Back injury - 75% chance of playing",
-            "category": "injury"
-          },
-          {
-            "pid": "549",
-            "player": "Talbi",
-            "team": "SUN",
-            "status": "doubtful",
-            "news": "Thigh injury - 75% chance of playing",
-            "category": "injury"
-          }
-        ]
-      },
-      "image_path": "assets/generated/injury_batch_2_d8537d5dd51b.png",
-      "caption": "\ud83d\udea8 INJURY UPDATES (2):\n\n\ud83d\udea8 Caicedo (CHE) - doubtful: \"Back injury - 75% chance of playing\"\n\ud83d\udea8 Talbi (SUN) - doubtful: \"Thigh injury - 75% chance of playing\"\n\nBench him or bank on a late fitness call? #FPL #FPLTips #FPLTwitter #FPLFamily\n\nFollow @fantasycoachai so you don't miss the next update.",
-      "created_at": "2026-12-13T15:11:37.911330+00:00",
-      "auto": true
-    }
-  ],
+  "pending": [],
   "handled_keys": [
     "status:269:2026-09-14T11:30:07.403957Z",
     "recap:3",
@@ -5843,7 +5784,9 @@
     "injury_batch:1:9741f79aca77",
     "injury_batch:5:ea6df963cada",
     "deadline:15:24h",
-    "form_hot:5:2fd3a389172c"
+    "form_hot:5:2fd3a389172c",
+    "injury_batch:2:082d9a1cbc60",
+    "injury_batch:2:d8537d5dd51b"
   ],
   "post_log": [
     {
