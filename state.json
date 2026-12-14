@@ -294,9 +294,9 @@
       "web_name": "Lindel\u00f6f",
       "team": "AVL",
       "now_cost": 45,
-      "status": "a",
-      "news": "",
-      "news_added": "2026-11-21T14:30:05.829063Z"
+      "status": "d",
+      "news": "Hamstring injury - 75% chance of playing",
+      "news_added": "2026-12-13T18:00:05.153898Z"
     },
     "38": {
       "web_name": "A.Garc\u00eda",
@@ -430,9 +430,9 @@
       "web_name": "Garnacho",
       "team": "AVL",
       "now_cost": 56,
-      "status": "a",
-      "news": "",
-      "news_added": null
+      "status": "n",
+      "news": "Ineligible to face parent club - Expected back 21 Dec",
+      "news_added": "2026-12-13T19:00:06.022981Z"
     },
     "166": {
       "web_name": "N.Jackson",
@@ -494,9 +494,9 @@
       "web_name": "Goretzka",
       "team": "AVL",
       "now_cost": 59,
-      "status": "a",
-      "news": "",
-      "news_added": "2026-09-09T09:30:08.229436Z"
+      "status": "d",
+      "news": "Unspecified injury - 75% chance of playing",
+      "news_added": "2026-12-13T17:00:05.801147Z"
     },
     "630": {
       "web_name": "Harwood-Bellis",
@@ -557,7 +557,7 @@
     "60": {
       "web_name": "Hill",
       "team": "BOU",
-      "now_cost": 58,
+      "now_cost": 59,
       "status": "a",
       "news": "",
       "news_added": null
@@ -853,7 +853,7 @@
     "94": {
       "web_name": "Schade",
       "team": "BRE",
-      "now_cost": 59,
+      "now_cost": 58,
       "status": "a",
       "news": "",
       "news_added": "2026-10-10T16:30:08.848962Z"
@@ -1141,7 +1141,7 @@
     "129": {
       "web_name": "Ayari",
       "team": "BHA",
-      "now_cost": 54,
+      "now_cost": 53,
       "status": "a",
       "news": "",
       "news_added": "2026-08-30T18:00:07.935334Z"
@@ -1270,8 +1270,8 @@
       "web_name": "Andr\u00e9s",
       "team": "BHA",
       "now_cost": 55,
-      "status": "s",
-      "news": "Suspended until 20 Dec",
+      "status": "a",
+      "news": "",
       "news_added": "2026-12-05T19:30:06.458669Z"
     },
     "652": {
@@ -1694,8 +1694,8 @@
       "web_name": "Amenda",
       "team": "COV",
       "now_cost": 38,
-      "status": "d",
-      "news": "Calf injury - 75% chance of playing",
+      "status": "a",
+      "news": "",
       "news_added": "2026-09-17T07:30:09.329041Z"
     },
     "183": {
@@ -1829,9 +1829,9 @@
     "575": {
       "web_name": "Yirenkyi",
       "team": "COV",
-      "now_cost": 47,
-      "status": "d",
-      "news": "Unspecified injury - 75% chance of playing",
+      "now_cost": 46,
+      "status": "a",
+      "news": "",
       "news_added": "2026-11-19T19:00:05.972580Z"
     },
     "584": {
@@ -1950,9 +1950,9 @@
       "web_name": "Mingueza",
       "team": "CRY",
       "now_cost": 42,
-      "status": "a",
-      "news": "",
-      "news_added": "2026-11-21T17:30:05.672662Z"
+      "status": "d",
+      "news": "Unspecified injury - 75% chance of playing",
+      "news_added": "2026-12-13T21:00:06.471328Z"
     },
     "208": {
       "web_name": "Sarr",
@@ -2142,8 +2142,8 @@
       "web_name": "Chilwell",
       "team": "CRY",
       "now_cost": 43,
-      "status": "d",
-      "news": "Illness - 75% chance of playing",
+      "status": "a",
+      "news": "",
       "news_added": "2026-12-10T18:30:06.374420Z"
     },
     "644": {
@@ -2469,7 +2469,7 @@
     "264": {
       "web_name": "Bobb",
       "team": "FUL",
-      "now_cost": 55,
+      "now_cost": 54,
       "status": "i",
       "news": "Groin injury - Expected back 16 Jan",
       "news_added": "2026-11-28T23:00:06.007355Z"
@@ -2509,7 +2509,7 @@
     "270": {
       "web_name": "Reed",
       "team": "FUL",
-      "now_cost": 43,
+      "now_cost": 42,
       "status": "a",
       "news": "",
       "news_added": null
@@ -3157,7 +3157,7 @@
     "323": {
       "web_name": "McAteer",
       "team": "IPS",
-      "now_cost": 43,
+      "now_cost": 42,
       "status": "a",
       "news": "",
       "news_added": null
@@ -3397,7 +3397,7 @@
     "346": {
       "web_name": "Calvert-Lewin",
       "team": "LEE",
-      "now_cost": 63,
+      "now_cost": 64,
       "status": "a",
       "news": "",
       "news_added": "2026-11-05T18:30:07.960444Z"
@@ -3725,7 +3725,7 @@
     "379": {
       "web_name": "Isak",
       "team": "LIV",
-      "now_cost": 94,
+      "now_cost": 93,
       "status": "a",
       "news": "",
       "news_added": "2026-09-27T10:30:09.051435Z"
@@ -4126,9 +4126,9 @@
       "web_name": "De Ligt",
       "team": "MUN",
       "now_cost": 49,
-      "status": "a",
-      "news": "",
-      "news_added": "2026-07-23T12:01:23.690880Z"
+      "status": "d",
+      "news": "Unspecified injury - 75% chance of playing",
+      "news_added": "2026-12-13T19:00:06.276940Z"
     },
     "417": {
       "web_name": "Dalot",
@@ -4168,7 +4168,7 @@
       "now_cost": 42,
       "status": "a",
       "news": "",
-      "news_added": "2026-11-20T17:30:06.088714Z"
+      "news_added": "2026-12-13T20:30:06.295758Z"
     },
     "422": {
       "web_name": "Mazraoui",
@@ -4222,16 +4222,16 @@
       "web_name": "Cunha",
       "team": "MUN",
       "now_cost": 78,
-      "status": "a",
-      "news": "",
-      "news_added": null
+      "status": "d",
+      "news": "Unspecified injury - 75% chance of playing",
+      "news_added": "2026-12-13T19:00:06.308632Z"
     },
     "429": {
       "web_name": "Rashford",
       "team": "MUN",
       "now_cost": 68,
-      "status": "d",
-      "news": "Hip injury - 75% chance of playing",
+      "status": "a",
+      "news": "",
       "news_added": "2026-10-20T20:00:09.925594Z"
     },
     "430": {
@@ -4254,8 +4254,8 @@
       "web_name": "Mainoo",
       "team": "MUN",
       "now_cost": 55,
-      "status": "d",
-      "news": "Illness - 75% chance of playing",
+      "status": "a",
+      "news": "",
       "news_added": "2026-12-06T21:00:06.667965Z"
     },
     "433": {
@@ -4329,6 +4329,14 @@
       "status": "u",
       "news": "Has joined Willem II on loan for the rest of the season",
       "news_added": "2026-09-14T16:12:42.090874Z"
+    },
+    "683": {
+      "web_name": "Armer",
+      "team": "MUN",
+      "now_cost": 40,
+      "status": "a",
+      "news": "",
+      "news_added": null
     },
     "405": {
       "web_name": "N.Gonzalez",
@@ -4670,9 +4678,9 @@
       "web_name": "Murillo",
       "team": "NFO",
       "now_cost": 55,
-      "status": "a",
-      "news": "",
-      "news_added": "2026-07-23T12:01:23.801183Z"
+      "status": "s",
+      "news": "Suspended until 27 Dec",
+      "news_added": "2026-12-13T16:00:05.631403Z"
     },
     "473": {
       "web_name": "Aina",
@@ -5294,8 +5302,8 @@
       "web_name": "Meunier",
       "team": "SUN",
       "now_cost": 44,
-      "status": "s",
-      "news": "Suspended until 20 Dec",
+      "status": "a",
+      "news": "",
       "news_added": "2026-11-29T15:30:06.231871Z"
     },
     "542": {
@@ -5359,7 +5367,7 @@
       "team": "SUN",
       "now_cost": 52,
       "status": "d",
-      "news": "Thigh injury - 75% chance of playing",
+      "news": "Hamstring injury - 75% chance of playing",
       "news_added": "2026-12-13T15:00:06.260755Z"
     },
     "550": {
@@ -5390,9 +5398,9 @@
       "web_name": "Isidor",
       "team": "SUN",
       "now_cost": 53,
-      "status": "a",
-      "news": "",
-      "news_added": "2026-10-15T16:30:07.851112Z"
+      "status": "d",
+      "news": "Hamstring injury - 75% chance of playing",
+      "news_added": "2026-12-13T16:30:05.980255Z"
     },
     "612": {
       "web_name": "Methalie",
@@ -5459,7 +5467,7 @@
       "news_added": null
     }
   },
-  "last_snapshot_at": "2026-12-13T15:11:37.834552+00:00",
+  "last_snapshot_at": "2026-12-14T05:46:53.712631+00:00",
   "recapped_events": [
     1,
     2,
