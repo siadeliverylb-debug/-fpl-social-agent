@@ -458,24 +458,24 @@
         "finished_provisional": true
       },
       "141": {
-        "started": false,
-        "finished_provisional": false
+        "started": true,
+        "finished_provisional": true
       },
       "142": {
-        "started": false,
-        "finished_provisional": false
+        "started": true,
+        "finished_provisional": true
       },
       "150": {
-        "started": false,
-        "finished_provisional": false
+        "started": true,
+        "finished_provisional": true
       },
       "143": {
-        "started": false,
-        "finished_provisional": false
+        "started": true,
+        "finished_provisional": true
       },
       "144": {
-        "started": false,
-        "finished_provisional": false
+        "started": true,
+        "finished_provisional": true
       },
       "146": {
         "started": false,
@@ -2198,7 +2198,56 @@
       "149:157:defensive_contribution": 5,
       "149:583:defensive_contribution": 3,
       "149:101:defensive_contribution": 2,
-      "149:136:defensive_contribution": 2
+      "149:136:defensive_contribution": 2,
+      "141:15:goals_scored": 2,
+      "141:26:goals_scored": 1,
+      "141:452:goals_scored": 1,
+      "141:60:goals_scored": 1,
+      "141:557:assists": 2,
+      "141:8:assists": 1,
+      "141:70:assists": 1,
+      "141:75:yellow_cards": 1,
+      "142:124:goals_scored": 1,
+      "142:138:goals_scored": 1,
+      "142:245:goals_scored": 1,
+      "142:127:assists": 2,
+      "142:246:assists": 1,
+      "142:130:yellow_cards": 1,
+      "142:328:yellow_cards": 1,
+      "142:238:yellow_cards": 1,
+      "142:243:yellow_cards": 1,
+      "150:539:goals_scored": 1,
+      "150:553:goals_scored": 1,
+      "150:167:goals_scored": 1,
+      "150:483:goals_scored": 1,
+      "150:533:assists": 1,
+      "150:534:assists": 1,
+      "150:167:assists": 1,
+      "150:483:assists": 1,
+      "150:533:yellow_cards": 1,
+      "150:539:yellow_cards": 1,
+      "150:472:yellow_cards": 1,
+      "150:488:yellow_cards": 1,
+      "150:581:yellow_cards": 1,
+      "143:166:goals_scored": 3,
+      "143:52:goals_scored": 2,
+      "143:53:goals_scored": 1,
+      "143:41:assists": 1,
+      "143:45:assists": 1,
+      "143:53:assists": 1,
+      "143:54:assists": 1,
+      "143:166:assists": 1,
+      "143:175:yellow_cards": 1,
+      "143:584:yellow_cards": 1,
+      "143:37:yellow_cards": 1,
+      "143:53:yellow_cards": 1,
+      "144:223:goals_scored": 2,
+      "144:427:goals_scored": 1,
+      "144:647:assists": 2,
+      "144:429:assists": 1,
+      "144:211:yellow_cards": 1,
+      "144:214:yellow_cards": 1,
+      "144:427:yellow_cards": 1
     },
     "last_goal": {
       "40:h": {
@@ -3046,6 +3095,60 @@
         "team": "ARS",
         "assisted_by": "Rice",
         "score": "1-1"
+      },
+      "141:h": {
+        "player": "Bruno G.",
+        "team": "ARS",
+        "assisted_by": null,
+        "score": "4-0"
+      },
+      "141:a": {
+        "player": "Hill",
+        "team": "BOU",
+        "assisted_by": "Kluivert",
+        "score": "4-1"
+      },
+      "142:h": {
+        "player": "Kostoulas",
+        "team": "BHA",
+        "assisted_by": null,
+        "score": "2-0"
+      },
+      "142:a": {
+        "player": "Dibling",
+        "team": "EVE",
+        "assisted_by": "R\u00f6hl",
+        "score": "2-1"
+      },
+      "150:h": {
+        "player": "Isidor",
+        "team": "SUN",
+        "assisted_by": null,
+        "score": "2-0"
+      },
+      "150:a": {
+        "player": "Ndoye",
+        "team": "NFO",
+        "assisted_by": null,
+        "score": "2-2"
+      },
+      "143:a": {
+        "player": "Manzambi",
+        "team": "AVL",
+        "assisted_by": null,
+        "score": "0-6"
+      },
+      "144:h": {
+        "player": "Mateta",
+        "team": "CRY",
+        "assisted_by": null,
+        "score": "2-0"
+      },
+      "144:a": {
+        "player": "Mbeumo",
+        "team": "MUN",
+        "assisted_by": "Rashford",
+        "score": "2-1"
       }
     },
     "posted_score": {
@@ -3506,24 +3609,24 @@
         0
       ],
       "141": [
-        0,
-        0
+        4,
+        1
       ],
       "142": [
-        0,
-        0
+        2,
+        1
       ],
       "150": [
-        0,
-        0
+        2,
+        2
       ],
       "143": [
         0,
-        0
+        6
       ],
       "144": [
-        0,
-        0
+        2,
+        1
       ],
       "146": [
         0,
@@ -4535,7 +4638,49 @@
       "149:144": true,
       "149:157": true,
       "149:237": true,
-      "149:399": true
+      "149:399": true,
+      "141:7": true,
+      "141:9": true,
+      "141:14": true,
+      "141:20": true,
+      "141:25": true,
+      "141:72": true,
+      "141:74": true,
+      "141:75": true,
+      "141:77": true,
+      "141:78": true,
+      "142:119": true,
+      "142:120": true,
+      "142:125": true,
+      "142:129": true,
+      "142:209": true,
+      "142:242": true,
+      "142:243": true,
+      "142:244": true,
+      "142:614": true,
+      "150:482": true,
+      "150:488": true,
+      "150:490": true,
+      "150:543": true,
+      "150:552": true,
+      "150:646": true,
+      "143:32": true,
+      "143:34": true,
+      "143:41": true,
+      "143:52": true,
+      "143:54": true,
+      "143:186": true,
+      "143:575": true,
+      "143:599": true,
+      "143:655": true,
+      "144:213": true,
+      "144:241": true,
+      "144:415": true,
+      "144:429": true,
+      "144:431": true,
+      "144:432": true,
+      "144:435": true,
+      "144:588": true
     },
     "subs_baselined": {
       "31": true,
@@ -5584,7 +5729,12 @@
       "145": true,
       "147": true,
       "148": true,
-      "149": true
+      "149": true,
+      "141": true,
+      "142": true,
+      "150": true,
+      "143": true,
+      "144": true
     },
     "goal_pending": {
       "44:204:goals_scored": {
@@ -9529,5 +9679,866 @@
       "ig": "skipped (live event)"
     }
   ],
-  "live_queue": []
+  "live_queue": [
+    {
+      "key": "kickoff:141",
+      "story": {
+        "type": "kickoff",
+        "key": "kickoff:141",
+        "home": "ARS",
+        "away": "BOU"
+      },
+      "image_path": "assets/generated/live_kickoff_141.png",
+      "caption": "\u26bd KICK-OFF: ARS vs BOU.\n\nLet's see what this one brings. #FPL #FPLTwitter #FPLFamily #PremierLeague\n\nFollow @fantasycoachai so you don't miss the next update.",
+      "queued_at": "2026-12-14T01:46:02.421590+00:00"
+    },
+    {
+      "key": "goal:141:15:1",
+      "story": {
+        "type": "goal",
+        "key": "goal:141:15:1",
+        "player": "\u00d8degaard",
+        "team": "ARS",
+        "home": "ARS",
+        "away": "BOU",
+        "minute": 90,
+        "score": "1-0"
+      },
+      "image_path": "assets/generated/live_goal_141_15_1.png",
+      "caption": "\u26bd GOAL! 90' \u00d8degaard (ARS)! ARS 1-0 BOU.\n\nNailed on captain material? #FPL #FPLFamily #FPLTips #PremierLeague #ARS\n\nFree AI advice for your own squad: fantasycoach.org",
+      "queued_at": "2026-12-14T01:46:02.480230+00:00"
+    },
+    {
+      "key": "goal:141:15:2",
+      "story": {
+        "type": "goal",
+        "key": "goal:141:15:2",
+        "player": "\u00d8degaard",
+        "team": "ARS",
+        "home": "ARS",
+        "away": "BOU",
+        "minute": 90,
+        "score": "2-0"
+      },
+      "image_path": "assets/generated/live_goal_141_15_2.png",
+      "caption": "\u26bd GOAL! 90' \u00d8degaard (ARS)! ARS 2-0 BOU.\n\nHave him in your team? #FPL #FPLFamily #FPLTwitter #FantasyFootball #ARS\n\nFollow @fantasycoachai so you don't miss the next update.",
+      "queued_at": "2026-12-14T01:46:02.540489+00:00"
+    },
+    {
+      "key": "goal:141:26:1",
+      "story": {
+        "type": "goal",
+        "key": "goal:141:26:1",
+        "player": "Havertz",
+        "team": "ARS",
+        "home": "ARS",
+        "away": "BOU",
+        "minute": 90,
+        "score": "3-0"
+      },
+      "image_path": "assets/generated/live_goal_141_26_1.png",
+      "caption": "\u26bd GOAL! 90' Havertz (ARS)! ARS 3-0 BOU.\n\nBig green arrow incoming for whoever owns him. #FPL #FantasyPremierLeague #FantasyFootball #PremierLeague #ARS\n\nFollowing along? Hit follow so you don't miss what's next.",
+      "queued_at": "2026-12-14T01:46:02.600270+00:00"
+    },
+    {
+      "key": "goal:141:452:1",
+      "story": {
+        "type": "goal",
+        "key": "goal:141:452:1",
+        "player": "Bruno G.",
+        "team": "ARS",
+        "home": "ARS",
+        "away": "BOU",
+        "minute": 90,
+        "score": "4-0"
+      },
+      "image_path": "assets/generated/live_goal_141_452_1.png",
+      "caption": "\u26bd GOAL! 90' Bruno G. (ARS)! ARS 4-0 BOU.\n\nHave him in your team? #FPL #FantasyPremierLeague #FPLFamily #FantasyFootball #ARS\n\nTurn on notifications to catch these as they land.",
+      "queued_at": "2026-12-14T01:46:02.660459+00:00"
+    },
+    {
+      "key": "assist:141:557:1",
+      "story": {
+        "type": "assist",
+        "key": "assist:141:557:1",
+        "player": "Tzolis",
+        "team": "ARS",
+        "home": "ARS",
+        "away": "BOU",
+        "minute": 90,
+        "score": "4-0"
+      },
+      "image_path": "assets/generated/live_assist_141_557_1.png",
+      "caption": "\ud83c\udfaf ASSIST! 90' Tzolis (ARS) with the assist! ARS 4-0 BOU.\n\nUnderrated FPL pick, or expected? #FPL #FantasyPremierLeague #FPLTwitter #FPLCommunity #ARS\n\nTurn on notifications to catch these as they land.",
+      "queued_at": "2026-12-14T01:46:02.720375+00:00"
+    },
+    {
+      "key": "assist:141:557:2",
+      "story": {
+        "type": "assist",
+        "key": "assist:141:557:2",
+        "player": "Tzolis",
+        "team": "ARS",
+        "home": "ARS",
+        "away": "BOU",
+        "minute": 90,
+        "score": "4-0"
+      },
+      "image_path": "assets/generated/live_assist_141_557_2.png",
+      "caption": "\ud83c\udfaf ASSIST! 90' Tzolis (ARS) with the assist! ARS 4-0 BOU.\n\nQuietly racking up the returns. #FPL #FPLFamily #FantasyFootball #FantasyPremierLeague #ARS\n\nFree AI advice for your own squad: fantasycoach.org",
+      "queued_at": "2026-12-14T01:46:02.779687+00:00"
+    },
+    {
+      "key": "assist:141:8:1",
+      "story": {
+        "type": "assist",
+        "key": "assist:141:8:1",
+        "player": "Calafiori",
+        "team": "ARS",
+        "home": "ARS",
+        "away": "BOU",
+        "minute": 90,
+        "score": "4-0"
+      },
+      "image_path": "assets/generated/live_assist_141_8_1.png",
+      "caption": "\ud83c\udfaf ASSIST! 90' Calafiori (ARS) with the assist! ARS 4-0 BOU.\n\nUnderrated FPL pick, or expected? #FPL #FantasyFootball #FPLTips #FPLFamily #ARS\n\nFollowing along? Hit follow so you don't miss what's next.",
+      "queued_at": "2026-12-14T01:46:02.839068+00:00"
+    },
+    {
+      "key": "goal:141:60:1",
+      "story": {
+        "type": "goal",
+        "key": "goal:141:60:1",
+        "player": "Hill",
+        "team": "BOU",
+        "home": "ARS",
+        "away": "BOU",
+        "minute": 90,
+        "score": "4-1",
+        "assisted_by": "Kluivert"
+      },
+      "image_path": "assets/generated/live_goal_141_60_1.png",
+      "caption": "\u26bd GOAL! 90' Hill (BOU)! Assisted by Kluivert. ARS 4-1 BOU.\n\nBig green arrow incoming for whoever owns him. #FPL #FantasyFootball #FPLTips #FantasyPremierLeague #BOU\n\nFollow @fantasycoachai so you don't miss the next update.",
+      "queued_at": "2026-12-14T01:46:02.898690+00:00"
+    },
+    {
+      "key": "fulltime:141",
+      "story": {
+        "type": "full_time",
+        "key": "fulltime:141",
+        "home": "ARS",
+        "away": "BOU",
+        "score": "4-1",
+        "minute": 90
+      },
+      "image_path": "assets/generated/live_fulltime_141.png",
+      "caption": "\ud83d\udccb FULL-TIME (90'): ARS 4-1 BOU.\n\nBonus points still to be confirmed. #FPL #FPLCommunity #FantasyPremierLeague #FPLFamily\n\nIs your team any good? Free AI rating: fantasycoach.org/rate-my-team",
+      "queued_at": "2026-12-14T01:46:02.957520+00:00"
+    },
+    {
+      "key": "bonus:141",
+      "story": {
+        "type": "bonus_points",
+        "key": "bonus:141",
+        "home": "ARS",
+        "away": "BOU",
+        "score": "4-1",
+        "players": [
+          {
+            "name": "\u00d8degaard",
+            "points": 3
+          },
+          {
+            "name": "Bruno G.",
+            "points": 2
+          },
+          {
+            "name": "Tzolis",
+            "points": 1
+          }
+        ]
+      },
+      "image_path": "assets/generated/live_bonus_141.png",
+      "caption": "\ud83c\udf81 BONUS POINTS confirmed: ARS 4-1 BOU.\n\u00d8degaard +3, Bruno G. +2, Tzolis +1.\n\n#FPL #FantasyFootball #FPLTips #FantasyPremierLeague #ARSvBOU\n\nIs your team any good? Free AI rating: fantasycoach.org/rate-my-team",
+      "queued_at": "2026-12-14T01:46:03.016557+00:00"
+    },
+    {
+      "key": "kickoff:142",
+      "story": {
+        "type": "kickoff",
+        "key": "kickoff:142",
+        "home": "BHA",
+        "away": "EVE"
+      },
+      "image_path": "assets/generated/live_kickoff_142.png",
+      "caption": "\u26bd KICK-OFF: BHA vs EVE.\n\nAny of your players out there? #FPL #FPLCommunity #PremierLeague #FantasyFootball\n\nFollow @fantasycoachai so you don't miss the next update.",
+      "queued_at": "2026-12-14T01:46:03.075951+00:00"
+    },
+    {
+      "key": "goal:142:124:1",
+      "story": {
+        "type": "goal",
+        "key": "goal:142:124:1",
+        "player": "Gro\u00df",
+        "team": "BHA",
+        "home": "BHA",
+        "away": "EVE",
+        "minute": 90,
+        "score": "1-0"
+      },
+      "image_path": "assets/generated/live_goal_142_124_1.png",
+      "caption": "\u26bd GOAL! 90' Gro\u00df (BHA)! BHA 1-0 EVE.\n\nHave him in your team? #FPL #FantasyPremierLeague #FantasyFootball #FPLTwitter #BHA\n\nAsk SIA, our free AI FPL coach, about your team: fantasycoach.org",
+      "queued_at": "2026-12-14T01:46:03.135299+00:00"
+    },
+    {
+      "key": "goal:142:138:1",
+      "story": {
+        "type": "goal",
+        "key": "goal:142:138:1",
+        "player": "Kostoulas",
+        "team": "BHA",
+        "home": "BHA",
+        "away": "EVE",
+        "minute": 90,
+        "score": "2-0"
+      },
+      "image_path": "assets/generated/live_goal_142_138_1.png",
+      "caption": "\u26bd GOAL! 90' Kostoulas (BHA)! BHA 2-0 EVE.\n\nHave him in your team? #FPL #PremierLeague #FantasyPremierLeague #FPLFamily #BHA\n\nTurn on notifications to catch these as they land.",
+      "queued_at": "2026-12-14T01:46:03.195384+00:00"
+    },
+    {
+      "key": "assist:142:127:1",
+      "story": {
+        "type": "assist",
+        "key": "assist:142:127:1",
+        "player": "Gomez",
+        "team": "BHA",
+        "home": "BHA",
+        "away": "EVE",
+        "minute": 90,
+        "score": "2-0"
+      },
+      "image_path": "assets/generated/live_assist_142_127_1.png",
+      "caption": "\ud83c\udfaf ASSIST! 90' Gomez (BHA) with the assist! BHA 2-0 EVE.\n\nAttacking returns keep coming for him. #FPL #FantasyFootball #FPLFamily #FantasyPremierLeague #BHA\n\nTurn on notifications to catch these as they land.",
+      "queued_at": "2026-12-14T01:46:03.254082+00:00"
+    },
+    {
+      "key": "assist:142:127:2",
+      "story": {
+        "type": "assist",
+        "key": "assist:142:127:2",
+        "player": "Gomez",
+        "team": "BHA",
+        "home": "BHA",
+        "away": "EVE",
+        "minute": 90,
+        "score": "2-0"
+      },
+      "image_path": "assets/generated/live_assist_142_127_2.png",
+      "caption": "\ud83c\udfaf ASSIST! 90' Gomez (BHA) with the assist! BHA 2-0 EVE.\n\nAttacking returns keep coming for him. #FPL #PremierLeague #FPLTips #FPLFamily #BHA\n\nMore like this on the feed -- give us a follow.",
+      "queued_at": "2026-12-14T01:46:03.313150+00:00"
+    },
+    {
+      "key": "goal:142:245:1",
+      "story": {
+        "type": "goal",
+        "key": "goal:142:245:1",
+        "player": "Dibling",
+        "team": "EVE",
+        "home": "BHA",
+        "away": "EVE",
+        "minute": 90,
+        "score": "2-1",
+        "assisted_by": "R\u00f6hl"
+      },
+      "image_path": "assets/generated/live_goal_142_245_1.png",
+      "caption": "\u26bd GOAL! 90' Dibling (EVE)! Assisted by R\u00f6hl. BHA 2-1 EVE.\n\nNailed on captain material? #FPL #FPLCommunity #FPLTips #FPLTwitter #EVE\n\nFollowing along? Hit follow so you don't miss what's next.",
+      "queued_at": "2026-12-14T01:46:03.372542+00:00"
+    },
+    {
+      "key": "fulltime:142",
+      "story": {
+        "type": "full_time",
+        "key": "fulltime:142",
+        "home": "BHA",
+        "away": "EVE",
+        "score": "2-1",
+        "minute": 90
+      },
+      "image_path": "assets/generated/live_fulltime_142.png",
+      "caption": "\ud83d\udccb FULL-TIME (90'): BHA 2-1 EVE.\n\nBonus points still to be confirmed. #FPL #FantasyFootball #FPLFamily #FantasyPremierLeague\n\nTurn on notifications to catch these as they land.",
+      "queued_at": "2026-12-14T01:46:03.431260+00:00"
+    },
+    {
+      "key": "bonus:142",
+      "story": {
+        "type": "bonus_points",
+        "key": "bonus:142",
+        "home": "BHA",
+        "away": "EVE",
+        "score": "2-1",
+        "players": [
+          {
+            "name": "Gro\u00df",
+            "points": 3
+          },
+          {
+            "name": "Kostoulas",
+            "points": 2
+          },
+          {
+            "name": "Gomez",
+            "points": 1
+          }
+        ]
+      },
+      "image_path": "assets/generated/live_bonus_142.png",
+      "caption": "\ud83c\udf81 BONUS POINTS confirmed: BHA 2-1 EVE.\nGro\u00df +3, Kostoulas +2, Gomez +1.\n\n#FPL #FPLTips #FPLFamily #FantasyPremierLeague #BHAvEVE\n\nTurn on notifications to catch these as they land.",
+      "queued_at": "2026-12-14T01:46:03.489385+00:00"
+    },
+    {
+      "key": "kickoff:150",
+      "story": {
+        "type": "kickoff",
+        "key": "kickoff:150",
+        "home": "SUN",
+        "away": "NFO"
+      },
+      "image_path": "assets/generated/live_kickoff_150.png",
+      "caption": "\u26bd KICK-OFF: SUN vs NFO.\n\nLet's see what this one brings. #FPL #FPLCommunity #FPLTwitter #FPLTips\n\nFollow @fantasycoachai so you don't miss the next update.",
+      "queued_at": "2026-12-14T01:46:03.548542+00:00"
+    },
+    {
+      "key": "goal:150:539:1",
+      "story": {
+        "type": "goal",
+        "key": "goal:150:539:1",
+        "player": "O'Nien",
+        "team": "SUN",
+        "home": "SUN",
+        "away": "NFO",
+        "minute": 90,
+        "score": "1-0"
+      },
+      "image_path": "assets/generated/live_goal_150_539_1.png",
+      "caption": "\u26bd GOAL! 90' O'Nien (SUN)! SUN 1-0 NFO.\n\nNailed on captain material? #FPL #FantasyPremierLeague #FantasyFootball #FPLFamily #SUN\n\nMore like this on the feed -- give us a follow.",
+      "queued_at": "2026-12-14T01:46:03.607907+00:00"
+    },
+    {
+      "key": "goal:150:553:1",
+      "story": {
+        "type": "goal",
+        "key": "goal:150:553:1",
+        "player": "Isidor",
+        "team": "SUN",
+        "home": "SUN",
+        "away": "NFO",
+        "minute": 90,
+        "score": "2-0"
+      },
+      "image_path": "assets/generated/live_goal_150_553_1.png",
+      "caption": "\u26bd GOAL! 90' Isidor (SUN)! SUN 2-0 NFO.\n\nHave him in your team? #FPL #FPLFamily #FPLCommunity #FPLTwitter #SUN\n\nFollowing along? Hit follow so you don't miss what's next.",
+      "queued_at": "2026-12-14T01:46:03.668081+00:00"
+    },
+    {
+      "key": "assist:150:533:1",
+      "story": {
+        "type": "assist",
+        "key": "assist:150:533:1",
+        "player": "Mukiele",
+        "team": "SUN",
+        "home": "SUN",
+        "away": "NFO",
+        "minute": 90,
+        "score": "2-0"
+      },
+      "image_path": "assets/generated/live_assist_150_533_1.png",
+      "caption": "\ud83c\udfaf ASSIST! 90' Mukiele (SUN) with the assist! SUN 2-0 NFO.\n\nQuietly racking up the returns. #FPL #FPLFamily #FantasyPremierLeague #PremierLeague #SUN\n\nRate your FPL team out of 10, free: fantasycoach.org/rate-my-team",
+      "queued_at": "2026-12-14T01:46:03.727393+00:00"
+    },
+    {
+      "key": "assist:150:534:1",
+      "story": {
+        "type": "assist",
+        "key": "assist:150:534:1",
+        "player": "Hume",
+        "team": "SUN",
+        "home": "SUN",
+        "away": "NFO",
+        "minute": 90,
+        "score": "2-0"
+      },
+      "image_path": "assets/generated/live_assist_150_534_1.png",
+      "caption": "\ud83c\udfaf ASSIST! 90' Hume (SUN) with the assist! SUN 2-0 NFO.\n\nAttacking returns keep coming for him. #FPL #FantasyFootball #FPLTwitter #FPLTips #SUN\n\nFollow for the next one.",
+      "queued_at": "2026-12-14T01:46:03.786945+00:00"
+    },
+    {
+      "key": "goal:150:167:1",
+      "story": {
+        "type": "goal",
+        "key": "goal:150:167:1",
+        "player": "Delap",
+        "team": "NFO",
+        "home": "SUN",
+        "away": "NFO",
+        "minute": 90,
+        "score": "2-1"
+      },
+      "image_path": "assets/generated/live_goal_150_167_1.png",
+      "caption": "\u26bd GOAL! 90' Delap (NFO)! SUN 2-1 NFO.\n\nNailed on captain material? #FPL #FantasyPremierLeague #FPLTwitter #FPLCommunity #NFO\n\nAsk SIA, our free AI FPL coach, about your team: fantasycoach.org",
+      "queued_at": "2026-12-14T01:46:03.846202+00:00"
+    },
+    {
+      "key": "goal:150:483:1",
+      "story": {
+        "type": "goal",
+        "key": "goal:150:483:1",
+        "player": "Ndoye",
+        "team": "NFO",
+        "home": "SUN",
+        "away": "NFO",
+        "minute": 90,
+        "score": "2-2"
+      },
+      "image_path": "assets/generated/live_goal_150_483_1.png",
+      "caption": "\u26bd GOAL! 90' Ndoye (NFO)! SUN 2-2 NFO.\n\nNailed on captain material? #FPL #FPLCommunity #FPLFamily #PremierLeague #NFO\n\nTurn on notifications to catch these as they land.",
+      "queued_at": "2026-12-14T01:46:03.906078+00:00"
+    },
+    {
+      "key": "assist:150:167:1",
+      "story": {
+        "type": "assist",
+        "key": "assist:150:167:1",
+        "player": "Delap",
+        "team": "NFO",
+        "home": "SUN",
+        "away": "NFO",
+        "minute": 90,
+        "score": "2-2"
+      },
+      "image_path": "assets/generated/live_assist_150_167_1.png",
+      "caption": "\ud83c\udfaf ASSIST! 90' Delap (NFO) with the assist! SUN 2-2 NFO.\n\nUnderrated FPL pick, or expected? #FPL #FPLFamily #FPLTips #FPLCommunity #NFO\n\nMore like this on the feed -- give us a follow.",
+      "queued_at": "2026-12-14T01:46:03.965422+00:00"
+    },
+    {
+      "key": "assist:150:483:1",
+      "story": {
+        "type": "assist",
+        "key": "assist:150:483:1",
+        "player": "Ndoye",
+        "team": "NFO",
+        "home": "SUN",
+        "away": "NFO",
+        "minute": 90,
+        "score": "2-2"
+      },
+      "image_path": "assets/generated/live_assist_150_483_1.png",
+      "caption": "\ud83c\udfaf ASSIST! 90' Ndoye (NFO) with the assist! SUN 2-2 NFO.\n\nAttacking returns keep coming for him. #FPL #PremierLeague #FPLFamily #FPLTwitter #NFO\n\nFollowing along? Hit follow so you don't miss what's next.",
+      "queued_at": "2026-12-14T01:46:04.024960+00:00"
+    },
+    {
+      "key": "fulltime:150",
+      "story": {
+        "type": "full_time",
+        "key": "fulltime:150",
+        "home": "SUN",
+        "away": "NFO",
+        "score": "2-2",
+        "minute": 90
+      },
+      "image_path": "assets/generated/live_fulltime_150.png",
+      "caption": "\ud83d\udccb FULL-TIME (90'): SUN 2-2 NFO.\n\nBonus points still to be confirmed. #FPL #FPLCommunity #FantasyFootball #FPLTips\n\nFollowing along? Hit follow so you don't miss what's next.",
+      "queued_at": "2026-12-14T01:46:04.083291+00:00"
+    },
+    {
+      "key": "bonus:150",
+      "story": {
+        "type": "bonus_points",
+        "key": "bonus:150",
+        "home": "SUN",
+        "away": "NFO",
+        "score": "2-2",
+        "players": [
+          {
+            "name": "Ndoye",
+            "points": 3
+          },
+          {
+            "name": "Delap",
+            "points": 2
+          },
+          {
+            "name": "Isidor",
+            "points": 1
+          }
+        ]
+      },
+      "image_path": "assets/generated/live_bonus_150.png",
+      "caption": "\ud83c\udf81 BONUS POINTS confirmed: SUN 2-2 NFO.\nNdoye +3, Delap +2, Isidor +1.\n\n#FPL #FantasyPremierLeague #FantasyFootball #PremierLeague #SUNvNFO\n\nMore like this on the feed -- give us a follow.",
+      "queued_at": "2026-12-14T01:46:04.142473+00:00"
+    },
+    {
+      "key": "kickoff:143",
+      "story": {
+        "type": "kickoff",
+        "key": "kickoff:143",
+        "home": "COV",
+        "away": "AVL"
+      },
+      "image_path": "assets/generated/live_kickoff_143.png",
+      "caption": "\u26bd KICK-OFF: COV vs AVL.\n\nAny of your players out there? #FPL #FPLTwitter #PremierLeague #FPLTips\n\nTurn on notifications to catch these as they land.",
+      "queued_at": "2026-12-14T01:46:04.201822+00:00"
+    },
+    {
+      "key": "goal:143:166:1",
+      "story": {
+        "type": "goal",
+        "key": "goal:143:166:1",
+        "player": "N.Jackson",
+        "team": "AVL",
+        "home": "COV",
+        "away": "AVL",
+        "minute": 90,
+        "score": "0-1"
+      },
+      "image_path": "assets/generated/live_goal_143_166_1.png",
+      "caption": "\u26bd GOAL! 90' N.Jackson (AVL)! COV 0-1 AVL.\n\nWho's benefiting from that in FPL? #FPL #PremierLeague #FPLTips #FantasyFootball #AVL\n\nFollow @fantasycoachai so you don't miss the next update.",
+      "queued_at": "2026-12-14T01:46:04.261794+00:00"
+    },
+    {
+      "key": "goal:143:166:2",
+      "story": {
+        "type": "goal",
+        "key": "goal:143:166:2",
+        "player": "N.Jackson",
+        "team": "AVL",
+        "home": "COV",
+        "away": "AVL",
+        "minute": 90,
+        "score": "0-2"
+      },
+      "image_path": "assets/generated/live_goal_143_166_2.png",
+      "caption": "\u26bd GOAL! 90' N.Jackson (AVL)! COV 0-2 AVL.\n\nHave him in your team? #FPL #FPLCommunity #FantasyPremierLeague #FantasyFootball #AVL\n\nFollow for the next one.",
+      "queued_at": "2026-12-14T01:46:04.320641+00:00"
+    },
+    {
+      "key": "goal:143:166:3",
+      "story": {
+        "type": "goal",
+        "key": "goal:143:166:3",
+        "player": "N.Jackson",
+        "team": "AVL",
+        "home": "COV",
+        "away": "AVL",
+        "minute": 90,
+        "score": "0-3"
+      },
+      "image_path": "assets/generated/live_goal_143_166_3.png",
+      "caption": "\u26bd GOAL! 90' N.Jackson (AVL)! COV 0-3 AVL.\n\nHave him in your team? #FPL #FPLCommunity #FPLTwitter #FPLTips #AVL\n\nFollowing along? Hit follow so you don't miss what's next.",
+      "queued_at": "2026-12-14T01:46:04.380111+00:00"
+    },
+    {
+      "key": "goal:143:52:1",
+      "story": {
+        "type": "goal",
+        "key": "goal:143:52:1",
+        "player": "Alysson",
+        "team": "AVL",
+        "home": "COV",
+        "away": "AVL",
+        "minute": 90,
+        "score": "0-4"
+      },
+      "image_path": "assets/generated/live_goal_143_52_1.png",
+      "caption": "\u26bd GOAL! 90' Alysson (AVL)! COV 0-4 AVL.\n\nNailed on captain material? #FPL #FPLTips #FPLCommunity #PremierLeague #AVL\n\nFollow for the next one.",
+      "queued_at": "2026-12-14T01:46:04.438967+00:00"
+    },
+    {
+      "key": "goal:143:52:2",
+      "story": {
+        "type": "goal",
+        "key": "goal:143:52:2",
+        "player": "Alysson",
+        "team": "AVL",
+        "home": "COV",
+        "away": "AVL",
+        "minute": 90,
+        "score": "0-5"
+      },
+      "image_path": "assets/generated/live_goal_143_52_2.png",
+      "caption": "\u26bd GOAL! 90' Alysson (AVL)! COV 0-5 AVL.\n\nWho's benefiting from that in FPL? #FPL #FPLCommunity #FantasyFootball #FPLTips #AVL\n\nMore like this on the feed -- give us a follow.",
+      "queued_at": "2026-12-14T01:46:04.497989+00:00"
+    },
+    {
+      "key": "goal:143:53:1",
+      "story": {
+        "type": "goal",
+        "key": "goal:143:53:1",
+        "player": "Manzambi",
+        "team": "AVL",
+        "home": "COV",
+        "away": "AVL",
+        "minute": 90,
+        "score": "0-6"
+      },
+      "image_path": "assets/generated/live_goal_143_53_1.png",
+      "caption": "\u26bd GOAL! 90' Manzambi (AVL)! COV 0-6 AVL.\n\nNailed on captain material? #FPL #FantasyFootball #FPLFamily #PremierLeague #AVL\n\nFollow @fantasycoachai so you don't miss the next update.",
+      "queued_at": "2026-12-14T01:46:04.556570+00:00"
+    },
+    {
+      "key": "assist:143:41:1",
+      "story": {
+        "type": "assist",
+        "key": "assist:143:41:1",
+        "player": "Buend\u00eda",
+        "team": "AVL",
+        "home": "COV",
+        "away": "AVL",
+        "minute": 90,
+        "score": "0-6"
+      },
+      "image_path": "assets/generated/live_assist_143_41_1.png",
+      "caption": "\ud83c\udfaf ASSIST! 90' Buend\u00eda (AVL) with the assist! COV 0-6 AVL.\n\nQuietly racking up the returns. #FPL #FPLFamily #FantasyFootball #FantasyPremierLeague #AVL\n\nFollow for the next one.",
+      "queued_at": "2026-12-14T01:46:04.616168+00:00"
+    },
+    {
+      "key": "assist:143:45:1",
+      "story": {
+        "type": "assist",
+        "key": "assist:143:45:1",
+        "player": "McGinn",
+        "team": "AVL",
+        "home": "COV",
+        "away": "AVL",
+        "minute": 90,
+        "score": "0-6"
+      },
+      "image_path": "assets/generated/live_assist_143_45_1.png",
+      "caption": "\ud83c\udfaf ASSIST! 90' McGinn (AVL) with the assist! COV 0-6 AVL.\n\nQuietly racking up the returns. #FPL #FPLFamily #FPLTwitter #FantasyFootball #AVL\n\nFollowing along? Hit follow so you don't miss what's next.",
+      "queued_at": "2026-12-14T01:46:04.675621+00:00"
+    },
+    {
+      "key": "assist:143:53:1",
+      "story": {
+        "type": "assist",
+        "key": "assist:143:53:1",
+        "player": "Manzambi",
+        "team": "AVL",
+        "home": "COV",
+        "away": "AVL",
+        "minute": 90,
+        "score": "0-6"
+      },
+      "image_path": "assets/generated/live_assist_143_53_1.png",
+      "caption": "\ud83c\udfaf ASSIST! 90' Manzambi (AVL) with the assist! COV 0-6 AVL.\n\nUnderrated FPL pick, or expected? #FPL #FPLTips #FPLTwitter #PremierLeague #AVL\n\nIs your team any good? Free AI rating: fantasycoach.org/rate-my-team",
+      "queued_at": "2026-12-14T01:46:04.734473+00:00"
+    },
+    {
+      "key": "assist:143:54:1",
+      "story": {
+        "type": "assist",
+        "key": "assist:143:54:1",
+        "player": "Gomes",
+        "team": "AVL",
+        "home": "COV",
+        "away": "AVL",
+        "minute": 90,
+        "score": "0-6"
+      },
+      "image_path": "assets/generated/live_assist_143_54_1.png",
+      "caption": "\ud83c\udfaf ASSIST! 90' Gomes (AVL) with the assist! COV 0-6 AVL.\n\nAttacking returns keep coming for him. #FPL #FantasyPremierLeague #FPLTips #PremierLeague #AVL\n\nTurn on notifications to catch these as they land.",
+      "queued_at": "2026-12-14T01:46:04.793029+00:00"
+    },
+    {
+      "key": "assist:143:166:1",
+      "story": {
+        "type": "assist",
+        "key": "assist:143:166:1",
+        "player": "N.Jackson",
+        "team": "AVL",
+        "home": "COV",
+        "away": "AVL",
+        "minute": 90,
+        "score": "0-6"
+      },
+      "image_path": "assets/generated/live_assist_143_166_1.png",
+      "caption": "\ud83c\udfaf ASSIST! 90' N.Jackson (AVL) with the assist! COV 0-6 AVL.\n\nQuietly racking up the returns. #FPL #FPLTips #FPLCommunity #FPLFamily #AVL\n\nFollowing along? Hit follow so you don't miss what's next.",
+      "queued_at": "2026-12-14T01:46:04.852084+00:00"
+    },
+    {
+      "key": "fulltime:143",
+      "story": {
+        "type": "full_time",
+        "key": "fulltime:143",
+        "home": "COV",
+        "away": "AVL",
+        "score": "0-6",
+        "minute": 90
+      },
+      "image_path": "assets/generated/live_fulltime_143.png",
+      "caption": "\ud83d\udccb FULL-TIME (90'): COV 0-6 AVL.\n\nBonus points still to be confirmed. #FPL #FPLCommunity #FantasyFootball #FantasyPremierLeague\n\nFollow @fantasycoachai so you don't miss the next update.",
+      "queued_at": "2026-12-14T01:46:04.910774+00:00"
+    },
+    {
+      "key": "bonus:143",
+      "story": {
+        "type": "bonus_points",
+        "key": "bonus:143",
+        "home": "COV",
+        "away": "AVL",
+        "score": "0-6",
+        "players": [
+          {
+            "name": "N.Jackson",
+            "points": 3
+          },
+          {
+            "name": "Alysson",
+            "points": 2
+          },
+          {
+            "name": "Manzambi",
+            "points": 1
+          }
+        ]
+      },
+      "image_path": "assets/generated/live_bonus_143.png",
+      "caption": "\ud83c\udf81 BONUS POINTS confirmed: COV 0-6 AVL.\nN.Jackson +3, Alysson +2, Manzambi +1.\n\n#FPL #FPLTwitter #FantasyFootball #FantasyPremierLeague #COVvAVL\n\nFollowing along? Hit follow so you don't miss what's next.",
+      "queued_at": "2026-12-14T01:46:04.970092+00:00"
+    },
+    {
+      "key": "kickoff:144",
+      "story": {
+        "type": "kickoff",
+        "key": "kickoff:144",
+        "home": "CRY",
+        "away": "MUN"
+      },
+      "image_path": "assets/generated/live_kickoff_144.png",
+      "caption": "\u26bd KICK-OFF: CRY vs MUN.\n\nWho are you backing for returns? #FPL #FantasyFootball #FPLTips #FPLTwitter\n\nTurn on notifications to catch these as they land.",
+      "queued_at": "2026-12-14T01:46:05.028602+00:00"
+    },
+    {
+      "key": "goal:144:223:1",
+      "story": {
+        "type": "goal",
+        "key": "goal:144:223:1",
+        "player": "Mateta",
+        "team": "CRY",
+        "home": "CRY",
+        "away": "MUN",
+        "minute": 90,
+        "score": "1-0"
+      },
+      "image_path": "assets/generated/live_goal_144_223_1.png",
+      "caption": "\u26bd GOAL! 90' Mateta (CRY)! CRY 1-0 MUN.\n\nNailed on captain material? #FPL #PremierLeague #FPLFamily #FPLTips #CRY\n\nFollowing along? Hit follow so you don't miss what's next.",
+      "queued_at": "2026-12-14T01:46:05.088642+00:00"
+    },
+    {
+      "key": "goal:144:223:2",
+      "story": {
+        "type": "goal",
+        "key": "goal:144:223:2",
+        "player": "Mateta",
+        "team": "CRY",
+        "home": "CRY",
+        "away": "MUN",
+        "minute": 90,
+        "score": "2-0"
+      },
+      "image_path": "assets/generated/live_goal_144_223_2.png",
+      "caption": "\u26bd GOAL! 90' Mateta (CRY)! CRY 2-0 MUN.\n\nBig green arrow incoming for whoever owns him. #FPL #FPLCommunity #FPLTips #PremierLeague #CRY\n\nTurn on notifications to catch these as they land.",
+      "queued_at": "2026-12-14T01:46:05.148108+00:00"
+    },
+    {
+      "key": "assist:144:647:1",
+      "story": {
+        "type": "assist",
+        "key": "assist:144:647:1",
+        "player": "Osorio",
+        "team": "CRY",
+        "home": "CRY",
+        "away": "MUN",
+        "minute": 90,
+        "score": "2-0"
+      },
+      "image_path": "assets/generated/live_assist_144_647_1.png",
+      "caption": "\ud83c\udfaf ASSIST! 90' Osorio (CRY) with the assist! CRY 2-0 MUN.\n\nUnderrated FPL pick, or expected? #FPL #FPLTips #PremierLeague #FPLCommunity #CRY\n\nTurn on notifications to catch these as they land.",
+      "queued_at": "2026-12-14T01:46:05.207452+00:00"
+    },
+    {
+      "key": "assist:144:647:2",
+      "story": {
+        "type": "assist",
+        "key": "assist:144:647:2",
+        "player": "Osorio",
+        "team": "CRY",
+        "home": "CRY",
+        "away": "MUN",
+        "minute": 90,
+        "score": "2-0"
+      },
+      "image_path": "assets/generated/live_assist_144_647_2.png",
+      "caption": "\ud83c\udfaf ASSIST! 90' Osorio (CRY) with the assist! CRY 2-0 MUN.\n\nAttacking returns keep coming for him. #FPL #FantasyPremierLeague #FantasyFootball #FPLTwitter #CRY\n\nMore like this on the feed -- give us a follow.",
+      "queued_at": "2026-12-14T01:46:05.266644+00:00"
+    },
+    {
+      "key": "goal:144:427:1",
+      "story": {
+        "type": "goal",
+        "key": "goal:144:427:1",
+        "player": "Mbeumo",
+        "team": "MUN",
+        "home": "CRY",
+        "away": "MUN",
+        "minute": 90,
+        "score": "2-1",
+        "assisted_by": "Rashford"
+      },
+      "image_path": "assets/generated/live_goal_144_427_1.png",
+      "caption": "\u26bd GOAL! 90' Mbeumo (MUN)! Assisted by Rashford. CRY 2-1 MUN.\n\nNailed on captain material? #FPL #FPLFamily #FPLTips #FantasyFootball #MUN\n\nAsk SIA, our free AI FPL coach, about your team: fantasycoach.org",
+      "queued_at": "2026-12-14T01:46:05.327287+00:00"
+    },
+    {
+      "key": "fulltime:144",
+      "story": {
+        "type": "full_time",
+        "key": "fulltime:144",
+        "home": "CRY",
+        "away": "MUN",
+        "score": "2-1",
+        "minute": 90
+      },
+      "image_path": "assets/generated/live_fulltime_144.png",
+      "caption": "\ud83d\udccb FULL-TIME (90'): CRY 2-1 MUN.\n\nHow did your FPL assets do? #FPL #PremierLeague #FPLFamily #FPLCommunity\n\nRate your FPL team out of 10, free: fantasycoach.org/rate-my-team",
+      "queued_at": "2026-12-14T01:46:05.385908+00:00"
+    },
+    {
+      "key": "bonus:144",
+      "story": {
+        "type": "bonus_points",
+        "key": "bonus:144",
+        "home": "CRY",
+        "away": "MUN",
+        "score": "2-1",
+        "players": [
+          {
+            "name": "Mateta",
+            "points": 3
+          },
+          {
+            "name": "Osorio",
+            "points": 2
+          },
+          {
+            "name": "B.Fernandes",
+            "points": 1
+          }
+        ]
+      },
+      "image_path": "assets/generated/live_bonus_144.png",
+      "caption": "\ud83c\udf81 BONUS POINTS confirmed: CRY 2-1 MUN.\nMateta +3, Osorio +2, B.Fernandes +1.\n\n#FPL #FPLFamily #FantasyFootball #FPLCommunity #CRYvMUN\n\nIs your team any good? Free AI rating: fantasycoach.org/rate-my-team",
+      "queued_at": "2026-12-14T01:46:05.444731+00:00"
+    }
+  ]
 }
