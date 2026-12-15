@@ -213,7 +213,7 @@
     "31": {
       "web_name": "Konsa",
       "team": "ARS",
-      "now_cost": 47,
+      "now_cost": 46,
       "status": "a",
       "news": "",
       "news_added": "2026-11-05T20:30:09.025008Z"
@@ -1589,7 +1589,7 @@
     "104": {
       "web_name": "Onyeka",
       "team": "COV",
-      "now_cost": 48,
+      "now_cost": 47,
       "status": "a",
       "news": "",
       "news_added": "2026-11-05T09:00:09.236330Z"
@@ -1925,7 +1925,7 @@
     "204": {
       "web_name": "Mitchell",
       "team": "CRY",
-      "now_cost": 43,
+      "now_cost": 42,
       "status": "d",
       "news": "Knee injury - 75% chance of playing",
       "news_added": "2026-12-03T17:00:06.221627Z"
@@ -3237,7 +3237,7 @@
     "640": {
       "web_name": "Flemming",
       "team": "IPS",
-      "now_cost": 55,
+      "now_cost": 54,
       "status": "a",
       "news": "",
       "news_added": null
@@ -3309,7 +3309,7 @@
     "334": {
       "web_name": "Muharemovi\u0107",
       "team": "LEE",
-      "now_cost": 53,
+      "now_cost": 54,
       "status": "a",
       "news": "",
       "news_added": null
@@ -3599,7 +3599,7 @@
       "team": "LIV",
       "now_cost": 39,
       "status": "i",
-      "news": "Knee injury - Unknown return date",
+      "news": "Knee injury - Expected back 30 Dec",
       "news_added": "2026-07-23T12:01:23.596909Z"
     },
     "364": {
@@ -3621,7 +3621,7 @@
     "366": {
       "web_name": "Wirtz",
       "team": "LIV",
-      "now_cost": 80,
+      "now_cost": 81,
       "status": "a",
       "news": "",
       "news_added": "2026-10-25T17:00:09.888666Z"
@@ -3686,9 +3686,9 @@
       "web_name": "Endo",
       "team": "LIV",
       "now_cost": 48,
-      "status": "a",
-      "news": "",
-      "news_added": "2026-07-23T12:01:23.612529Z"
+      "status": "i",
+      "news": "Muscular injury - Expected back 30 Jan",
+      "news_added": "2026-12-15T15:30:05.386794Z"
     },
     "375": {
       "web_name": "Nyoni",
@@ -4509,7 +4509,7 @@
     "464": {
       "web_name": "Wissa",
       "team": "NEW",
-      "now_cost": 58,
+      "now_cost": 57,
       "status": "a",
       "news": "",
       "news_added": null
@@ -4879,7 +4879,7 @@
       "team": "TOT",
       "now_cost": 43,
       "status": "d",
-      "news": "Unspecified injury - 75% chance of playing",
+      "news": "Calf injury - 75% chance of playing",
       "news_added": "2026-12-14T21:30:06.083509Z"
     },
     "401": {
@@ -5467,7 +5467,7 @@
       "news_added": null
     }
   },
-  "last_snapshot_at": "2026-12-14T23:48:20.016314+00:00",
+  "last_snapshot_at": "2026-12-15T17:28:46.209323+00:00",
   "recapped_events": [
     1,
     2,
@@ -5481,9 +5481,47 @@
     10,
     11,
     12,
-    13
+    13,
+    14
   ],
-  "pending": [],
+  "pending": [
+    {
+      "key": "injury_batch:1:4a0e88cf529f",
+      "story": {
+        "type": "injury_batch",
+        "key": "injury_batch:1:4a0e88cf529f",
+        "injuries": [
+          {
+            "pid": "374",
+            "player": "Endo",
+            "team": "LIV",
+            "status": "injured",
+            "news": "Muscular injury - Expected back 30 Jan",
+            "category": "injury"
+          }
+        ]
+      },
+      "image_path": "assets/generated/injury_batch_1_4a0e88cf529f.png",
+      "caption": "\ud83d\udea8 INJURY UPDATES (1):\n\n\ud83d\udea8 Endo (LIV) - injured: \"Muscular injury - Expected back 30 Jan\"\n\nHow are you covering this one? #FPL #FPLTwitter #PremierLeague #FantasyPremierLeague\n\nFollowing along? Hit follow so you don't miss what's next.",
+      "created_at": "2026-12-15T17:28:46.273461+00:00",
+      "auto": true
+    },
+    {
+      "key": "recap:15",
+      "story": {
+        "type": "gw_recap",
+        "key": "recap:15",
+        "gw": 15,
+        "most_captained": "Haaland",
+        "highest_score": 145,
+        "most_selected": "Haaland"
+      },
+      "image_path": "assets/generated/recap_15.png",
+      "caption": "\ud83d\udd25 GW15 is in the books. Top score: 145 pts. Most captained: Haaland.\n\nGutted or buzzing with your GW? #FPL #FPLTwitter #FPLCommunity #FantasyPremierLeague\n\nIs your team any good? Free AI rating: fantasycoach.org/rate-my-team",
+      "created_at": "2026-12-15T17:28:46.330098+00:00",
+      "auto": true
+    }
+  ],
   "handled_keys": [
     "status:269:2026-09-14T11:30:07.403957Z",
     "recap:3",
