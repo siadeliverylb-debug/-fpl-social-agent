@@ -41,6 +41,11 @@ GENERATED_DIR = os.path.join(REPO_ROOT, "assets", "generated")
 # still keeping real spacing between posts.
 APPROVAL_TIMEOUT_HOURS = 3
 MIN_GAP_MINUTES = 20
+
+# X posting switched off 2026-12-15: the X API credits ran out (402 "credits
+# depleted") and the account had ~14 followers, so posting goes to Instagram
+# only. Set back to True (and re-enable live.yml's schedule) after topping up.
+X_ENABLED = False
 MAX_POSTS_PER_DAY = 20
 
 # Live match events (goals/cards/penalties/kickoff/full-time) get their own,
@@ -216,13 +221,16 @@ def _publish_one(state, item, dry_run, log_key="post_log"):
 
     # X failing (e.g. "402 credits depleted", which silently stopped every post
     # from 2026-11-29) must not take Instagram and the state save down with it.
-    try:
-        x_result = post_x.post_tweet(img_path, caption, dry_run=dry_run)
-        x_status = "ok"
-    except Exception as e:
-        x_result = None
-        x_status = f"FAILED: {_scrub_secrets(str(e))[:300]}"
-        print(f"X post failed for {item['key']}: {x_status}")
+    x_result = None
+    if not X_ENABLED:
+        x_status = "skipped (X switched off)"
+    else:
+        try:
+            x_result = post_x.post_tweet(img_path, caption, dry_run=dry_run)
+            x_status = "ok"
+        except Exception as e:
+            x_status = f"FAILED: {_scrub_secrets(str(e))[:300]}"
+            print(f"X post failed for {item['key']}: {x_status}")
 
     ig_token = os.environ.get("IG_ACCESS_TOKEN")
     if log_key != "post_log":

@@ -1,8 +1,11 @@
 name: FPL Live Events
 
 on:
-  schedule:
-    - cron: "*/5 * * * *"
+  # Schedule off since 2026-12-15: live events only ever post to X, and X
+  # posting is switched off (X_ENABLED in scripts/orchestrate.py). Restore
+  #   schedule:
+  #     - cron: "*/5 * * * *"
+  # when X is turned back on. Manual runs still work.
   workflow_dispatch:
     inputs:
       dry_run:
