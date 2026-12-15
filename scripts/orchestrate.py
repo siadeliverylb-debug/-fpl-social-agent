@@ -196,12 +196,33 @@ def cmd_scan(dry_run):
     print(f"Scan complete. {new_count} new draft(s) queued.")
 
 
+class PublishFailed(Exception):
+    """Every platform failed for this item -- nothing went out, so it must not
+    be logged as posted or marked handled."""
+
+
+def _scrub_secrets(text):
+    for name in ("X_API_KEY", "X_API_SECRET", "X_ACCESS_TOKEN", "X_ACCESS_TOKEN_SECRET", "IG_ACCESS_TOKEN"):
+        value = os.environ.get(name)
+        if value:
+            text = text.replace(value, "***")
+    return text
+
+
 def _publish_one(state, item, dry_run, log_key="post_log"):
     story = item["story"]
     img_path = _abs_path(item["image_path"])
     caption = item["caption"]
 
-    x_result = post_x.post_tweet(img_path, caption, dry_run=dry_run)
+    # X failing (e.g. "402 credits depleted", which silently stopped every post
+    # from 2026-11-29) must not take Instagram and the state save down with it.
+    try:
+        x_result = post_x.post_tweet(img_path, caption, dry_run=dry_run)
+        x_status = "ok"
+    except Exception as e:
+        x_result = None
+        x_status = f"FAILED: {_scrub_secrets(str(e))[:300]}"
+        print(f"X post failed for {item['key']}: {x_status}")
 
     ig_token = os.environ.get("IG_ACCESS_TOKEN")
     if log_key != "post_log":
@@ -222,6 +243,9 @@ def _publish_one(state, item, dry_run, log_key="post_log"):
     else:
         ig_result = "skipped (Instagram not configured)"
 
+    if x_status != "ok" and ig_result != "ok":
+        raise PublishFailed(f"x={x_status} | ig={ig_result}")
+
     now = datetime.now(timezone.utc)
     tweet_id = x_result.get("id") if isinstance(x_result, dict) else None
     state.setdefault(log_key, []).append({
@@ -229,6 +253,7 @@ def _publish_one(state, item, dry_run, log_key="post_log"):
         "type": story["type"],
         "posted_at": now.isoformat(),
         "tweet_id": tweet_id,
+        "x": x_status,
         "ig": ig_result,
     })
 
@@ -321,7 +346,15 @@ def cmd_publish(dry_run, force=False):
 
         if decision == "approved":
             if force or can_post_now(state, now):
-                _publish_one(state, item, dry_run)
+                try:
+                    _publish_one(state, item, dry_run)
+                except Exception as e:
+                    # Nothing went out on any platform: keep it queued for the
+                    # next run (the stale-TTL check above drops it if the
+                    # outage outlasts the news) instead of crashing before
+                    # save_state and losing every other item's progress.
+                    print(f"Publishing {item['key'][:60]} failed everywhere ({e}); keeping it queued")
+                    still_pending.append(item)
             else:
                 still_pending.append(item)  # cap/gap hit, retry next run
             continue

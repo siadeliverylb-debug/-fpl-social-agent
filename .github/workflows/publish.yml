@@ -47,6 +47,8 @@ jobs:
           python scripts/orchestrate.py publish ${{ github.event.inputs.dry_run == 'true' && '--dry-run' || '' }} ${{ github.event.inputs.force == 'true' && '--force' || '' }}
 
       - name: Commit updated state
+        # Save whatever progress was made even if the publish step errored.
+        if: always()
         run: |
           git config user.name "fpl-social-agent-bot"
           git config user.email "actions@users.noreply.github.com"
