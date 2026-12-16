@@ -5482,46 +5482,10 @@
     11,
     12,
     13,
-    14
+    14,
+    15
   ],
-  "pending": [
-    {
-      "key": "injury_batch:1:4a0e88cf529f",
-      "story": {
-        "type": "injury_batch",
-        "key": "injury_batch:1:4a0e88cf529f",
-        "injuries": [
-          {
-            "pid": "374",
-            "player": "Endo",
-            "team": "LIV",
-            "status": "injured",
-            "news": "Muscular injury - Expected back 30 Jan",
-            "category": "injury"
-          }
-        ]
-      },
-      "image_path": "assets/generated/injury_batch_1_4a0e88cf529f.png",
-      "caption": "\ud83d\udea8 INJURY UPDATES (1):\n\n\ud83d\udea8 Endo (LIV) - injured: \"Muscular injury - Expected back 30 Jan\"\n\nHow are you covering this one? #FPL #FPLTwitter #PremierLeague #FantasyPremierLeague\n\nFollowing along? Hit follow so you don't miss what's next.",
-      "created_at": "2026-12-15T17:28:46.273461+00:00",
-      "auto": true
-    },
-    {
-      "key": "recap:15",
-      "story": {
-        "type": "gw_recap",
-        "key": "recap:15",
-        "gw": 15,
-        "most_captained": "Haaland",
-        "highest_score": 145,
-        "most_selected": "Haaland"
-      },
-      "image_path": "assets/generated/recap_15.png",
-      "caption": "\ud83d\udd25 GW15 is in the books. Top score: 145 pts. Most captained: Haaland.\n\nGutted or buzzing with your GW? #FPL #FPLTwitter #FPLCommunity #FantasyPremierLeague\n\nIs your team any good? Free AI rating: fantasycoach.org/rate-my-team",
-      "created_at": "2026-12-15T17:28:46.330098+00:00",
-      "auto": true
-    }
-  ],
+  "pending": [],
   "handled_keys": [
     "status:269:2026-09-14T11:30:07.403957Z",
     "recap:3",
@@ -5833,7 +5797,9 @@
     "form_hot:5:2fd3a389172c",
     "injury_batch:2:082d9a1cbc60",
     "injury_batch:2:d8537d5dd51b",
-    "injury_batch:4:5c5df964f99c"
+    "injury_batch:4:5c5df964f99c",
+    "injury_batch:1:4a0e88cf529f",
+    "recap:15"
   ],
   "post_log": [
     {
@@ -7173,6 +7139,14 @@
       "posted_at": "2026-11-29T02:03:00.338827+00:00",
       "tweet_id": "2126859439324238122",
       "ig": "skipped (Instagram not configured)"
+    },
+    {
+      "key": "recap:15",
+      "type": "gw_recap",
+      "posted_at": "2026-12-16T03:42:50.825770+00:00",
+      "tweet_id": null,
+      "x": "skipped (X switched off)",
+      "ig": "ok"
     }
   ],
   "form_spotlight": {
