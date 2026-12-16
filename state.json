@@ -3461,7 +3461,7 @@
     "625": {
       "web_name": "Cairns",
       "team": "LEE",
-      "now_cost": 40,
+      "now_cost": 39,
       "status": "a",
       "news": "",
       "news_added": null
@@ -3533,7 +3533,7 @@
     "355": {
       "web_name": "Davies",
       "team": "LIV",
-      "now_cost": 40,
+      "now_cost": 39,
       "status": "a",
       "news": "",
       "news_added": null
@@ -5231,7 +5231,7 @@
       "team": "SUN",
       "now_cost": 47,
       "status": "i",
-      "news": "Hamstring injury - Unknown return date",
+      "news": "Hamstring injury - Expected back 2 Jan",
       "news_added": "2026-09-25T21:30:10.370384Z"
     },
     "533": {
@@ -5351,7 +5351,7 @@
       "team": "SUN",
       "now_cost": 48,
       "status": "i",
-      "news": "Knee injury - Unknown return date",
+      "news": "Knee injury - Expected back 2 Jan",
       "news_added": "2026-09-09T14:00:08.462705Z"
     },
     "548": {
@@ -5446,9 +5446,9 @@
       "web_name": "Browne",
       "team": "SUN",
       "now_cost": 45,
-      "status": "a",
-      "news": "",
-      "news_added": null
+      "status": "i",
+      "news": "Ankle injury - Unknown return date",
+      "news_added": "2026-12-15T19:00:06.448648Z"
     },
     "675": {
       "web_name": "Proctor",
@@ -5467,7 +5467,7 @@
       "news_added": null
     }
   },
-  "last_snapshot_at": "2026-12-15T17:28:46.209323+00:00",
+  "last_snapshot_at": "2026-12-16T08:07:35.199292+00:00",
   "recapped_events": [
     1,
     2,
@@ -5485,7 +5485,61 @@
     14,
     15
   ],
-  "pending": [],
+  "pending": [
+    {
+      "key": "form_cold:5:94a9efeb8e36",
+      "story": {
+        "type": "form_cold",
+        "key": "form_cold:5:94a9efeb8e36",
+        "players": [
+          {
+            "name": "Tarkowski",
+            "team": "EVE",
+            "form": -0.2,
+            "total_points": 55,
+            "price_millions": 6.1,
+            "selected": 11.1
+          },
+          {
+            "name": "Jo\u00e3o Pedro",
+            "team": "CHE",
+            "form": 0.0,
+            "total_points": 47,
+            "price_millions": 7.5,
+            "selected": 22.5
+          },
+          {
+            "name": "Cherki",
+            "team": "MCI",
+            "form": 0.6,
+            "total_points": 57,
+            "price_millions": 7.5,
+            "selected": 19.2
+          },
+          {
+            "name": "Konsa",
+            "team": "ARS",
+            "form": 1.0,
+            "total_points": 62,
+            "price_millions": 4.6,
+            "selected": 18.7
+          },
+          {
+            "name": "Calafiori",
+            "team": "ARS",
+            "form": 1.6,
+            "total_points": 65,
+            "price_millions": 5.6,
+            "selected": 40.4
+          }
+        ]
+      },
+      "image_path": "assets/generated/form_cold_5_94a9efeb8e36.png",
+      "caption": "\ud83e\udd76 STRUGGLING: popular picks who've stopped returning.\n\n1. Tarkowski (EVE) - -0.2 pts/game, \u00a36.1m, owned by 11%\n2. Jo\u00e3o Pedro (CHE) - 0.0 pts/game, \u00a37.5m, owned by 22%\n3. Cherki (MCI) - 0.6 pts/game, \u00a37.5m, owned by 19%\n4. Konsa (ARS) - 1.0 pts/game, \u00a34.6m, owned by 19%\n5. Calafiori (ARS) - 1.6 pts/game, \u00a35.6m, owned by 40%\n\nDo you trust any of them to bounce back? #FPL #FantasyPremierLeague #FPLTwitter #FPLCommunity\n\nTurn on notifications to catch these as they land.",
+      "created_at": "2026-12-16T08:07:35.247215+00:00",
+      "auto": true
+    }
+  ],
   "handled_keys": [
     "status:269:2026-09-14T11:30:07.403957Z",
     "recap:3",
@@ -7150,17 +7204,17 @@
     }
   ],
   "form_spotlight": {
-    "last_at": "2026-12-12T09:49:56.897614+00:00",
-    "next": "cold",
-    "day": "2026-12-12",
+    "last_at": "2026-12-16T08:07:35.198792+00:00",
+    "next": "hot",
+    "day": "2026-12-16",
     "count": 1,
     "last_picks": {
       "cold": [
         "Tarkowski",
         "Jo\u00e3o Pedro",
         "Cherki",
-        "Calafiori",
-        "Konsa"
+        "Konsa",
+        "Calafiori"
       ],
       "hot": [
         "Wirtz",
