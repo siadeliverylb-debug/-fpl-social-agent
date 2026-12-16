@@ -5467,7 +5467,7 @@
       "news_added": null
     }
   },
-  "last_snapshot_at": "2026-12-16T08:07:35.199292+00:00",
+  "last_snapshot_at": "2026-12-16T19:00:57.469470+00:00",
   "recapped_events": [
     1,
     2,
@@ -5485,7 +5485,61 @@
     14,
     15
   ],
-  "pending": [],
+  "pending": [
+    {
+      "key": "form_hot:5:ed556f079321",
+      "story": {
+        "type": "form_hot",
+        "key": "form_hot:5:ed556f079321",
+        "players": [
+          {
+            "name": "Wirtz",
+            "team": "LIV",
+            "form": 7.2,
+            "total_points": 82,
+            "price_millions": 8.1,
+            "selected": 36.5
+          },
+          {
+            "name": "Barnes",
+            "team": "NEW",
+            "form": 7.2,
+            "total_points": 80,
+            "price_millions": 6.5,
+            "selected": 24.1
+          },
+          {
+            "name": "Tzolakis",
+            "team": "HUL",
+            "form": 7.0,
+            "total_points": 84,
+            "price_millions": 4.7,
+            "selected": 14.4
+          },
+          {
+            "name": "Hill",
+            "team": "BOU",
+            "form": 7.0,
+            "total_points": 77,
+            "price_millions": 5.9,
+            "selected": 11.3
+          },
+          {
+            "name": "McBurnie",
+            "team": "HUL",
+            "form": 7.0,
+            "total_points": 73,
+            "price_millions": 5.6,
+            "selected": 3.4
+          }
+        ]
+      },
+      "image_path": "assets/generated/form_hot_5_ed556f079321.png",
+      "caption": "\ud83d\udd25 IN FORM: the players averaging the most points per game lately.\n\n1. Wirtz (LIV) - 7.2 pts/game, \u00a38.1m\n2. Barnes (NEW) - 7.2 pts/game, \u00a36.5m\n3. Tzolakis (HUL) - 7.0 pts/game, \u00a34.7m\n4. Hill (BOU) - 7.0 pts/game, \u00a35.9m\n5. McBurnie (HUL) - 7.0 pts/game, \u00a35.6m\n\nAny of them in your squad yet? #FPL #FPLTips #FPLFamily #PremierLeague\n\nMore like this on the feed -- give us a follow.",
+      "created_at": "2026-12-16T19:00:57.543829+00:00",
+      "auto": true
+    }
+  ],
   "handled_keys": [
     "status:269:2026-09-14T11:30:07.403957Z",
     "recap:3",
@@ -7151,10 +7205,10 @@
     }
   ],
   "form_spotlight": {
-    "last_at": "2026-12-16T08:07:35.198792+00:00",
-    "next": "hot",
+    "last_at": "2026-12-16T19:00:57.468616+00:00",
+    "next": "cold",
     "day": "2026-12-16",
-    "count": 1,
+    "count": 2,
     "last_picks": {
       "cold": [
         "Tarkowski",
@@ -7166,9 +7220,9 @@
       "hot": [
         "Wirtz",
         "Barnes",
-        "Calvert-Lewin",
-        "McBurnie",
-        "Rudoni"
+        "Tzolakis",
+        "Hill",
+        "McBurnie"
       ]
     }
   }
