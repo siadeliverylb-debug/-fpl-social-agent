@@ -5485,61 +5485,7 @@
     14,
     15
   ],
-  "pending": [
-    {
-      "key": "form_cold:5:94a9efeb8e36",
-      "story": {
-        "type": "form_cold",
-        "key": "form_cold:5:94a9efeb8e36",
-        "players": [
-          {
-            "name": "Tarkowski",
-            "team": "EVE",
-            "form": -0.2,
-            "total_points": 55,
-            "price_millions": 6.1,
-            "selected": 11.1
-          },
-          {
-            "name": "Jo\u00e3o Pedro",
-            "team": "CHE",
-            "form": 0.0,
-            "total_points": 47,
-            "price_millions": 7.5,
-            "selected": 22.5
-          },
-          {
-            "name": "Cherki",
-            "team": "MCI",
-            "form": 0.6,
-            "total_points": 57,
-            "price_millions": 7.5,
-            "selected": 19.2
-          },
-          {
-            "name": "Konsa",
-            "team": "ARS",
-            "form": 1.0,
-            "total_points": 62,
-            "price_millions": 4.6,
-            "selected": 18.7
-          },
-          {
-            "name": "Calafiori",
-            "team": "ARS",
-            "form": 1.6,
-            "total_points": 65,
-            "price_millions": 5.6,
-            "selected": 40.4
-          }
-        ]
-      },
-      "image_path": "assets/generated/form_cold_5_94a9efeb8e36.png",
-      "caption": "\ud83e\udd76 STRUGGLING: popular picks who've stopped returning.\n\n1. Tarkowski (EVE) - -0.2 pts/game, \u00a36.1m, owned by 11%\n2. Jo\u00e3o Pedro (CHE) - 0.0 pts/game, \u00a37.5m, owned by 22%\n3. Cherki (MCI) - 0.6 pts/game, \u00a37.5m, owned by 19%\n4. Konsa (ARS) - 1.0 pts/game, \u00a34.6m, owned by 19%\n5. Calafiori (ARS) - 1.6 pts/game, \u00a35.6m, owned by 40%\n\nDo you trust any of them to bounce back? #FPL #FantasyPremierLeague #FPLTwitter #FPLCommunity\n\nTurn on notifications to catch these as they land.",
-      "created_at": "2026-12-16T08:07:35.247215+00:00",
-      "auto": true
-    }
-  ],
+  "pending": [],
   "handled_keys": [
     "status:269:2026-09-14T11:30:07.403957Z",
     "recap:3",
@@ -5853,7 +5799,8 @@
     "injury_batch:2:d8537d5dd51b",
     "injury_batch:4:5c5df964f99c",
     "injury_batch:1:4a0e88cf529f",
-    "recap:15"
+    "recap:15",
+    "form_cold:5:94a9efeb8e36"
   ],
   "post_log": [
     {
