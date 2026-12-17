@@ -117,7 +117,7 @@
     "15": {
       "web_name": "\u00d8degaard",
       "team": "ARS",
-      "now_cost": 66,
+      "now_cost": 67,
       "status": "a",
       "news": "",
       "news_added": null
@@ -1950,8 +1950,8 @@
       "web_name": "Mingueza",
       "team": "CRY",
       "now_cost": 42,
-      "status": "d",
-      "news": "Unspecified injury - 75% chance of playing",
+      "status": "a",
+      "news": "",
       "news_added": "2026-12-13T21:00:06.471328Z"
     },
     "208": {
@@ -2349,7 +2349,7 @@
     "649": {
       "web_name": "Maitland-Niles",
       "team": "EVE",
-      "now_cost": 44,
+      "now_cost": 43,
       "status": "a",
       "news": "",
       "news_added": null
@@ -3093,7 +3093,7 @@
     "315": {
       "web_name": "Fatawu",
       "team": "IPS",
-      "now_cost": 54,
+      "now_cost": 53,
       "status": "a",
       "news": "",
       "news_added": "2026-09-19T15:30:10.126897Z"
@@ -3117,7 +3117,7 @@
     "318": {
       "web_name": "Philogene",
       "team": "IPS",
-      "now_cost": 54,
+      "now_cost": 53,
       "status": "a",
       "news": "",
       "news_added": "2026-08-25T11:30:07.532993Z"
@@ -5467,7 +5467,7 @@
       "news_added": null
     }
   },
-  "last_snapshot_at": "2026-12-16T19:00:57.469470+00:00",
+  "last_snapshot_at": "2026-12-17T00:58:26.811652+00:00",
   "recapped_events": [
     1,
     2,
