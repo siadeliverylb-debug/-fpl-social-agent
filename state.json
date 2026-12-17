@@ -5358,16 +5358,16 @@
       "web_name": "Rigg",
       "team": "SUN",
       "now_cost": 47,
-      "status": "a",
-      "news": "",
-      "news_added": null
+      "status": "d",
+      "news": "Unspecified injury - 75% chance of playing",
+      "news_added": "2026-12-17T06:00:06.941588Z"
     },
     "549": {
       "web_name": "Talbi",
       "team": "SUN",
       "now_cost": 52,
-      "status": "d",
-      "news": "Hamstring injury - 75% chance of playing",
+      "status": "i",
+      "news": "Hamstring injury - Expected back 16 Jan",
       "news_added": "2026-12-13T15:00:06.260755Z"
     },
     "550": {
@@ -5399,7 +5399,7 @@
       "team": "SUN",
       "now_cost": 53,
       "status": "d",
-      "news": "Hamstring injury - 75% chance of playing",
+      "news": "Hamstring injury - 50% chance of playing",
       "news_added": "2026-12-13T16:30:05.980255Z"
     },
     "612": {
@@ -5467,7 +5467,7 @@
       "news_added": null
     }
   },
-  "last_snapshot_at": "2026-12-17T00:58:26.811652+00:00",
+  "last_snapshot_at": "2026-12-17T06:52:21.497733+00:00",
   "recapped_events": [
     1,
     2,
@@ -5485,7 +5485,29 @@
     14,
     15
   ],
-  "pending": [],
+  "pending": [
+    {
+      "key": "injury_batch:1:916f5b10fee9",
+      "story": {
+        "type": "injury_batch",
+        "key": "injury_batch:1:916f5b10fee9",
+        "injuries": [
+          {
+            "pid": "548",
+            "player": "Rigg",
+            "team": "SUN",
+            "status": "doubtful",
+            "news": "Unspecified injury - 75% chance of playing",
+            "category": "injury"
+          }
+        ]
+      },
+      "image_path": "assets/generated/injury_batch_1_916f5b10fee9.png",
+      "caption": "\ud83d\udea8 INJURY UPDATES (1):\n\n\ud83d\udea8 Rigg (SUN) - doubtful: \"Unspecified injury - 75% chance of playing\"\n\nDoes this wreck your GW plan? #FPL #FPLFamily #FPLTips #PremierLeague\n\nFollow @fantasycoachai so you don't miss the next update.",
+      "created_at": "2026-12-17T06:52:21.554409+00:00",
+      "auto": true
+    }
+  ],
   "handled_keys": [
     "status:269:2026-09-14T11:30:07.403957Z",
     "recap:3",
