@@ -5485,19 +5485,7 @@
     14,
     15
   ],
-  "pending": [
-    {
-      "key": "promo:rate_my_team:2026-12-18",
-      "story": {
-        "type": "promo",
-        "key": "promo:rate_my_team:2026-12-18"
-      },
-      "image_path": "assets/generated/promo_rate_my_team_2026-12-18.png",
-      "caption": "\u2b50 Rate your FPL team in 10 seconds \u2014 free!\n\n1\ufe0f\u20e3 Screenshot your team in the FPL app (Pick Team or Points)\n2\ufe0f\u20e3 Upload it at fantasycoach.org/rate-my-team\n3\ufe0f\u20e3 SIA scores it /10 and picks your best transfer & captain\n\n\ud83c\uddf1\ud83c\udde7 In Lebanon? Skip the screenshot \u2014 just type your team name.\n\n\u0635\u0648\u0651\u0631 \u0641\u0631\u064a\u0642\u0643 \u0648\u0627\u0639\u0631\u0641 \u062a\u0642\u064a\u064a\u0645\u0647 \u0645\u0646 10 \u0645\u062c\u0627\u0646\u0627\u064b \ud83d\udc47\n\ud83d\udd17 Link in bio\n\n#FPL #FantasyPremierLeague #FPLCommunity #FPLLebanon #PremierLeague #FantasyFootball",
-      "created_at": "2026-12-18T00:41:53.166673+00:00",
-      "auto": true
-    }
-  ],
+  "pending": [],
   "handled_keys": [
     "status:269:2026-09-14T11:30:07.403957Z",
     "recap:3",
@@ -5818,7 +5806,8 @@
     "injury_batch:3:929abc5d1215",
     "injury_batch:1:267b976f6f33",
     "sia_captains:16",
-    "sia_differentials:16"
+    "sia_differentials:16",
+    "promo:rate_my_team:2026-12-18"
   ],
   "post_log": [
     {
