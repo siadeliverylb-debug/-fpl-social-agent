@@ -294,8 +294,8 @@
       "web_name": "Lindel\u00f6f",
       "team": "AVL",
       "now_cost": 45,
-      "status": "d",
-      "news": "Hamstring injury - 75% chance of playing",
+      "status": "i",
+      "news": "Hamstring injury - Expected back 2 Jan",
       "news_added": "2026-12-13T18:00:05.153898Z"
     },
     "38": {
@@ -494,8 +494,8 @@
       "web_name": "Goretzka",
       "team": "AVL",
       "now_cost": 59,
-      "status": "d",
-      "news": "Unspecified injury - 75% chance of playing",
+      "status": "i",
+      "news": "Unspecified injury - Expected back 16 Jan",
       "news_added": "2026-12-13T17:00:05.801147Z"
     },
     "630": {
@@ -783,7 +783,7 @@
       "team": "BRE",
       "now_cost": 54,
       "status": "i",
-      "news": "Knee injury - Expected back 19 Dec",
+      "news": "Knee injury - Expected back 26 Dec",
       "news_added": "2026-11-16T19:00:05.204970Z"
     },
     "85": {
@@ -806,8 +806,8 @@
       "web_name": "Ajer",
       "team": "BRE",
       "now_cost": 47,
-      "status": "d",
-      "news": "Illness - 75% chance of playing",
+      "status": "a",
+      "news": "",
       "news_added": "2026-12-12T14:30:05.953302Z"
     },
     "88": {
@@ -910,8 +910,8 @@
       "web_name": "Yarmoliuk",
       "team": "BRE",
       "now_cost": 46,
-      "status": "d",
-      "news": "Concussion - 75% chance of playing",
+      "status": "a",
+      "news": "",
       "news_added": "2026-12-12T17:30:05.296008Z"
     },
     "103": {
@@ -942,8 +942,8 @@
       "web_name": "Furo",
       "team": "BRE",
       "now_cost": 44,
-      "status": "d",
-      "news": "Foot injury - 25% chance of playing",
+      "status": "i",
+      "news": "Foot injury - Expected back 26 Dec",
       "news_added": "2026-09-14T14:00:09.985723Z"
     },
     "108": {
@@ -1214,9 +1214,9 @@
       "web_name": "Struijk",
       "team": "BHA",
       "now_cost": 49,
-      "status": "a",
-      "news": "",
-      "news_added": "2026-10-16T17:30:09.428175Z"
+      "status": "d",
+      "news": "Unspecified injury - 75% chance of playing",
+      "news_added": "2026-12-18T16:30:06.447312Z"
     },
     "504": {
       "web_name": "Vuskovic",
@@ -1927,7 +1927,7 @@
       "team": "CRY",
       "now_cost": 42,
       "status": "d",
-      "news": "Knee injury - 75% chance of playing",
+      "news": "Knee injury - 25% chance of playing",
       "news_added": "2026-12-03T17:00:06.221627Z"
     },
     "205": {
@@ -1959,7 +1959,7 @@
       "team": "CRY",
       "now_cost": 61,
       "status": "i",
-      "news": "Groin injury - Expected back 13 Dec",
+      "news": "Groin injury - Unknown return date",
       "news_added": "2026-10-27T10:30:09.385934Z"
     },
     "210": {
@@ -2030,9 +2030,9 @@
       "web_name": "Doucour\u00e9",
       "team": "CRY",
       "now_cost": 47,
-      "status": "a",
-      "news": "",
-      "news_added": null
+      "status": "d",
+      "news": "Unspecified injury - 75% chance of playing",
+      "news_added": "2026-12-18T16:00:07.962804Z"
     },
     "219": {
       "web_name": "J.Rak-Sakyi",
@@ -2134,9 +2134,9 @@
       "web_name": "Ahanor",
       "team": "CRY",
       "now_cost": 45,
-      "status": "a",
-      "news": "",
-      "news_added": null
+      "status": "i",
+      "news": "Hamstring injury - Expected back 6 Jan",
+      "news_added": "2026-12-18T15:00:06.993291Z"
     },
     "643": {
       "web_name": "Chilwell",
@@ -2150,9 +2150,9 @@
       "web_name": "Timber",
       "team": "CRY",
       "now_cost": 49,
-      "status": "a",
-      "news": "",
-      "news_added": "2026-10-21T22:00:10.028638Z"
+      "status": "i",
+      "news": "Ankle injury - Expected back 2 Jan",
+      "news_added": "2026-12-18T15:00:07.016936Z"
     },
     "647": {
       "web_name": "Osorio",
@@ -3543,7 +3543,7 @@
       "team": "LIV",
       "now_cost": 65,
       "status": "d",
-      "news": "Knee injury - 50% chance of playing",
+      "news": "Knee injury - 25% chance of playing",
       "news_added": "2026-12-10T07:00:06.082425Z"
     },
     "357": {
@@ -4814,16 +4814,16 @@
       "web_name": "Wood",
       "team": "NFO",
       "now_cost": 56,
-      "status": "a",
-      "news": "",
-      "news_added": null
+      "status": "i",
+      "news": "Hamstring injury - Expected back 5 Jan",
+      "news_added": "2026-12-18T15:00:06.781277Z"
     },
     "491": {
       "web_name": "Igor Jesus",
       "team": "NFO",
       "now_cost": 56,
-      "status": "d",
-      "news": "Illness - 75% chance of playing",
+      "status": "a",
+      "news": "",
       "news_added": "2026-12-11T15:00:06.525441Z"
     },
     "493": {
@@ -4870,16 +4870,16 @@
       "web_name": "Van Hecke",
       "team": "TOT",
       "now_cost": 53,
-      "status": "d",
-      "news": "Illness - 75% chance of playing",
+      "status": "a",
+      "news": "",
       "news_added": "2026-12-14T20:30:05.420710Z"
     },
     "147": {
       "web_name": "Tosin",
       "team": "TOT",
       "now_cost": 43,
-      "status": "d",
-      "news": "Calf injury - 75% chance of playing",
+      "status": "i",
+      "news": "Calf injury - Unknown return date",
       "news_added": "2026-12-14T21:30:06.083509Z"
     },
     "401": {
@@ -4902,8 +4902,8 @@
       "web_name": "Tonali",
       "team": "TOT",
       "now_cost": 52,
-      "status": "d",
-      "news": "Unspecified injury - 75% chance of playing",
+      "status": "a",
+      "news": "",
       "news_added": "2026-12-14T20:30:05.733564Z"
     },
     "494": {
@@ -5182,9 +5182,9 @@
       "web_name": "Williams-Barnett",
       "team": "TOT",
       "now_cost": 44,
-      "status": "a",
-      "news": "",
-      "news_added": null
+      "status": "i",
+      "news": "Fatigue - Expected back 26 Dec",
+      "news_added": "2026-12-18T15:00:06.952470Z"
     },
     "671": {
       "web_name": "Gunter",
@@ -5467,7 +5467,7 @@
       "news_added": null
     }
   },
-  "last_snapshot_at": "2026-12-18T14:13:49.784220+00:00",
+  "last_snapshot_at": "2026-12-18T19:06:31.460416+00:00",
   "recapped_events": [
     1,
     2,
@@ -5505,6 +5505,67 @@
       "image_path": "assets/generated/injury_batch_1_b4ef7df17d3d.png",
       "caption": "\ud83d\udea8 INJURY UPDATES (1):\n\n\ud83d\udea8 Hackney (EVE) - doubtful: \"Knock - 75% chance of playing\"\n\nTime for a transfer, or riding it out? #FPL #FantasyPremierLeague #FPLTwitter #FPLCommunity\n\nRate your FPL team out of 10, free: fantasycoach.org/rate-my-team",
       "created_at": "2026-12-18T14:13:49.836179+00:00",
+      "auto": true
+    },
+    {
+      "key": "injury_batch:6:5afdb9dbfaf8",
+      "story": {
+        "type": "injury_batch",
+        "key": "injury_batch:6:5afdb9dbfaf8",
+        "injuries": [
+          {
+            "pid": "633",
+            "player": "Ahanor",
+            "team": "CRY",
+            "status": "injured",
+            "news": "Hamstring injury - Expected back 6 Jan",
+            "category": "injury"
+          },
+          {
+            "pid": "218",
+            "player": "Doucour\u00e9",
+            "team": "CRY",
+            "status": "doubtful",
+            "news": "Unspecified injury - 75% chance of playing",
+            "category": "injury"
+          },
+          {
+            "pid": "328",
+            "player": "Struijk",
+            "team": "BHA",
+            "status": "doubtful",
+            "news": "Unspecified injury - 75% chance of playing",
+            "category": "injury"
+          },
+          {
+            "pid": "644",
+            "player": "Timber",
+            "team": "CRY",
+            "status": "injured",
+            "news": "Ankle injury - Expected back 2 Jan",
+            "category": "injury"
+          },
+          {
+            "pid": "601",
+            "player": "Williams-Barnett",
+            "team": "TOT",
+            "status": "injured",
+            "news": "Fatigue - Expected back 26 Dec",
+            "category": "injury"
+          },
+          {
+            "pid": "490",
+            "player": "Wood",
+            "team": "NFO",
+            "status": "injured",
+            "news": "Hamstring injury - Expected back 5 Jan",
+            "category": "injury"
+          }
+        ]
+      },
+      "image_path": "assets/generated/injury_batch_6_5afdb9dbfaf8.png",
+      "caption": "\ud83d\udea8 INJURY UPDATES (6):\n\n\ud83d\udea8 Ahanor (CRY) - injured: \"Hamstring injury - Expected back 6 Jan\"\n\ud83d\udea8 Doucour\u00e9 (CRY) - doubtful: \"Unspecified injury - 75% chance of playing\"\n\ud83d\udea8 Struijk (BHA) - doubtful: \"Unspecified injury - 75% chance of playing\"\n\ud83d\udea8 Timber (CRY) - injured: \"Ankle injury - Expected back 2 Jan\"\n\ud83d\udea8 Williams-Barnett (TOT) - injured: \"Fatigue - Expected back 26 Dec\"\n\ud83d\udea8 Wood (NFO) - injured: \"Hamstring injury - Expected back 5 Jan\"\n\nBench him or bank on a late fitness call? #FPL #FantasyFootball #FantasyPremierLeague #FPLCommunity\n\nMore like this on the feed -- give us a follow.",
+      "created_at": "2026-12-18T19:06:31.504812+00:00",
       "auto": true
     }
   ],
