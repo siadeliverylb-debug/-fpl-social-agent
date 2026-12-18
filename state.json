@@ -5506,20 +5506,6 @@
       "caption": "\ud83d\udea8 INJURY UPDATES (1):\n\n\ud83d\udea8 Hackney (EVE) - doubtful: \"Knock - 75% chance of playing\"\n\nTime for a transfer, or riding it out? #FPL #FantasyPremierLeague #FPLTwitter #FPLCommunity\n\nRate your FPL team out of 10, free: fantasycoach.org/rate-my-team",
       "created_at": "2026-12-18T14:13:49.836179+00:00",
       "auto": true
-    },
-    {
-      "key": "deadline:16:24h",
-      "story": {
-        "type": "deadline_reminder",
-        "key": "deadline:16:24h",
-        "gw": 16,
-        "bucket": "24h",
-        "hours_until": 20.8
-      },
-      "image_path": "assets/generated/deadline_16_24h.png",
-      "caption": "\u23f0 GW16 deadline in 24h! Final call on your captain -- who's it going to be?\n\n#FPL #PremierLeague #FPLTwitter #FPLTips\n\nFollow @fantasycoachai so you don't miss the next update.",
-      "created_at": "2026-12-18T14:13:49.878479+00:00",
-      "auto": true
     }
   ],
   "handled_keys": [
@@ -5843,7 +5829,8 @@
     "injury_batch:1:267b976f6f33",
     "sia_captains:16",
     "sia_differentials:16",
-    "promo:rate_my_team:2026-12-18"
+    "promo:rate_my_team:2026-12-18",
+    "deadline:16:24h"
   ],
   "post_log": [
     {
