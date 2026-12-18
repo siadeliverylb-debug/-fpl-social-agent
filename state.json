@@ -1957,7 +1957,7 @@
     "208": {
       "web_name": "Sarr",
       "team": "CRY",
-      "now_cost": 62,
+      "now_cost": 61,
       "status": "i",
       "news": "Groin injury - Expected back 13 Dec",
       "news_added": "2026-10-27T10:30:09.385934Z"
@@ -3013,7 +3013,7 @@
     "305": {
       "web_name": "Davis",
       "team": "IPS",
-      "now_cost": 40,
+      "now_cost": 39,
       "status": "a",
       "news": "",
       "news_added": "2026-11-21T17:00:05.582448Z"
@@ -5467,7 +5467,7 @@
       "news_added": null
     }
   },
-  "last_snapshot_at": "2026-12-17T22:36:47.738039+00:00",
+  "last_snapshot_at": "2026-12-18T01:51:13.332398+00:00",
   "recapped_events": [
     1,
     2,
@@ -5553,6 +5553,133 @@
       "image_path": "assets/generated/injury_batch_1_267b976f6f33.png",
       "caption": "\ud83d\udea8 INJURY UPDATES (1):\n\n\ud83d\udea8 Giles (HUL) - injured: \"Calf injury - Expected back 26 Dec\"\n\nBench him or bank on a late fitness call? #FPL #FantasyFootball #FPLCommunity #FPLFamily\n\nTurn on notifications to catch these as they land.",
       "created_at": "2026-12-17T22:36:47.805130+00:00",
+      "auto": true
+    },
+    {
+      "key": "sia_captains:16",
+      "story": {
+        "type": "sia_captains",
+        "key": "sia_captains:16",
+        "gw": 16,
+        "intro": "Haaland is the safest captain for Gameweek 16, with the top projection of the week at home to Hull. If you want something different, Brighton, Bournemouth and Arsenal all have easy home games (difficulty 2), and some of their cheap midfielders offer good value.",
+        "picks": [
+          {
+            "element": 411,
+            "web_name": "Haaland",
+            "team_short": "MCI",
+            "position": "FWD",
+            "price_m": 15.8,
+            "opponent": "vs Hull City (H)",
+            "reason": "He has 13 goals and 19 bonus points so far, and his 6.8 expected points (an estimate) is the highest of any player this week. Hull are rated difficulty 3, but their top scorer McBurnie is out injured."
+          },
+          {
+            "element": 124,
+            "web_name": "Gro\u00df",
+            "team_short": "BHA",
+            "position": "MID",
+            "price_m": 6.3,
+            "opponent": "vs Ipswich Town (H)",
+            "reason": "He has 92 points from 5 goals and 6 assists, plus a home game rated difficulty 2. His 6.3 expected points is the best of any midfielder this week."
+          },
+          {
+            "element": 68,
+            "web_name": "Tavernier",
+            "team_short": "BOU",
+            "position": "MID",
+            "price_m": 6.9,
+            "opponent": "vs Coventry City (H)",
+            "reason": "He has 6 goals and 17 bonus points, and Bournemouth host Coventry in a game rated difficulty 2. His estimated 5.9 expected points puts him third among attacking captain options."
+          },
+          {
+            "element": 15,
+            "web_name": "\u00d8degaard",
+            "team_short": "ARS",
+            "position": "MID",
+            "price_m": 6.7,
+            "opponent": "vs Man Utd (H)",
+            "reason": "He has 5 goals, and his expected goals (3.71) and expected assists (3.65) add up to 7.36. Arsenal have a home game rated difficulty 2, and he's an estimated 5.6 points. Only 17% of managers own him, which makes him a good pick if you want to gain ground on others."
+          },
+          {
+            "element": 366,
+            "web_name": "Wirtz",
+            "team_short": "LIV",
+            "position": "MID",
+            "price_m": 8.1,
+            "opponent": "vs Spurs (H)",
+            "reason": "His form of 7.2 is the best in the game, and his 7 assists make him one of the top creators. A harder game against Spurs (difficulty 3) keeps his projection at an estimated 5.4 points, so he ranks fifth."
+          }
+        ],
+        "url": "https://fantasycoach.org/captain-picks"
+      },
+      "image_path": "assets/generated/sia_captains_16.png",
+      "caption": "\ud83e\udde0 SIA's GW16 captain picks, backed by the stats:\n\n1. Haaland (MCI, vs Hull City (H)) - He has 13 goals and 19 bonus points so far, and his 6.8 expected points (an estimate) is the highest of any player this week. Hull are rated difficulty 3, but their top scorer McBurnie is out injured.\n\n2. Gro\u00df (BHA, vs Ipswich Town (H)) - He has 92 points from 5 goals and 6 assists, plus a home game rated difficulty 2. His 6.3 expected points is the best of any midfielder this week.\n\n3. Tavernier (BOU, vs Coventry City (H)) - He has 6 goals and 17 bonus points, and Bournemouth host Coventry in a game rated difficulty 2. His estimated 5.9 expected points puts him third among attacking captain options.\n\n4. \u00d8degaard (ARS, vs Man Utd (H)) - He has 5 goals, and his expected goals (3.71) and expected assists (3.65) add up to 7.36. Arsenal have a home game rated difficulty 2, and he's an estimated 5.6 points. Only 17% of managers own him, which makes him a good pick if you want to gain ground on others.\n\n5. Wirtz (LIV, vs Spurs (H)) - His form of 7.2 is the best in the game, and his 7 assists make him one of the top creators. A harder game against Spurs (difficulty 3) keeps his projection at an estimated 5.4 points, so he ranks fifth.\n\nFree AI advice for your own squad: https://fantasycoach.org/captain-picks\n\nWho's getting your armband? #FPL #FantasyPremierLeague #FPLCommunity #FPLTwitter #GW16\n\nFollowing along? Hit follow so you don't miss what's next.",
+      "created_at": "2026-12-18T01:51:13.413677+00:00",
+      "auto": true
+    },
+    {
+      "key": "sia_differentials:16",
+      "story": {
+        "type": "sia_differentials",
+        "key": "sia_differentials:16",
+        "gw": 16,
+        "intro": "Gameweek 16 differentials centre on good home fixtures: Bournemouth host Coventry and Brighton host Ipswich, both rated FDR 2. All five picks below are owned by under 10% of managers and project at least 4.4 points (estimates).",
+        "picks": [
+          {
+            "element": 566,
+            "web_name": "Silva",
+            "team_short": "BOU",
+            "position": "DEF",
+            "price_m": 5.2,
+            "ownership_percent": 6.6,
+            "opponent": "vs Coventry (H)",
+            "reason": "He's the top-projected defender under 10% ownership at 5.3 xPts (estimate) against an FDR-2 Coventry side, and his 1.88 xG gives him a real goal threat on top of the clean-sheet chance. He's played every minute (1350) and is in 4.8 form."
+          },
+          {
+            "element": 127,
+            "web_name": "Gomez",
+            "team_short": "BHA",
+            "position": "MID",
+            "price_m": 5.0,
+            "ownership_percent": 4.4,
+            "opponent": "vs Ipswich (H)",
+            "reason": "At \u00a35.0m he has 2 goals, 5 assists and a 107.8 ICT index, and he projects 4.9 xPts (estimate) against Ipswich, an FDR-2 fixture. It's a cheap way into Brighton's attack without paying for Gro\u00df, who's owned by 48.8%."
+          },
+          {
+            "element": 86,
+            "web_name": "Lewis-Potter",
+            "team_short": "BRE",
+            "position": "MID",
+            "price_m": 5.6,
+            "ownership_percent": 3.4,
+            "opponent": "vs Newcastle (H)",
+            "reason": "His 6.4 form is the best of these picks, he has 5 goals already, and he projects 4.7 xPts (estimate) at home. Hardly anyone owns him (3.4%), so a return gains you ground on almost everyone."
+          },
+          {
+            "element": 236,
+            "web_name": "Dewsbury-Hall",
+            "team_short": "EVE",
+            "position": "MID",
+            "price_m": 6.7,
+            "ownership_percent": 7.0,
+            "opponent": "vs Nott'm Forest (A)",
+            "reason": "He's nailed on with 1321 minutes, has 4 goals and 2 assists, and has picked up 13 bonus points, which shows he's often among Everton's top performers. He projects 4.7 xPts (estimate) away at Forest."
+          },
+          {
+            "element": 362,
+            "web_name": "Jacquet",
+            "team_short": "LIV",
+            "position": "DEF",
+            "price_m": 5.2,
+            "ownership_percent": 8.0,
+            "opponent": "vs Tottenham (H)",
+            "reason": "He's a regular starter (1312 minutes, 100% chance of playing) in 4.6 form, and he projects 4.4 xPts (estimate) at home to Spurs. It's a cheap route into Liverpool's defence that few managers have."
+          }
+        ],
+        "url": "https://fantasycoach.org/differentials"
+      },
+      "image_path": "assets/generated/sia_differentials_16.png",
+      "caption": "\ud83d\udc8e SIA's GW16 differentials -- under 10% owned, strong numbers:\n\n1. Silva (BOU, vs Coventry (H), 6.6% owned) - He's the top-projected defender under 10% ownership at 5.3 xPts (estimate) against an FDR-2 Coventry side, and his 1.88 xG gives him a real goal threat on top of the clean-sheet chance. He's played every minute (1350) and is in 4.8 form.\n\n2. Gomez (BHA, vs Ipswich (H), 4.4% owned) - At \u00a35.0m he has 2 goals, 5 assists and a 107.8 ICT index, and he projects 4.9 xPts (estimate) against Ipswich, an FDR-2 fixture. It's a cheap way into Brighton's attack without paying for Gro\u00df, who's owned by 48.8%.\n\n3. Lewis-Potter (BRE, vs Newcastle (H), 3.4% owned) - His 6.4 form is the best of these picks, he has 5 goals already, and he projects 4.7 xPts (estimate) at home. Hardly anyone owns him (3.4%), so a return gains you ground on almost everyone.\n\n4. Dewsbury-Hall (EVE, vs Nott'm Forest (A), 7.0% owned) - He's nailed on with 1321 minutes, has 4 goals and 2 assists, and has picked up 13 bonus points, which shows he's often among Everton's top performers. He projects 4.7 xPts (estimate) away at Forest.\n\n5. Jacquet (LIV, vs Tottenham (H), 8.0% owned) - He's a regular starter (1312 minutes, 100% chance of playing) in 4.6 form, and he projects 4.4 xPts (estimate) at home to Spurs. It's a cheap route into Liverpool's defence that few managers have.\n\nFree AI advice for your own squad: https://fantasycoach.org/differentials\n\nBrave enough to go against the crowd? #FPL #FPLTips #FantasyFootball #FPLCommunity #GW16\n\nTurn on notifications to catch these as they land.",
+      "created_at": "2026-12-18T01:51:13.477225+00:00",
       "auto": true
     }
   ],
