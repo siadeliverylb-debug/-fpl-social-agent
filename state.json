@@ -397,7 +397,7 @@
     "53": {
       "web_name": "Manzambi",
       "team": "AVL",
-      "now_cost": 63,
+      "now_cost": 62,
       "status": "a",
       "news": "",
       "news_added": "2026-11-12T13:00:05.872260Z"
@@ -709,7 +709,7 @@
     "79": {
       "web_name": "Evanilson",
       "team": "BOU",
-      "now_cost": 67,
+      "now_cost": 68,
       "status": "a",
       "news": "",
       "news_added": null
@@ -933,7 +933,7 @@
     "106": {
       "web_name": "Thiago",
       "team": "BRE",
-      "now_cost": 77,
+      "now_cost": 78,
       "status": "a",
       "news": "",
       "news_added": "2026-11-08T14:30:09.097484Z"
@@ -1101,7 +1101,7 @@
     "124": {
       "web_name": "Gro\u00df",
       "team": "BHA",
-      "now_cost": 63,
+      "now_cost": 64,
       "status": "a",
       "news": "",
       "news_added": null
@@ -1221,7 +1221,7 @@
     "504": {
       "web_name": "Vuskovic",
       "team": "BHA",
-      "now_cost": 55,
+      "now_cost": 56,
       "status": "a",
       "news": "",
       "news_added": "2026-11-29T15:30:06.190202Z"
@@ -2493,7 +2493,7 @@
     "268": {
       "web_name": "King",
       "team": "FUL",
-      "now_cost": 52,
+      "now_cost": 51,
       "status": "i",
       "news": "Ankle injury - Expected back 16 Jan",
       "news_added": "2026-12-06T17:00:06.555944Z"
@@ -3325,7 +3325,7 @@
     "336": {
       "web_name": "Okafor",
       "team": "LEE",
-      "now_cost": 57,
+      "now_cost": 56,
       "status": "i",
       "news": "Thigh injury - Expected back 1 Jan",
       "news_added": "2026-12-05T19:00:05.944794Z"
@@ -3541,7 +3541,7 @@
     "356": {
       "web_name": "Virgil",
       "team": "LIV",
-      "now_cost": 65,
+      "now_cost": 64,
       "status": "d",
       "news": "Knee injury - 25% chance of playing",
       "news_added": "2026-12-10T07:00:06.082425Z"
@@ -3893,7 +3893,7 @@
     "395": {
       "web_name": "Lewis",
       "team": "MCI",
-      "now_cost": 43,
+      "now_cost": 42,
       "status": "a",
       "news": "",
       "news_added": null
@@ -4133,7 +4133,7 @@
     "417": {
       "web_name": "Dalot",
       "team": "MUN",
-      "now_cost": 47,
+      "now_cost": 46,
       "status": "a",
       "news": "",
       "news_added": null
@@ -4869,7 +4869,7 @@
     "112": {
       "web_name": "Van Hecke",
       "team": "TOT",
-      "now_cost": 53,
+      "now_cost": 52,
       "status": "a",
       "news": "",
       "news_added": "2026-12-14T20:30:05.420710Z"
@@ -5467,7 +5467,7 @@
       "news_added": null
     }
   },
-  "last_snapshot_at": "2026-12-18T22:56:01.580626+00:00",
+  "last_snapshot_at": "2026-12-19T01:48:07.238811+00:00",
   "recapped_events": [
     1,
     2,
@@ -5545,6 +5545,107 @@
       "image_path": "assets/generated/injury_batch_6_5afdb9dbfaf8.png",
       "caption": "\ud83d\udea8 INJURY UPDATES (6):\n\n\ud83d\udea8 Ahanor (CRY) - injured: \"Hamstring injury - Expected back 6 Jan\"\n\ud83d\udea8 Doucour\u00e9 (CRY) - doubtful: \"Unspecified injury - 75% chance of playing\"\n\ud83d\udea8 Struijk (BHA) - doubtful: \"Unspecified injury - 75% chance of playing\"\n\ud83d\udea8 Timber (CRY) - injured: \"Ankle injury - Expected back 2 Jan\"\n\ud83d\udea8 Williams-Barnett (TOT) - injured: \"Fatigue - Expected back 26 Dec\"\n\ud83d\udea8 Wood (NFO) - injured: \"Hamstring injury - Expected back 5 Jan\"\n\nBench him or bank on a late fitness call? #FPL #FantasyFootball #FantasyPremierLeague #FPLCommunity\n\nMore like this on the feed -- give us a follow.",
       "created_at": "2026-12-18T19:06:31.504812+00:00",
+      "auto": true
+    },
+    {
+      "key": "price_batch:11:267e1c0579e3",
+      "story": {
+        "type": "price_changes",
+        "key": "price_batch:11:267e1c0579e3",
+        "changes": [
+          {
+            "pid": "356",
+            "player": "Virgil",
+            "team": "LIV",
+            "direction": "fall",
+            "delta_millions": 0.1,
+            "new_price_millions": 6.4
+          },
+          {
+            "pid": "53",
+            "player": "Manzambi",
+            "team": "AVL",
+            "direction": "fall",
+            "delta_millions": 0.1,
+            "new_price_millions": 6.2
+          },
+          {
+            "pid": "336",
+            "player": "Okafor",
+            "team": "LEE",
+            "direction": "fall",
+            "delta_millions": 0.1,
+            "new_price_millions": 5.6
+          },
+          {
+            "pid": "112",
+            "player": "Van Hecke",
+            "team": "TOT",
+            "direction": "fall",
+            "delta_millions": 0.1,
+            "new_price_millions": 5.2
+          },
+          {
+            "pid": "268",
+            "player": "King",
+            "team": "FUL",
+            "direction": "fall",
+            "delta_millions": 0.1,
+            "new_price_millions": 5.1
+          },
+          {
+            "pid": "417",
+            "player": "Dalot",
+            "team": "MUN",
+            "direction": "fall",
+            "delta_millions": 0.1,
+            "new_price_millions": 4.6
+          },
+          {
+            "pid": "395",
+            "player": "Lewis",
+            "team": "MCI",
+            "direction": "fall",
+            "delta_millions": 0.1,
+            "new_price_millions": 4.2
+          },
+          {
+            "pid": "106",
+            "player": "Thiago",
+            "team": "BRE",
+            "direction": "rise",
+            "delta_millions": 0.1,
+            "new_price_millions": 7.8
+          },
+          {
+            "pid": "79",
+            "player": "Evanilson",
+            "team": "BOU",
+            "direction": "rise",
+            "delta_millions": 0.1,
+            "new_price_millions": 6.8
+          },
+          {
+            "pid": "124",
+            "player": "Gro\u00df",
+            "team": "BHA",
+            "direction": "rise",
+            "delta_millions": 0.1,
+            "new_price_millions": 6.4
+          },
+          {
+            "pid": "504",
+            "player": "Vuskovic",
+            "team": "BHA",
+            "direction": "rise",
+            "delta_millions": 0.1,
+            "new_price_millions": 5.6
+          }
+        ]
+      },
+      "image_path": "assets/generated/price_batch_11_267e1c0579e3.png",
+      "caption": "\ud83d\udcca PRICE CHANGES: 7 falls, 4 rises.\n\n\ud83d\udd34 Virgil (LIV) -> \u00a36.4m\n\ud83d\udd34 Manzambi (AVL) -> \u00a36.2m\n\ud83d\udd34 Okafor (LEE) -> \u00a35.6m\n\ud83d\udd34 Van Hecke (TOT) -> \u00a35.2m\n\ud83d\udd34 King (FUL) -> \u00a35.1m\n\ud83d\udd34 Dalot (MUN) -> \u00a34.6m\n\ud83d\udd34 Lewis (MCI) -> \u00a34.2m\n\ud83d\udfe2 Thiago (BRE) -> \u00a37.8m\n\ud83d\udfe2 Evanilson (BOU) -> \u00a36.8m\n\ud83d\udfe2 Gro\u00df (BHA) -> \u00a36.4m\n\ud83d\udfe2 Vuskovic (BHA) -> \u00a35.6m\n\nWinners and losers in your squad? #FPL #FPLCommunity #PremierLeague #FPLTwitter\n\nTurn on notifications to catch these as they land.",
+      "created_at": "2026-12-19T01:48:07.293361+00:00",
       "auto": true
     }
   ],
