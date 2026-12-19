@@ -5485,109 +5485,7 @@
     14,
     15
   ],
-  "pending": [
-    {
-      "key": "price_batch:11:267e1c0579e3",
-      "story": {
-        "type": "price_changes",
-        "key": "price_batch:11:267e1c0579e3",
-        "changes": [
-          {
-            "pid": "356",
-            "player": "Virgil",
-            "team": "LIV",
-            "direction": "fall",
-            "delta_millions": 0.1,
-            "new_price_millions": 6.4
-          },
-          {
-            "pid": "53",
-            "player": "Manzambi",
-            "team": "AVL",
-            "direction": "fall",
-            "delta_millions": 0.1,
-            "new_price_millions": 6.2
-          },
-          {
-            "pid": "336",
-            "player": "Okafor",
-            "team": "LEE",
-            "direction": "fall",
-            "delta_millions": 0.1,
-            "new_price_millions": 5.6
-          },
-          {
-            "pid": "112",
-            "player": "Van Hecke",
-            "team": "TOT",
-            "direction": "fall",
-            "delta_millions": 0.1,
-            "new_price_millions": 5.2
-          },
-          {
-            "pid": "268",
-            "player": "King",
-            "team": "FUL",
-            "direction": "fall",
-            "delta_millions": 0.1,
-            "new_price_millions": 5.1
-          },
-          {
-            "pid": "417",
-            "player": "Dalot",
-            "team": "MUN",
-            "direction": "fall",
-            "delta_millions": 0.1,
-            "new_price_millions": 4.6
-          },
-          {
-            "pid": "395",
-            "player": "Lewis",
-            "team": "MCI",
-            "direction": "fall",
-            "delta_millions": 0.1,
-            "new_price_millions": 4.2
-          },
-          {
-            "pid": "106",
-            "player": "Thiago",
-            "team": "BRE",
-            "direction": "rise",
-            "delta_millions": 0.1,
-            "new_price_millions": 7.8
-          },
-          {
-            "pid": "79",
-            "player": "Evanilson",
-            "team": "BOU",
-            "direction": "rise",
-            "delta_millions": 0.1,
-            "new_price_millions": 6.8
-          },
-          {
-            "pid": "124",
-            "player": "Gro\u00df",
-            "team": "BHA",
-            "direction": "rise",
-            "delta_millions": 0.1,
-            "new_price_millions": 6.4
-          },
-          {
-            "pid": "504",
-            "player": "Vuskovic",
-            "team": "BHA",
-            "direction": "rise",
-            "delta_millions": 0.1,
-            "new_price_millions": 5.6
-          }
-        ]
-      },
-      "image_path": "assets/generated/price_batch_11_267e1c0579e3.png",
-      "caption": "\ud83d\udcca PRICE CHANGES: 7 falls, 4 rises.\n\n\ud83d\udd34 Virgil (LIV) -> \u00a36.4m\n\ud83d\udd34 Manzambi (AVL) -> \u00a36.2m\n\ud83d\udd34 Okafor (LEE) -> \u00a35.6m\n\ud83d\udd34 Van Hecke (TOT) -> \u00a35.2m\n\ud83d\udd34 King (FUL) -> \u00a35.1m\n\ud83d\udd34 Dalot (MUN) -> \u00a34.6m\n\ud83d\udd34 Lewis (MCI) -> \u00a34.2m\n\ud83d\udfe2 Thiago (BRE) -> \u00a37.8m\n\ud83d\udfe2 Evanilson (BOU) -> \u00a36.8m\n\ud83d\udfe2 Gro\u00df (BHA) -> \u00a36.4m\n\ud83d\udfe2 Vuskovic (BHA) -> \u00a35.6m\n\nWinners and losers in your squad? #FPL #FPLCommunity #PremierLeague #FPLTwitter\n\nTurn on notifications to catch these as they land.",
-      "created_at": "2026-12-19T01:48:07.293361+00:00",
-      "auto": true
-    }
-  ],
+  "pending": [],
   "handled_keys": [
     "status:269:2026-09-14T11:30:07.403957Z",
     "recap:3",
@@ -5912,7 +5810,8 @@
     "promo:rate_my_team:2026-12-18",
     "deadline:16:24h",
     "injury_batch:1:b4ef7df17d3d",
-    "injury_batch:6:5afdb9dbfaf8"
+    "injury_batch:6:5afdb9dbfaf8",
+    "price_batch:11:267e1c0579e3"
   ],
   "post_log": [
     {
