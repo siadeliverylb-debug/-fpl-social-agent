@@ -5487,59 +5487,6 @@
   ],
   "pending": [
     {
-      "key": "form_hot:5:908a5f6b25d4",
-      "story": {
-        "type": "form_hot",
-        "key": "form_hot:5:908a5f6b25d4",
-        "players": [
-          {
-            "name": "Barnes",
-            "team": "NEW",
-            "form": 7.3,
-            "total_points": 88,
-            "price_millions": 6.5,
-            "selected": 23.0
-          },
-          {
-            "name": "O.Dango",
-            "team": "BRE",
-            "form": 7.3,
-            "total_points": 70,
-            "price_millions": 6.3,
-            "selected": 2.9
-          },
-          {
-            "name": "Wirtz",
-            "team": "LIV",
-            "form": 6.0,
-            "total_points": 82,
-            "price_millions": 8.1,
-            "selected": 36.9
-          },
-          {
-            "name": "Tzolakis",
-            "team": "HUL",
-            "form": 5.8,
-            "total_points": 84,
-            "price_millions": 4.7,
-            "selected": 14.6
-          },
-          {
-            "name": "Hill",
-            "team": "BOU",
-            "form": 5.8,
-            "total_points": 77,
-            "price_millions": 5.9,
-            "selected": 13.0
-          }
-        ]
-      },
-      "image_path": "assets/generated/form_hot_5_908a5f6b25d4.png",
-      "caption": "\ud83d\udd25 IN FORM: the players averaging the most points per game lately.\n\n1. Barnes (NEW) - 7.3 pts/game, \u00a36.5m\n2. O.Dango (BRE) - 7.3 pts/game, \u00a36.3m\n3. Wirtz (LIV) - 6.0 pts/game, \u00a38.1m\n4. Tzolakis (HUL) - 5.8 pts/game, \u00a34.7m\n5. Hill (BOU) - 5.8 pts/game, \u00a35.9m\n\nTime to jump on one of them, or too late? #FPL #FPLTwitter #FPLCommunity #FPLFamily\n\nFollow for the next one.",
-      "created_at": "2026-12-19T13:26:16.085757+00:00",
-      "auto": true
-    },
-    {
       "key": "status:82:2026-12-19T13:30:06.583768Z",
       "story": {
         "type": "status_change",
@@ -5987,7 +5934,8 @@
     "deadline:16:24h",
     "injury_batch:1:b4ef7df17d3d",
     "injury_batch:6:5afdb9dbfaf8",
-    "price_batch:11:267e1c0579e3"
+    "price_batch:11:267e1c0579e3",
+    "form_hot:5:908a5f6b25d4"
   ],
   "post_log": [
     {
