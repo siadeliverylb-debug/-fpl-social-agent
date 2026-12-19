@@ -4550,9 +4550,9 @@
       "web_name": "Dedi\u0107",
       "team": "NEW",
       "now_cost": 43,
-      "status": "a",
-      "news": "",
-      "news_added": "2026-12-06T15:00:05.854343Z"
+      "status": "d",
+      "news": "Hamstring injury - 75% chance of playing",
+      "news_added": "2026-12-19T21:30:07.421023Z"
     },
     "609": {
       "web_name": "Shahar",
@@ -5467,7 +5467,7 @@
       "news_added": null
     }
   },
-  "last_snapshot_at": "2026-12-19T20:40:49.417951+00:00",
+  "last_snapshot_at": "2026-12-19T23:37:59.497696+00:00",
   "recapped_events": [
     1,
     2,
@@ -5623,6 +5623,27 @@
       "image_path": "assets/generated/status_579_2026-12-19T19_30_06.705410Z.png",
       "caption": "\ud83d\udfe5 SUSPENDED: Araujo (LIV) is suspended.\n\"Suspended until 30 Dec\"\n\nCostly ban, or no big loss for his side? #FPL #FPLFamily #FantasyFootball #FPLTips\n\nMore like this on the feed -- give us a follow.",
       "created_at": "2026-12-19T20:40:49.480863+00:00",
+      "auto": true
+    },
+    {
+      "key": "injury_batch:1:620807a1bbd6",
+      "story": {
+        "type": "injury_batch",
+        "key": "injury_batch:1:620807a1bbd6",
+        "injuries": [
+          {
+            "pid": "593",
+            "player": "Dedi\u0107",
+            "team": "NEW",
+            "status": "doubtful",
+            "news": "Hamstring injury - 75% chance of playing",
+            "category": "injury"
+          }
+        ]
+      },
+      "image_path": "assets/generated/injury_batch_1_620807a1bbd6.png",
+      "caption": "\ud83d\udea8 INJURY UPDATES (1):\n\n\ud83d\udea8 Dedi\u0107 (NEW) - doubtful: \"Hamstring injury - 75% chance of playing\"\n\nHow are you covering this one? #FPL #FPLTwitter #PremierLeague #FantasyFootball\n\nRate your FPL team out of 10, free: fantasycoach.org/rate-my-team",
+      "created_at": "2026-12-19T23:37:59.555037+00:00",
       "auto": true
     }
   ],
