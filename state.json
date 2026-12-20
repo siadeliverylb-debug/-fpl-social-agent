@@ -5487,128 +5487,6 @@
   ],
   "pending": [
     {
-      "key": "status:82:2026-12-19T13:30:06.583768Z",
-      "story": {
-        "type": "status_change",
-        "key": "status:82:2026-12-19T13:30:06.583768Z",
-        "pid": "82",
-        "player": "Kelleher",
-        "team": "BRE",
-        "status": "suspended",
-        "news": "Suspended until 30 Dec",
-        "category": "suspension"
-      },
-      "image_path": "assets/generated/status_82_2026-12-19T13_30_06.583768Z.png",
-      "caption": "\ud83d\udfe5 SUSPENDED: Kelleher (BRE) is suspended.\n\"Suspended until 30 Dec\"\n\nDoes this change your captaincy plans? #FPL #FantasyFootball #FPLTwitter #PremierLeague\n\nFollowing along? Hit follow so you don't miss what's next.",
-      "created_at": "2026-12-19T17:44:54.521853+00:00",
-      "auto": true
-    },
-    {
-      "key": "status:254:2026-12-19T16:00:06.510309Z",
-      "story": {
-        "type": "status_change",
-        "key": "status:254:2026-12-19T16:00:06.510309Z",
-        "pid": "254",
-        "player": "Robinson",
-        "team": "FUL",
-        "status": "suspended",
-        "news": "Suspended until 30 Dec",
-        "category": "suspension"
-      },
-      "image_path": "assets/generated/status_254_2026-12-19T16_00_06.510309Z.png",
-      "caption": "\ud83d\udfe5 SUSPENDED: Robinson (FUL) is suspended.\n\"Suspended until 30 Dec\"\n\nDoes this change your captaincy plans? #FPL #FantasyPremierLeague #FPLFamily #PremierLeague\n\nMore like this on the feed -- give us a follow.",
-      "created_at": "2026-12-19T17:44:54.563971+00:00",
-      "auto": true
-    },
-    {
-      "key": "status:580:2026-12-19T17:00:07.303262Z",
-      "story": {
-        "type": "status_change",
-        "key": "status:580:2026-12-19T17:00:07.303262Z",
-        "pid": "580",
-        "player": "Charles",
-        "team": "FUL",
-        "status": "suspended",
-        "news": "Suspended until 30 Dec",
-        "category": "suspension"
-      },
-      "image_path": "assets/generated/status_580_2026-12-19T17_00_07.303262Z.png",
-      "caption": "\ud83d\udfe5 SUSPENDED: Charles (FUL) is suspended.\n\"Suspended until 30 Dec\"\n\nCostly ban, or no big loss for his side? #FPL #PremierLeague #FPLTips #FPLFamily\n\nAsk SIA, our free AI FPL coach, about your team: fantasycoach.org",
-      "created_at": "2026-12-19T17:44:54.606492+00:00",
-      "auto": true
-    },
-    {
-      "key": "status:338:2026-12-19T17:00:06.985867Z",
-      "story": {
-        "type": "status_change",
-        "key": "status:338:2026-12-19T17:00:06.985867Z",
-        "pid": "338",
-        "player": "Ampadu",
-        "team": "LEE",
-        "status": "suspended",
-        "news": "Suspended until 29 Dec",
-        "category": "suspension"
-      },
-      "image_path": "assets/generated/status_338_2026-12-19T17_00_06.985867Z.png",
-      "caption": "\ud83d\udfe5 SUSPENDED: Ampadu (LEE) is suspended.\n\"Suspended until 29 Dec\"\n\nDoes this change your captaincy plans? #FPL #FantasyPremierLeague #PremierLeague #FPLCommunity\n\nFollow for the next one.",
-      "created_at": "2026-12-19T17:44:54.648958+00:00",
-      "auto": true
-    },
-    {
-      "key": "status:464:2026-12-19T15:30:06.535492Z",
-      "story": {
-        "type": "status_change",
-        "key": "status:464:2026-12-19T15:30:06.535492Z",
-        "pid": "464",
-        "player": "Wissa",
-        "team": "NEW",
-        "status": "suspended",
-        "news": "Suspended until 30 Dec",
-        "category": "suspension"
-      },
-      "image_path": "assets/generated/status_464_2026-12-19T15_30_06.535492Z.png",
-      "caption": "\ud83d\udfe5 SUSPENDED: Wissa (NEW) is suspended.\n\"Suspended until 30 Dec\"\n\nCostly ban, or no big loss for his side? #FPL #FPLTwitter #FPLFamily #FPLCommunity\n\nFollow @fantasycoachai so you don't miss the next update.",
-      "created_at": "2026-12-19T17:44:54.692104+00:00",
-      "auto": true
-    },
-    {
-      "key": "injury_batch:3:9b2c9a416006",
-      "story": {
-        "type": "injury_batch",
-        "key": "injury_batch:3:9b2c9a416006",
-        "injuries": [
-          {
-            "pid": "447",
-            "player": "Botman",
-            "team": "NEW",
-            "status": "doubtful",
-            "news": "Back injury - 75% chance of playing",
-            "category": "injury"
-          },
-          {
-            "pid": "448",
-            "player": "Burn",
-            "team": "NEW",
-            "status": "doubtful",
-            "news": "Ankle injury - 75% chance of playing",
-            "category": "injury"
-          },
-          {
-            "pid": "69",
-            "player": "Scott",
-            "team": "BOU",
-            "status": "doubtful",
-            "news": "Head injury - 75% chance of playing",
-            "category": "injury"
-          }
-        ]
-      },
-      "image_path": "assets/generated/injury_batch_3_9b2c9a416006.png",
-      "caption": "\ud83d\udea8 INJURY UPDATES (3):\n\n\ud83d\udea8 Botman (NEW) - doubtful: \"Back injury - 75% chance of playing\"\n\ud83d\udea8 Burn (NEW) - doubtful: \"Ankle injury - 75% chance of playing\"\n\ud83d\udea8 Scott (BOU) - doubtful: \"Head injury - 75% chance of playing\"\n\nBench him or bank on a late fitness call? #FPL #FantasyFootball #PremierLeague #FantasyPremierLeague\n\nMore like this on the feed -- give us a follow.",
-      "created_at": "2026-12-19T17:44:54.734299+00:00",
-      "auto": true
-    },
-    {
       "key": "status:579:2026-12-19T19:30:06.705410Z",
       "story": {
         "type": "status_change",
@@ -5973,7 +5851,13 @@
     "injury_batch:1:b4ef7df17d3d",
     "injury_batch:6:5afdb9dbfaf8",
     "price_batch:11:267e1c0579e3",
-    "form_hot:5:908a5f6b25d4"
+    "form_hot:5:908a5f6b25d4",
+    "status:82:2026-12-19T13:30:06.583768Z",
+    "status:254:2026-12-19T16:00:06.510309Z",
+    "status:580:2026-12-19T17:00:07.303262Z",
+    "status:338:2026-12-19T17:00:06.985867Z",
+    "status:464:2026-12-19T15:30:06.535492Z",
+    "injury_batch:3:9b2c9a416006"
   ],
   "post_log": [
     {
