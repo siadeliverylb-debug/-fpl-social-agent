@@ -150,8 +150,8 @@
       "web_name": "Zubimendi",
       "team": "ARS",
       "now_cost": 52,
-      "status": "d",
-      "news": "Hamstring injury - 75% chance of playing",
+      "status": "a",
+      "news": "",
       "news_added": "2026-11-16T19:00:05.154377Z"
     },
     "20": {
@@ -2070,9 +2070,9 @@
       "web_name": "Mateta",
       "team": "CRY",
       "now_cost": 64,
-      "status": "a",
-      "news": "",
-      "news_added": "2026-10-31T18:00:09.547671Z"
+      "status": "d",
+      "news": "Thigh injury - 75% chance of playing",
+      "news_added": "2026-12-20T16:00:07.049290Z"
     },
     "224": {
       "web_name": "Nketiah",
@@ -2142,9 +2142,9 @@
       "web_name": "Chilwell",
       "team": "CRY",
       "now_cost": 43,
-      "status": "a",
-      "news": "",
-      "news_added": "2026-12-10T18:30:06.374420Z"
+      "status": "d",
+      "news": "Leg injury - 75% chance of playing",
+      "news_added": "2026-12-20T16:00:07.509779Z"
     },
     "644": {
       "web_name": "Timber",
@@ -2278,9 +2278,9 @@
       "web_name": "Garner",
       "team": "EVE",
       "now_cost": 60,
-      "status": "a",
-      "news": "",
-      "news_added": "2026-09-06T18:00:08.301702Z"
+      "status": "s",
+      "news": "Suspended until 29 Dec",
+      "news_added": "2026-12-20T15:00:06.435238Z"
     },
     "242": {
       "web_name": "George",
@@ -3014,9 +3014,9 @@
       "web_name": "Davis",
       "team": "IPS",
       "now_cost": 39,
-      "status": "a",
-      "news": "",
-      "news_added": "2026-11-21T17:00:05.582448Z"
+      "status": "d",
+      "news": "Unspecified injury - 75% chance of playing",
+      "news_added": "2026-12-20T15:00:06.505920Z"
     },
     "306": {
       "web_name": "Greaves",
@@ -4222,8 +4222,8 @@
       "web_name": "Cunha",
       "team": "MUN",
       "now_cost": 77,
-      "status": "d",
-      "news": "Unspecified injury - 75% chance of playing",
+      "status": "a",
+      "news": "",
       "news_added": "2026-12-13T19:00:06.308632Z"
     },
     "429": {
@@ -4678,8 +4678,8 @@
       "web_name": "Murillo",
       "team": "NFO",
       "now_cost": 55,
-      "status": "s",
-      "news": "Suspended until 27 Dec",
+      "status": "a",
+      "news": "",
       "news_added": "2026-12-13T16:00:05.631403Z"
     },
     "473": {
@@ -5467,7 +5467,7 @@
       "news_added": null
     }
   },
-  "last_snapshot_at": "2026-12-20T14:56:37.166174+00:00",
+  "last_snapshot_at": "2026-12-20T18:58:49.632757+00:00",
   "recapped_events": [
     1,
     2,
@@ -5485,7 +5485,62 @@
     14,
     15
   ],
-  "pending": [],
+  "pending": [
+    {
+      "key": "status:239:2026-12-20T15:00:06.435238Z",
+      "story": {
+        "type": "status_change",
+        "key": "status:239:2026-12-20T15:00:06.435238Z",
+        "pid": "239",
+        "player": "Garner",
+        "team": "EVE",
+        "status": "suspended",
+        "news": "Suspended until 29 Dec",
+        "category": "suspension"
+      },
+      "image_path": "assets/generated/status_239_2026-12-20T15_00_06.435238Z.png",
+      "caption": "\ud83d\udfe5 SUSPENDED: Garner (EVE) is suspended.\n\"Suspended until 29 Dec\"\n\nCostly ban, or no big loss for his side? #FPL #FPLFamily #FPLTips #FantasyPremierLeague\n\nRate your FPL team out of 10, free: fantasycoach.org/rate-my-team",
+      "created_at": "2026-12-20T18:58:49.700469+00:00",
+      "auto": true
+    },
+    {
+      "key": "injury_batch:3:35a4b25c3940",
+      "story": {
+        "type": "injury_batch",
+        "key": "injury_batch:3:35a4b25c3940",
+        "injuries": [
+          {
+            "pid": "643",
+            "player": "Chilwell",
+            "team": "CRY",
+            "status": "doubtful",
+            "news": "Leg injury - 75% chance of playing",
+            "category": "injury"
+          },
+          {
+            "pid": "305",
+            "player": "Davis",
+            "team": "IPS",
+            "status": "doubtful",
+            "news": "Unspecified injury - 75% chance of playing",
+            "category": "injury"
+          },
+          {
+            "pid": "223",
+            "player": "Mateta",
+            "team": "CRY",
+            "status": "doubtful",
+            "news": "Thigh injury - 75% chance of playing",
+            "category": "injury"
+          }
+        ]
+      },
+      "image_path": "assets/generated/injury_batch_3_35a4b25c3940.png",
+      "caption": "\ud83d\udea8 INJURY UPDATES (3):\n\n\ud83d\udea8 Chilwell (CRY) - doubtful: \"Leg injury - 75% chance of playing\"\n\ud83d\udea8 Davis (IPS) - doubtful: \"Unspecified injury - 75% chance of playing\"\n\ud83d\udea8 Mateta (CRY) - doubtful: \"Thigh injury - 75% chance of playing\"\n\nTime for a transfer, or riding it out? #FPL #FantasyFootball #FPLTips #FantasyPremierLeague\n\nMore like this on the feed -- give us a follow.",
+      "created_at": "2026-12-20T18:58:49.753965+00:00",
+      "auto": true
+    }
+  ],
   "handled_keys": [
     "status:269:2026-09-14T11:30:07.403957Z",
     "recap:3",
