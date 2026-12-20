@@ -5485,46 +5485,7 @@
     14,
     15
   ],
-  "pending": [
-    {
-      "key": "status:579:2026-12-19T19:30:06.705410Z",
-      "story": {
-        "type": "status_change",
-        "key": "status:579:2026-12-19T19:30:06.705410Z",
-        "pid": "579",
-        "player": "Araujo",
-        "team": "LIV",
-        "status": "suspended",
-        "news": "Suspended until 30 Dec",
-        "category": "suspension"
-      },
-      "image_path": "assets/generated/status_579_2026-12-19T19_30_06.705410Z.png",
-      "caption": "\ud83d\udfe5 SUSPENDED: Araujo (LIV) is suspended.\n\"Suspended until 30 Dec\"\n\nCostly ban, or no big loss for his side? #FPL #FPLFamily #FantasyFootball #FPLTips\n\nMore like this on the feed -- give us a follow.",
-      "created_at": "2026-12-19T20:40:49.480863+00:00",
-      "auto": true
-    },
-    {
-      "key": "injury_batch:1:620807a1bbd6",
-      "story": {
-        "type": "injury_batch",
-        "key": "injury_batch:1:620807a1bbd6",
-        "injuries": [
-          {
-            "pid": "593",
-            "player": "Dedi\u0107",
-            "team": "NEW",
-            "status": "doubtful",
-            "news": "Hamstring injury - 75% chance of playing",
-            "category": "injury"
-          }
-        ]
-      },
-      "image_path": "assets/generated/injury_batch_1_620807a1bbd6.png",
-      "caption": "\ud83d\udea8 INJURY UPDATES (1):\n\n\ud83d\udea8 Dedi\u0107 (NEW) - doubtful: \"Hamstring injury - 75% chance of playing\"\n\nHow are you covering this one? #FPL #FPLTwitter #PremierLeague #FantasyFootball\n\nRate your FPL team out of 10, free: fantasycoach.org/rate-my-team",
-      "created_at": "2026-12-19T23:37:59.555037+00:00",
-      "auto": true
-    }
-  ],
+  "pending": [],
   "handled_keys": [
     "status:269:2026-09-14T11:30:07.403957Z",
     "recap:3",
@@ -5857,7 +5818,9 @@
     "status:580:2026-12-19T17:00:07.303262Z",
     "status:338:2026-12-19T17:00:06.985867Z",
     "status:464:2026-12-19T15:30:06.535492Z",
-    "injury_batch:3:9b2c9a416006"
+    "injury_batch:3:9b2c9a416006",
+    "status:579:2026-12-19T19:30:06.705410Z",
+    "injury_batch:1:620807a1bbd6"
   ],
   "post_log": [
     {
