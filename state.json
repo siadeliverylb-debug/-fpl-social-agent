@@ -333,7 +333,7 @@
     "45": {
       "web_name": "McGinn",
       "team": "AVL",
-      "now_cost": 54,
+      "now_cost": 53,
       "status": "a",
       "news": "",
       "news_added": null
@@ -733,7 +733,7 @@
     "566": {
       "web_name": "Silva",
       "team": "BOU",
-      "now_cost": 52,
+      "now_cost": 53,
       "status": "a",
       "news": "",
       "news_added": null
@@ -797,7 +797,7 @@
     "86": {
       "web_name": "Lewis-Potter",
       "team": "BRE",
-      "now_cost": 56,
+      "now_cost": 57,
       "status": "a",
       "news": "",
       "news_added": null
@@ -1029,7 +1029,7 @@
     "115": {
       "web_name": "De Cuyper",
       "team": "BHA",
-      "now_cost": 57,
+      "now_cost": 58,
       "status": "a",
       "news": "",
       "news_added": null
@@ -1613,7 +1613,7 @@
     "172": {
       "web_name": "Wilson",
       "team": "COV",
-      "now_cost": 44,
+      "now_cost": 43,
       "status": "a",
       "news": "",
       "news_added": null
@@ -2589,7 +2589,7 @@
     "650": {
       "web_name": "Affengruber",
       "team": "FUL",
-      "now_cost": 44,
+      "now_cost": 43,
       "status": "a",
       "news": "",
       "news_added": "2026-10-29T08:30:08.436091Z"
@@ -2725,7 +2725,7 @@
     "286": {
       "web_name": "Belloumi",
       "team": "HUL",
-      "now_cost": 51,
+      "now_cost": 50,
       "status": "a",
       "news": "",
       "news_added": "2026-11-10T19:00:09.431074Z"
@@ -3589,7 +3589,7 @@
     "362": {
       "web_name": "Jacquet",
       "team": "LIV",
-      "now_cost": 52,
+      "now_cost": 53,
       "status": "a",
       "news": "",
       "news_added": "2026-10-06T00:30:10.323830Z"
@@ -3725,7 +3725,7 @@
     "379": {
       "web_name": "Isak",
       "team": "LIV",
-      "now_cost": 93,
+      "now_cost": 92,
       "status": "a",
       "news": "",
       "news_added": "2026-09-27T10:30:09.051435Z"
@@ -3829,7 +3829,7 @@
     "387": {
       "web_name": "O'Reilly",
       "team": "MCI",
-      "now_cost": 62,
+      "now_cost": 61,
       "status": "a",
       "news": "",
       "news_added": "2026-10-19T15:30:09.078291Z"
@@ -3997,7 +3997,7 @@
     "411": {
       "web_name": "Haaland",
       "team": "MCI",
-      "now_cost": 158,
+      "now_cost": 159,
       "status": "a",
       "news": "",
       "news_added": "2026-10-19T13:00:10.543876Z"
@@ -4221,7 +4221,7 @@
     "428": {
       "web_name": "Cunha",
       "team": "MUN",
-      "now_cost": 78,
+      "now_cost": 77,
       "status": "d",
       "news": "Unspecified injury - 75% chance of playing",
       "news_added": "2026-12-13T19:00:06.308632Z"
@@ -4685,7 +4685,7 @@
     "473": {
       "web_name": "Aina",
       "team": "NFO",
-      "now_cost": 41,
+      "now_cost": 40,
       "status": "a",
       "news": "",
       "news_added": null
@@ -5037,7 +5037,7 @@
     "512": {
       "web_name": "Kudus",
       "team": "TOT",
-      "now_cost": 65,
+      "now_cost": 64,
       "status": "a",
       "news": "",
       "news_added": "2026-07-23T12:01:23.848657Z"
@@ -5141,7 +5141,7 @@
     "525": {
       "web_name": "Fernandes",
       "team": "TOT",
-      "now_cost": 56,
+      "now_cost": 55,
       "status": "a",
       "news": "",
       "news_added": null
@@ -5333,7 +5333,7 @@
     "545": {
       "web_name": "Sadiki",
       "team": "SUN",
-      "now_cost": 48,
+      "now_cost": 47,
       "status": "d",
       "news": "Calf injury - 75% chance of playing",
       "news_added": "2026-12-10T21:30:06.667726Z"
@@ -5467,7 +5467,7 @@
       "news_added": null
     }
   },
-  "last_snapshot_at": "2026-12-19T23:37:59.497696+00:00",
+  "last_snapshot_at": "2026-12-20T02:43:46.226403+00:00",
   "recapped_events": [
     1,
     2,
