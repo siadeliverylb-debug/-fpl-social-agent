@@ -1214,8 +1214,8 @@
       "web_name": "Struijk",
       "team": "BHA",
       "now_cost": 49,
-      "status": "d",
-      "news": "Unspecified injury - 75% chance of playing",
+      "status": "a",
+      "news": "",
       "news_added": "2026-12-18T16:30:06.447312Z"
     },
     "504": {
@@ -2326,8 +2326,8 @@
       "web_name": "Hackney",
       "team": "EVE",
       "now_cost": 52,
-      "status": "d",
-      "news": "Knock - 75% chance of playing",
+      "status": "a",
+      "news": "",
       "news_added": "2026-12-18T13:30:15.119958Z"
     },
     "248": {
@@ -5334,8 +5334,8 @@
       "web_name": "Sadiki",
       "team": "SUN",
       "now_cost": 47,
-      "status": "d",
-      "news": "Calf injury - 75% chance of playing",
+      "status": "a",
+      "news": "",
       "news_added": "2026-12-10T21:30:06.667726Z"
     },
     "546": {
@@ -5390,9 +5390,9 @@
       "web_name": "Brobbey",
       "team": "SUN",
       "now_cost": 56,
-      "status": "a",
-      "news": "",
-      "news_added": "2026-11-10T11:30:10.818854Z"
+      "status": "d",
+      "news": "Hamstring injury - 75% chance of playing",
+      "news_added": "2026-12-20T13:30:07.153216Z"
     },
     "553": {
       "web_name": "Isidor",
@@ -5467,7 +5467,7 @@
       "news_added": null
     }
   },
-  "last_snapshot_at": "2026-12-20T08:50:41.870044+00:00",
+  "last_snapshot_at": "2026-12-20T14:56:37.166174+00:00",
   "recapped_events": [
     1,
     2,
@@ -5485,7 +5485,61 @@
     14,
     15
   ],
-  "pending": [],
+  "pending": [
+    {
+      "key": "form_hot:5:a9203c191d27",
+      "story": {
+        "type": "form_hot",
+        "key": "form_hot:5:a9203c191d27",
+        "players": [
+          {
+            "name": "Barnes",
+            "team": "NEW",
+            "form": 9.0,
+            "total_points": 98,
+            "price_millions": 6.5,
+            "selected": 23.6
+          },
+          {
+            "name": "Haaland",
+            "team": "MCI",
+            "form": 7.3,
+            "total_points": 114,
+            "price_millions": 15.9,
+            "selected": 78.6
+          },
+          {
+            "name": "Calvert-Lewin",
+            "team": "LEE",
+            "form": 7.3,
+            "total_points": 83,
+            "price_millions": 6.4,
+            "selected": 27.1
+          },
+          {
+            "name": "Wirtz",
+            "team": "LIV",
+            "form": 7.0,
+            "total_points": 88,
+            "price_millions": 8.1,
+            "selected": 37.1
+          },
+          {
+            "name": "O.Dango",
+            "team": "BRE",
+            "form": 7.0,
+            "total_points": 68,
+            "price_millions": 6.3,
+            "selected": 3.2
+          }
+        ]
+      },
+      "image_path": "assets/generated/form_hot_5_a9203c191d27.png",
+      "caption": "\ud83d\udd25 IN FORM: the players averaging the most points per game lately.\n\n1. Barnes (NEW) - 9.0 pts/game, \u00a36.5m\n2. Haaland (MCI) - 7.3 pts/game, \u00a315.9m\n3. Calvert-Lewin (LEE) - 7.3 pts/game, \u00a36.4m\n4. Wirtz (LIV) - 7.0 pts/game, \u00a38.1m\n5. O.Dango (BRE) - 7.0 pts/game, \u00a36.3m\n\nTime to jump on one of them, or too late? #FPL #PremierLeague #FantasyFootball #FPLCommunity\n\nFollow for the next one.",
+      "created_at": "2026-12-20T14:56:37.248485+00:00",
+      "auto": true
+    }
+  ],
   "handled_keys": [
     "status:269:2026-09-14T11:30:07.403957Z",
     "recap:3",
@@ -7172,10 +7226,10 @@
     }
   ],
   "form_spotlight": {
-    "last_at": "2026-12-20T08:50:41.869466+00:00",
-    "next": "hot",
+    "last_at": "2026-12-20T14:56:37.165358+00:00",
+    "next": "cold",
     "day": "2026-12-20",
-    "count": 1,
+    "count": 2,
     "last_picks": {
       "cold": [
         "Tarkowski",
@@ -7186,10 +7240,10 @@
       ],
       "hot": [
         "Barnes",
-        "O.Dango",
+        "Haaland",
+        "Calvert-Lewin",
         "Wirtz",
-        "Tzolakis",
-        "Hill"
+        "O.Dango"
       ]
     }
   }
