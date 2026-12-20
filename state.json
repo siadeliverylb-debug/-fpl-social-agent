@@ -5485,61 +5485,7 @@
     14,
     15
   ],
-  "pending": [
-    {
-      "key": "form_hot:5:a9203c191d27",
-      "story": {
-        "type": "form_hot",
-        "key": "form_hot:5:a9203c191d27",
-        "players": [
-          {
-            "name": "Barnes",
-            "team": "NEW",
-            "form": 9.0,
-            "total_points": 98,
-            "price_millions": 6.5,
-            "selected": 23.6
-          },
-          {
-            "name": "Haaland",
-            "team": "MCI",
-            "form": 7.3,
-            "total_points": 114,
-            "price_millions": 15.9,
-            "selected": 78.6
-          },
-          {
-            "name": "Calvert-Lewin",
-            "team": "LEE",
-            "form": 7.3,
-            "total_points": 83,
-            "price_millions": 6.4,
-            "selected": 27.1
-          },
-          {
-            "name": "Wirtz",
-            "team": "LIV",
-            "form": 7.0,
-            "total_points": 88,
-            "price_millions": 8.1,
-            "selected": 37.1
-          },
-          {
-            "name": "O.Dango",
-            "team": "BRE",
-            "form": 7.0,
-            "total_points": 68,
-            "price_millions": 6.3,
-            "selected": 3.2
-          }
-        ]
-      },
-      "image_path": "assets/generated/form_hot_5_a9203c191d27.png",
-      "caption": "\ud83d\udd25 IN FORM: the players averaging the most points per game lately.\n\n1. Barnes (NEW) - 9.0 pts/game, \u00a36.5m\n2. Haaland (MCI) - 7.3 pts/game, \u00a315.9m\n3. Calvert-Lewin (LEE) - 7.3 pts/game, \u00a36.4m\n4. Wirtz (LIV) - 7.0 pts/game, \u00a38.1m\n5. O.Dango (BRE) - 7.0 pts/game, \u00a36.3m\n\nTime to jump on one of them, or too late? #FPL #PremierLeague #FantasyFootball #FPLCommunity\n\nFollow for the next one.",
-      "created_at": "2026-12-20T14:56:37.248485+00:00",
-      "auto": true
-    }
-  ],
+  "pending": [],
   "handled_keys": [
     "status:269:2026-09-14T11:30:07.403957Z",
     "recap:3",
@@ -5875,7 +5821,8 @@
     "injury_batch:3:9b2c9a416006",
     "status:579:2026-12-19T19:30:06.705410Z",
     "injury_batch:1:620807a1bbd6",
-    "form_cold:5:c5721c8ff46d"
+    "form_cold:5:c5721c8ff46d",
+    "form_hot:5:a9203c191d27"
   ],
   "post_log": [
     {
