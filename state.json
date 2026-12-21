@@ -117,7 +117,7 @@
     "15": {
       "web_name": "\u00d8degaard",
       "team": "ARS",
-      "now_cost": 67,
+      "now_cost": 68,
       "status": "a",
       "news": "",
       "news_added": null
@@ -1429,7 +1429,7 @@
     "156": {
       "web_name": "Neto",
       "team": "CHE",
-      "now_cost": 65,
+      "now_cost": 66,
       "status": "a",
       "news": "",
       "news_added": null
@@ -2365,7 +2365,7 @@
     "654": {
       "web_name": "Graham",
       "team": "EVE",
-      "now_cost": 44,
+      "now_cost": 43,
       "status": "a",
       "news": "",
       "news_added": null
@@ -2805,7 +2805,7 @@
     "295": {
       "web_name": "McBurnie",
       "team": "HUL",
-      "now_cost": 56,
+      "now_cost": 55,
       "status": "i",
       "news": "Thigh injury - Unknown return date",
       "news_added": "2026-12-14T21:30:06.231567Z"
@@ -2885,7 +2885,7 @@
     "576": {
       "web_name": "Stroud",
       "team": "HUL",
-      "now_cost": 49,
+      "now_cost": 48,
       "status": "i",
       "news": "Calf injury - Unknown return date",
       "news_added": "2026-12-03T16:30:05.584185Z"
@@ -3237,7 +3237,7 @@
     "619": {
       "web_name": "Palacios",
       "team": "IPS",
-      "now_cost": 50,
+      "now_cost": 49,
       "status": "i",
       "news": "Hamstring injury - Unknown return date",
       "news_added": "2026-12-04T14:30:06.538624Z"
@@ -3405,7 +3405,7 @@
     "346": {
       "web_name": "Calvert-Lewin",
       "team": "LEE",
-      "now_cost": 64,
+      "now_cost": 65,
       "status": "a",
       "news": "",
       "news_added": "2026-12-17T15:30:05.764040Z"
@@ -3861,7 +3861,7 @@
     "390": {
       "web_name": "R\u00faben",
       "team": "MCI",
-      "now_cost": 55,
+      "now_cost": 54,
       "status": "a",
       "news": "",
       "news_added": null
@@ -3925,7 +3925,7 @@
     "398": {
       "web_name": "Foden",
       "team": "MCI",
-      "now_cost": 68,
+      "now_cost": 67,
       "status": "a",
       "news": "",
       "news_added": "2026-09-13T17:00:09.433455Z"
@@ -3933,7 +3933,7 @@
     "399": {
       "web_name": "Cherki",
       "team": "MCI",
-      "now_cost": 75,
+      "now_cost": 74,
       "status": "a",
       "news": "",
       "news_added": null
@@ -4221,7 +4221,7 @@
     "427": {
       "web_name": "Mbeumo",
       "team": "MUN",
-      "now_cost": 76,
+      "now_cost": 75,
       "status": "a",
       "news": "",
       "news_added": null
@@ -5133,7 +5133,7 @@
     "522": {
       "web_name": "Gray",
       "team": "TOT",
-      "now_cost": 49,
+      "now_cost": 48,
       "status": "a",
       "news": "",
       "news_added": null
@@ -5491,7 +5491,7 @@
       "news_added": null
     }
   },
-  "last_snapshot_at": "2026-12-20T22:07:32.535281+00:00",
+  "last_snapshot_at": "2026-12-21T01:24:14.370404+00:00",
   "recapped_events": [
     1,
     2,
