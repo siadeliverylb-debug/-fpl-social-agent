@@ -61,7 +61,7 @@
     "8": {
       "web_name": "Calafiori",
       "team": "ARS",
-      "now_cost": 56,
+      "now_cost": 55,
       "status": "a",
       "news": "",
       "news_added": "2026-10-24T18:30:08.735545Z"
@@ -349,7 +349,7 @@
     "47": {
       "web_name": "Kamara",
       "team": "AVL",
-      "now_cost": 50,
+      "now_cost": 49,
       "status": "a",
       "news": "",
       "news_added": "2026-07-23T12:01:23.337269Z"
@@ -621,7 +621,7 @@
     "68": {
       "web_name": "Tavernier",
       "team": "BOU",
-      "now_cost": 69,
+      "now_cost": 68,
       "status": "a",
       "news": "",
       "news_added": null
@@ -997,7 +997,7 @@
     "109": {
       "web_name": "Verbruggen",
       "team": "BHA",
-      "now_cost": 49,
+      "now_cost": 50,
       "status": "a",
       "news": "",
       "news_added": null
@@ -1245,7 +1245,7 @@
     "605": {
       "web_name": "Yalcouy\u00e9",
       "team": "BHA",
-      "now_cost": 43,
+      "now_cost": 42,
       "status": "i",
       "news": "Knee injury - Unknown return date",
       "news_added": "2026-11-23T14:30:06.034940Z"
@@ -5491,7 +5491,7 @@
       "news_added": null
     }
   },
-  "last_snapshot_at": "2026-12-21T23:42:35.969037+00:00",
+  "last_snapshot_at": "2026-12-22T04:44:45.455853+00:00",
   "recapped_events": [
     1,
     2,
