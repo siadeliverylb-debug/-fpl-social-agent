@@ -5509,42 +5509,7 @@
     14,
     15
   ],
-  "pending": [
-    {
-      "key": "status:54:2026-12-21T21:30:05.731548Z",
-      "story": {
-        "type": "status_change",
-        "key": "status:54:2026-12-21T21:30:05.731548Z",
-        "pid": "54",
-        "player": "Gomes",
-        "team": "AVL",
-        "status": "suspended",
-        "news": "Suspended until 2 Jan",
-        "category": "suspension"
-      },
-      "image_path": "assets/generated/status_54_2026-12-21T21_30_05.731548Z.png",
-      "caption": "\ud83d\udfe5 SUSPENDED: Gomes (AVL) is suspended.\n\"Suspended until 2 Jan\"\n\nDoes this change your captaincy plans? #FPL #PremierLeague #FPLTips #FPLTwitter\n\nFollow @fantasycoachai so you don't miss the next update.",
-      "created_at": "2026-12-21T23:42:36.034180+00:00",
-      "auto": true
-    },
-    {
-      "key": "status:149:2026-12-21T21:00:06.900717Z",
-      "story": {
-        "type": "status_change",
-        "key": "status:149:2026-12-21T21:00:06.900717Z",
-        "pid": "149",
-        "player": "Colwill",
-        "team": "CHE",
-        "status": "suspended",
-        "news": "Suspended until 30 Dec",
-        "category": "suspension"
-      },
-      "image_path": "assets/generated/status_149_2026-12-21T21_00_06.900717Z.png",
-      "caption": "\ud83d\udfe5 SUSPENDED: Colwill (CHE) is suspended.\n\"Suspended until 30 Dec\"\n\nWho's covering for him while he's out? #FPL #FantasyPremierLeague #FPLTwitter #FPLFamily\n\nIs your team any good? Free AI rating: fantasycoach.org/rate-my-team",
-      "created_at": "2026-12-21T23:42:36.088436+00:00",
-      "auto": true
-    }
-  ],
+  "pending": [],
   "handled_keys": [
     "status:269:2026-09-14T11:30:07.403957Z",
     "recap:3",
@@ -5885,7 +5850,9 @@
     "status:239:2026-12-20T15:00:06.435238Z",
     "injury_batch:3:35a4b25c3940",
     "injury_batch:1:a165fbd61c27",
-    "form_cold:5:b1b7b9fd5bd2"
+    "form_cold:5:b1b7b9fd5bd2",
+    "status:54:2026-12-21T21:30:05.731548Z",
+    "status:149:2026-12-21T21:00:06.900717Z"
   ],
   "post_log": [
     {
