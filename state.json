@@ -197,7 +197,7 @@
     "26": {
       "web_name": "Havertz",
       "team": "ARS",
-      "now_cost": 74,
+      "now_cost": 75,
       "status": "a",
       "news": "",
       "news_added": "2026-09-24T22:00:09.120308Z"
@@ -389,7 +389,7 @@
     "52": {
       "web_name": "Alysson",
       "team": "AVL",
-      "now_cost": 50,
+      "now_cost": 51,
       "status": "a",
       "news": "",
       "news_added": "2026-09-19T11:30:09.355376Z"
@@ -437,7 +437,7 @@
     "166": {
       "web_name": "N.Jackson",
       "team": "AVL",
-      "now_cost": 71,
+      "now_cost": 70,
       "status": "a",
       "news": "",
       "news_added": null
@@ -557,7 +557,7 @@
     "60": {
       "web_name": "Hill",
       "team": "BOU",
-      "now_cost": 59,
+      "now_cost": 60,
       "status": "a",
       "news": "",
       "news_added": null
@@ -709,7 +709,7 @@
     "79": {
       "web_name": "Evanilson",
       "team": "BOU",
-      "now_cost": 68,
+      "now_cost": 67,
       "status": "a",
       "news": "",
       "news_added": null
@@ -861,7 +861,7 @@
     "95": {
       "web_name": "O.Dango",
       "team": "BRE",
-      "now_cost": 63,
+      "now_cost": 64,
       "status": "a",
       "news": "",
       "news_added": null
@@ -933,7 +933,7 @@
     "106": {
       "web_name": "Thiago",
       "team": "BRE",
-      "now_cost": 78,
+      "now_cost": 79,
       "status": "a",
       "news": "",
       "news_added": "2026-11-08T14:30:09.097484Z"
@@ -1037,7 +1037,7 @@
     "116": {
       "web_name": "Dunk",
       "team": "BHA",
-      "now_cost": 45,
+      "now_cost": 44,
       "status": "i",
       "news": "Hip injury - Unknown return date",
       "news_added": "2026-11-29T14:30:05.705898Z"
@@ -1109,7 +1109,7 @@
     "125": {
       "web_name": "Georginio",
       "team": "BHA",
-      "now_cost": 52,
+      "now_cost": 51,
       "status": "a",
       "news": "",
       "news_added": "2026-08-26T16:00:07.608056Z"
@@ -1749,7 +1749,7 @@
     "189": {
       "web_name": "Shepherd",
       "team": "COV",
-      "now_cost": 43,
+      "now_cost": 42,
       "status": "a",
       "news": "",
       "news_added": null
@@ -3317,7 +3317,7 @@
     "334": {
       "web_name": "Muharemovi\u0107",
       "team": "LEE",
-      "now_cost": 54,
+      "now_cost": 55,
       "status": "a",
       "news": "",
       "news_added": null
@@ -3821,7 +3821,7 @@
     "384": {
       "web_name": "Donnarumma",
       "team": "MCI",
-      "now_cost": 54,
+      "now_cost": 53,
       "status": "a",
       "news": "",
       "news_added": null
@@ -4069,7 +4069,7 @@
     "43": {
       "web_name": "Tielemans",
       "team": "MUN",
-      "now_cost": 56,
+      "now_cost": 55,
       "status": "a",
       "news": "",
       "news_added": "2026-07-23T12:01:23.321726Z"
@@ -4253,7 +4253,7 @@
     "431": {
       "web_name": "Amad",
       "team": "MUN",
-      "now_cost": 57,
+      "now_cost": 56,
       "status": "a",
       "news": "",
       "news_added": "2026-10-31T17:30:08.280248Z"
@@ -4445,7 +4445,7 @@
     "453": {
       "web_name": "Barnes",
       "team": "NEW",
-      "now_cost": 65,
+      "now_cost": 66,
       "status": "a",
       "news": "",
       "news_added": null
@@ -5491,7 +5491,7 @@
       "news_added": null
     }
   },
-  "last_snapshot_at": "2026-12-22T23:55:36.414334+00:00",
+  "last_snapshot_at": "2026-12-23T03:58:56.215601+00:00",
   "recapped_events": [
     1,
     2,
