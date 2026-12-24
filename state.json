@@ -5509,61 +5509,7 @@
     14,
     15
   ],
-  "pending": [
-    {
-      "key": "injury_batch:5:af9178b73eda",
-      "story": {
-        "type": "injury_batch",
-        "key": "injury_batch:5:af9178b73eda",
-        "injuries": [
-          {
-            "pid": "648",
-            "player": "Bahoya",
-            "team": "LEE",
-            "status": "doubtful",
-            "news": "Groin injury - 75% chance of playing",
-            "category": "injury"
-          },
-          {
-            "pid": "331",
-            "player": "Gudmundsson",
-            "team": "LEE",
-            "status": "doubtful",
-            "news": "Groin injury - 50% chance of playing",
-            "category": "injury"
-          },
-          {
-            "pid": "183",
-            "player": "Rudoni",
-            "team": "COV",
-            "status": "doubtful",
-            "news": "Shoulder injury - 75% chance of playing",
-            "category": "injury"
-          },
-          {
-            "pid": "335",
-            "player": "Stach",
-            "team": "LEE",
-            "status": "doubtful",
-            "news": "Knock - 50% chance of playing",
-            "category": "injury"
-          },
-          {
-            "pid": "222",
-            "player": "Strand Larsen",
-            "team": "CRY",
-            "status": "doubtful",
-            "news": "Ankle injury - 75% chance of playing",
-            "category": "injury"
-          }
-        ]
-      },
-      "image_path": "assets/generated/injury_batch_5_af9178b73eda.png",
-      "caption": "\ud83d\udea8 INJURY UPDATES (5):\n\n\ud83d\udea8 Bahoya (LEE) - doubtful: \"Groin injury - 75% chance of playing\"\n\ud83d\udea8 Gudmundsson (LEE) - doubtful: \"Groin injury - 50% chance of playing\"\n\ud83d\udea8 Rudoni (COV) - doubtful: \"Shoulder injury - 75% chance of playing\"\n\ud83d\udea8 Stach (LEE) - doubtful: \"Knock - 50% chance of playing\"\n\ud83d\udea8 Strand Larsen (CRY) - doubtful: \"Ankle injury - 75% chance of playing\"\n\nHow are you covering this one? #FPL #FPLCommunity #FantasyPremierLeague #FantasyFootball\n\nFollow for the next one.",
-      "created_at": "2026-12-23T18:01:05.321397+00:00",
-      "auto": true
-    }
-  ],
+  "pending": [],
   "handled_keys": [
     "status:269:2026-09-14T11:30:07.403957Z",
     "recap:3",
@@ -5907,7 +5853,8 @@
     "form_cold:5:b1b7b9fd5bd2",
     "status:54:2026-12-21T21:30:05.731548Z",
     "status:149:2026-12-21T21:00:06.900717Z",
-    "recap:16"
+    "recap:16",
+    "injury_batch:5:af9178b73eda"
   ],
   "post_log": [
     {
