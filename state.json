@@ -5509,61 +5509,7 @@
     14,
     15
   ],
-  "pending": [
-    {
-      "key": "form_hot:5:e3eb5ab86866",
-      "story": {
-        "type": "form_hot",
-        "key": "form_hot:5:e3eb5ab86866",
-        "players": [
-          {
-            "name": "Barnes",
-            "team": "NEW",
-            "form": 9.4,
-            "total_points": 98,
-            "price_millions": 6.6,
-            "selected": 24.8
-          },
-          {
-            "name": "Haaland",
-            "team": "MCI",
-            "form": 8.4,
-            "total_points": 114,
-            "price_millions": 15.9,
-            "selected": 78.8
-          },
-          {
-            "name": "Alysson",
-            "team": "AVL",
-            "form": 8.4,
-            "total_points": 73,
-            "price_millions": 5.1,
-            "selected": 3.7
-          },
-          {
-            "name": "B.Fernandes",
-            "team": "MUN",
-            "form": 7.8,
-            "total_points": 86,
-            "price_millions": 11.7,
-            "selected": 20.5
-          },
-          {
-            "name": "O.Dango",
-            "team": "BRE",
-            "form": 7.8,
-            "total_points": 68,
-            "price_millions": 6.4,
-            "selected": 4.6
-          }
-        ]
-      },
-      "image_path": "assets/generated/form_hot_5_e3eb5ab86866.png",
-      "caption": "\ud83d\udd25 IN FORM: the players averaging the most points per game lately.\n\n1. Barnes (NEW) - 9.4 pts/game, \u00a36.6m\n2. Haaland (MCI) - 8.4 pts/game, \u00a315.9m\n3. Alysson (AVL) - 8.4 pts/game, \u00a35.1m\n4. B.Fernandes (MUN) - 7.8 pts/game, \u00a311.7m\n5. O.Dango (BRE) - 7.8 pts/game, \u00a36.4m\n\nTime to jump on one of them, or too late? #FPL #FPLTips #FPLFamily #FantasyFootball\n\nFollow @fantasycoachai so you don't miss the next update.",
-      "created_at": "2026-12-24T11:02:48.882536+00:00",
-      "auto": true
-    }
-  ],
+  "pending": [],
   "handled_keys": [
     "status:269:2026-09-14T11:30:07.403957Z",
     "recap:3",
@@ -5908,7 +5854,8 @@
     "status:54:2026-12-21T21:30:05.731548Z",
     "status:149:2026-12-21T21:00:06.900717Z",
     "recap:16",
-    "injury_batch:5:af9178b73eda"
+    "injury_batch:5:af9178b73eda",
+    "form_hot:5:e3eb5ab86866"
   ],
   "post_log": [
     {
