@@ -1125,7 +1125,7 @@
     "127": {
       "web_name": "Gomez",
       "team": "BHA",
-      "now_cost": 50,
+      "now_cost": 51,
       "status": "a",
       "news": "",
       "news_added": null
@@ -1141,7 +1141,7 @@
     "129": {
       "web_name": "Ayari",
       "team": "BHA",
-      "now_cost": 53,
+      "now_cost": 52,
       "status": "a",
       "news": "",
       "news_added": "2026-08-30T18:00:07.935334Z"
@@ -1661,7 +1661,7 @@
     "178": {
       "web_name": "Bidwell",
       "team": "COV",
-      "now_cost": 40,
+      "now_cost": 39,
       "status": "a",
       "news": "",
       "news_added": null
@@ -1965,7 +1965,7 @@
     "210": {
       "web_name": "Wharton",
       "team": "CRY",
-      "now_cost": 53,
+      "now_cost": 52,
       "status": "a",
       "news": "",
       "news_added": "2026-07-23T12:01:23.498963Z"
@@ -5021,7 +5021,7 @@
     "508": {
       "web_name": "Davies",
       "team": "TOT",
-      "now_cost": 39,
+      "now_cost": 38,
       "status": "a",
       "news": "",
       "news_added": null
@@ -5491,7 +5491,7 @@
       "news_added": null
     }
   },
-  "last_snapshot_at": "2026-12-23T23:20:04.424551+00:00",
+  "last_snapshot_at": "2026-12-24T03:31:31.374126+00:00",
   "recapped_events": [
     1,
     2,
