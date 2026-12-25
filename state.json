@@ -5509,135 +5509,7 @@
     14,
     15
   ],
-  "pending": [
-    {
-      "key": "sia_captains:17",
-      "story": {
-        "type": "sia_captains",
-        "key": "sia_captains:17",
-        "gw": 17,
-        "intro": "Gameweek 17 is a normal week with no blanks or doubles, so every club plays once. Haaland is the clear captain choice, and cheaper picks from Man Utd, Brighton, Leeds and Newcastle make up the rest of the top five. All projected points (xPts) below are estimates for GW17 only, and they don't include late team news.",
-        "picks": [
-          {
-            "element": 411,
-            "web_name": "Haaland",
-            "team_short": "MCI",
-            "position": "FWD",
-            "price_m": 15.9,
-            "opponent": "vs Newcastle (A)",
-            "reason": "He has 15 goals already and the top form score in FPL (8.4), so he's the safest captain even in a mid-difficulty away game (FDR 3). His 6.7 xPts is the highest of any player this week."
-          },
-          {
-            "element": 426,
-            "web_name": "B.Fernandes",
-            "team_short": "MUN",
-            "position": "MID",
-            "price_m": 11.7,
-            "opponent": "vs Nott'm Forest (H)",
-            "reason": "His form is 7.8, and he has 7 goals and 4 assists backed by 6.37 xG and 4.31 xA. He also gets an easy home game against Forest (FDR 2), which puts him on 5.9 xPts."
-          },
-          {
-            "element": 124,
-            "web_name": "Gro\u00df",
-            "team_short": "BHA",
-            "position": "MID",
-            "price_m": 6.4,
-            "opponent": "vs Fulham (A)",
-            "reason": "He has 6 goals and 6 assists and averages 6.2 points per game. With an easy trip to Fulham (FDR 2), he's on 6.0 xPts, which is great value at \u00a36.4m."
-          },
-          {
-            "element": 346,
-            "web_name": "Calvert-Lewin",
-            "team_short": "LEE",
-            "position": "FWD",
-            "price_m": 6.5,
-            "opponent": "vs Aston Villa (A)",
-            "reason": "He has 9 goals from 10.13 xG and a form score of 7.0, so he keeps getting good chances. That gives him 5.4 xPts even away at Villa (FDR 3)."
-          },
-          {
-            "element": 453,
-            "web_name": "Barnes",
-            "team_short": "NEW",
-            "position": "MID",
-            "price_m": 6.6,
-            "opponent": "vs Man City (H)",
-            "reason": "His 9.4 form is the best in the game, with 8 goals and 4 assists so far. Man City are a tough opponent (FDR 4), but he's at home and on 5.2 xPts, so he's a risky pick that could pay off."
-          }
-        ],
-        "url": "https://fantasycoach.org/captain-picks"
-      },
-      "image_path": "assets/generated/sia_captains_17.png",
-      "caption": "\ud83e\udde0 SIA's GW17 captain picks, backed by the stats:\n\n1. Haaland (MCI, vs Newcastle (A)) - He has 15 goals already and the top form score in FPL (8.4), so he's the safest captain even in a mid-difficulty away game (FDR 3). His 6.7 xPts is the highest of any player this week.\n\n2. B.Fernandes (MUN, vs Nott'm Forest (H)) - His form is 7.8, and he has 7 goals and 4 assists backed by 6.37 xG and 4.31 xA. He also gets an easy home game against Forest (FDR 2), which puts him on 5.9 xPts.\n\n3. Gro\u00df (BHA, vs Fulham (A)) - He has 6 goals and 6 assists and averages 6.2 points per game. With an easy trip to Fulham (FDR 2), he's on 6.0 xPts, which is great value at \u00a36.4m.\n\n4. Calvert-Lewin (LEE, vs Aston Villa (A)) - He has 9 goals from 10.13 xG and a form score of 7.0, so he keeps getting good chances. That gives him 5.4 xPts even away at Villa (FDR 3).\n\n5. Barnes (NEW, vs Man City (H)) - His 9.4 form is the best in the game, with 8 goals and 4 assists so far. Man City are a tough opponent (FDR 4), but he's at home and on 5.2 xPts, so he's a risky pick that could pay off.\n\nFree AI advice for your own squad: https://fantasycoach.org/captain-picks\n\nWho's getting your armband? #FPL #PremierLeague #FPLTips #FantasyPremierLeague #GW17\n\nFollowing along? Hit follow so you don't miss what's next.",
-      "created_at": "2026-12-25T02:40:22.900472+00:00",
-      "auto": true
-    },
-    {
-      "key": "sia_differentials:17",
-      "story": {
-        "type": "sia_differentials",
-        "key": "sia_differentials:17",
-        "gw": 17,
-        "intro": "No team has a blank or double in Gameweek 17, so this week's differentials come down to form and fixtures. Brighton's trip to Fulham and Everton's home game against Sunderland stand out, and all five picks below are owned by under 10% of managers.",
-        "picks": [
-          {
-            "element": 127,
-            "web_name": "Gomez",
-            "team_short": "BHA",
-            "position": "MID",
-            "price_m": 5.1,
-            "ownership_percent": 6.2,
-            "opponent": "vs Fulham (A)",
-            "reason": "His form is 7.0, and he already has 4 goals and 5 assists at just \u00a35.1m. He's projected for an estimated 5.1 points at Fulham, the highest of any midfielder owned by under 10%."
-          },
-          {
-            "element": 566,
-            "web_name": "Silva",
-            "team_short": "BOU",
-            "position": "DEF",
-            "price_m": 5.3,
-            "ownership_percent": 7.6,
-            "opponent": "vs Tottenham (A)",
-            "reason": "He has played all 1,440 minutes this season, and his expected goals (2.81 xG, a measure of chance quality) is high for a defender. He's projected for an estimated 5.0 points at Spurs, level with teammate Hill, who costs \u00a30.7m more and is owned by nearly twice as many managers."
-          },
-          {
-            "element": 236,
-            "web_name": "Dewsbury-Hall",
-            "team_short": "EVE",
-            "position": "MID",
-            "price_m": 6.7,
-            "ownership_percent": 6.6,
-            "opponent": "vs Sunderland (H)",
-            "reason": "He starts almost every week (1,411 minutes) and has picked up 13 bonus points. That helps put him on an estimated 5.0 points for Sunderland at home."
-          },
-          {
-            "element": 86,
-            "web_name": "Lewis-Potter",
-            "team_short": "BRE",
-            "position": "MID",
-            "price_m": 5.7,
-            "ownership_percent": 4.4,
-            "opponent": "vs Ipswich (A)",
-            "reason": "He has scored 5 goals already and is projected for an estimated 4.6 points at Ipswich. That's the best projection of any Brentford player this week, and almost nobody owns him."
-          },
-          {
-            "element": 53,
-            "web_name": "Manzambi",
-            "team_short": "AVL",
-            "position": "MID",
-            "price_m": 6.2,
-            "ownership_percent": 8.7,
-            "opponent": "vs Leeds (H)",
-            "reason": "His form is 6.8, and he has 3 goals and 7 assists in only 871 minutes. He's listed at 100% to play for Leeds at home, which makes him a strong attacking punt."
-          }
-        ],
-        "url": "https://fantasycoach.org/differentials"
-      },
-      "image_path": "assets/generated/sia_differentials_17.png",
-      "caption": "\ud83d\udc8e SIA's GW17 differentials -- under 10% owned, strong numbers:\n\n1. Gomez (BHA, vs Fulham (A), 6.2% owned) - His form is 7.0, and he already has 4 goals and 5 assists at just \u00a35.1m. He's projected for an estimated 5.1 points at Fulham, the highest of any midfielder owned by under 10%.\n\n2. Silva (BOU, vs Tottenham (A), 7.6% owned) - He has played all 1,440 minutes this season, and his expected goals (2.81 xG, a measure of chance quality) is high for a defender. He's projected for an estimated 5.0 points at Spurs, level with teammate Hill, who costs \u00a30.7m more and is owned by nearly twice as many managers.\n\n3. Dewsbury-Hall (EVE, vs Sunderland (H), 6.6% owned) - He starts almost every week (1,411 minutes) and has picked up 13 bonus points. That helps put him on an estimated 5.0 points for Sunderland at home.\n\n4. Lewis-Potter (BRE, vs Ipswich (A), 4.4% owned) - He has scored 5 goals already and is projected for an estimated 4.6 points at Ipswich. That's the best projection of any Brentford player this week, and almost nobody owns him.\n\n5. Manzambi (AVL, vs Leeds (H), 8.7% owned) - His form is 6.8, and he has 3 goals and 7 assists in only 871 minutes. He's listed at 100% to play for Leeds at home, which makes him a strong attacking punt.\n\nFree AI advice for your own squad: https://fantasycoach.org/differentials\n\nBrave enough to go against the crowd? #FPL #FPLFamily #PremierLeague #FPLCommunity #GW17\n\nMore like this on the feed -- give us a follow.",
-      "created_at": "2026-12-25T02:40:22.948487+00:00",
-      "auto": true
-    }
-  ],
+  "pending": [],
   "handled_keys": [
     "status:269:2026-09-14T11:30:07.403957Z",
     "recap:3",
@@ -5984,7 +5856,9 @@
     "recap:16",
     "injury_batch:5:af9178b73eda",
     "form_hot:5:e3eb5ab86866",
-    "form_cold:5:939ccb40f21b"
+    "form_cold:5:939ccb40f21b",
+    "sia_captains:17",
+    "sia_differentials:17"
   ],
   "post_log": [
     {
