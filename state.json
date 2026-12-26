@@ -390,9 +390,9 @@
       "web_name": "Alysson",
       "team": "AVL",
       "now_cost": 51,
-      "status": "a",
-      "news": "",
-      "news_added": "2026-09-19T11:30:09.355376Z"
+      "status": "d",
+      "news": "Unspecified injury - 75% chance of playing",
+      "news_added": "2026-12-26T12:00:06.193144Z"
     },
     "53": {
       "web_name": "Manzambi",
@@ -3334,8 +3334,8 @@
       "web_name": "Okafor",
       "team": "LEE",
       "now_cost": 56,
-      "status": "d",
-      "news": "Thigh injury - 50% chance of playing",
+      "status": "a",
+      "news": "",
       "news_added": "2026-12-05T19:00:05.944794Z"
     },
     "337": {
@@ -3494,8 +3494,8 @@
       "web_name": "Bahoya",
       "team": "LEE",
       "now_cost": 48,
-      "status": "d",
-      "news": "Groin injury - 75% chance of playing",
+      "status": "a",
+      "news": "",
       "news_added": "2026-12-23T14:30:06.565602Z"
     },
     "350": {
@@ -5246,8 +5246,8 @@
       "web_name": "Ballard",
       "team": "SUN",
       "now_cost": 47,
-      "status": "i",
-      "news": "Hamstring injury - Expected back 2 Jan",
+      "status": "a",
+      "news": "",
       "news_added": "2026-09-25T21:30:10.370384Z"
     },
     "533": {
@@ -5414,8 +5414,8 @@
       "web_name": "Isidor",
       "team": "SUN",
       "now_cost": 53,
-      "status": "d",
-      "news": "Hamstring injury - 75% chance of playing",
+      "status": "a",
+      "news": "",
       "news_added": "2026-12-13T16:30:05.980255Z"
     },
     "612": {
@@ -5491,7 +5491,7 @@
       "news_added": null
     }
   },
-  "last_snapshot_at": "2026-12-26T07:56:23.118053+00:00",
+  "last_snapshot_at": "2026-12-26T14:35:41.494750+00:00",
   "recapped_events": [
     1,
     2,
@@ -5509,7 +5509,29 @@
     14,
     15
   ],
-  "pending": [],
+  "pending": [
+    {
+      "key": "injury_batch:1:a9334987ece7",
+      "story": {
+        "type": "injury_batch",
+        "key": "injury_batch:1:a9334987ece7",
+        "injuries": [
+          {
+            "pid": "52",
+            "player": "Alysson",
+            "team": "AVL",
+            "status": "doubtful",
+            "news": "Unspecified injury - 75% chance of playing",
+            "category": "injury"
+          }
+        ]
+      },
+      "image_path": "assets/generated/injury_batch_1_a9334987ece7.png",
+      "caption": "\ud83d\udea8 INJURY UPDATES (1):\n\n\ud83d\udea8 Alysson (AVL) - doubtful: \"Unspecified injury - 75% chance of playing\"\n\nTime for a transfer, or riding it out? #FPL #PremierLeague #FPLFamily #FPLTwitter\n\nFollow for the next one.",
+      "created_at": "2026-12-26T14:35:41.540178+00:00",
+      "auto": true
+    }
+  ],
   "handled_keys": [
     "status:269:2026-09-14T11:30:07.403957Z",
     "recap:3",
