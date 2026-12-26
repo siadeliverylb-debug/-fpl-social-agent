@@ -5491,7 +5491,7 @@
       "news_added": null
     }
   },
-  "last_snapshot_at": "2026-12-26T01:54:22.358035+00:00",
+  "last_snapshot_at": "2026-12-26T07:56:23.118053+00:00",
   "recapped_events": [
     1,
     2,
@@ -7212,7 +7212,7 @@
   "form_spotlight": {
     "last_at": "2026-12-24T17:51:16.626932+00:00",
     "next": "hot",
-    "day": "2026-12-25",
+    "day": "2026-12-26",
     "count": 0,
     "last_picks": {
       "cold": [
