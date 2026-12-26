@@ -317,7 +317,7 @@
     "41": {
       "web_name": "Buend\u00eda",
       "team": "AVL",
-      "now_cost": 57,
+      "now_cost": 56,
       "status": "a",
       "news": "",
       "news_added": null
@@ -853,7 +853,7 @@
     "94": {
       "web_name": "Schade",
       "team": "BRE",
-      "now_cost": 58,
+      "now_cost": 57,
       "status": "a",
       "news": "",
       "news_added": "2026-10-10T16:30:08.848962Z"
@@ -1821,7 +1821,7 @@
     "492": {
       "web_name": "Awoniyi",
       "team": "COV",
-      "now_cost": 54,
+      "now_cost": 53,
       "status": "i",
       "news": "Ankle injury - Unknown return date",
       "news_added": "2026-11-21T16:30:05.778377Z"
@@ -3845,7 +3845,7 @@
     "388": {
       "web_name": "Gu\u00e9hi",
       "team": "MCI",
-      "now_cost": 59,
+      "now_cost": 58,
       "status": "a",
       "news": "",
       "news_added": "2026-11-07T21:30:08.741792Z"
@@ -4453,7 +4453,7 @@
     "454": {
       "web_name": "Elanga",
       "team": "NEW",
-      "now_cost": 60,
+      "now_cost": 59,
       "status": "a",
       "news": "",
       "news_added": "2026-12-12T21:00:05.776843Z"
@@ -5491,7 +5491,7 @@
       "news_added": null
     }
   },
-  "last_snapshot_at": "2026-12-25T21:46:03.874497+00:00",
+  "last_snapshot_at": "2026-12-26T01:54:22.358035+00:00",
   "recapped_events": [
     1,
     2,
