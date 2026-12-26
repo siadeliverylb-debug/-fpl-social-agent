@@ -5535,27 +5535,6 @@
   ],
   "pending": [
     {
-      "key": "injury_batch:1:a9334987ece7",
-      "story": {
-        "type": "injury_batch",
-        "key": "injury_batch:1:a9334987ece7",
-        "injuries": [
-          {
-            "pid": "52",
-            "player": "Alysson",
-            "team": "AVL",
-            "status": "doubtful",
-            "news": "Unspecified injury - 75% chance of playing",
-            "category": "injury"
-          }
-        ]
-      },
-      "image_path": "assets/generated/injury_batch_1_a9334987ece7.png",
-      "caption": "\ud83d\udea8 INJURY UPDATES (1):\n\n\ud83d\udea8 Alysson (AVL) - doubtful: \"Unspecified injury - 75% chance of playing\"\n\nTime for a transfer, or riding it out? #FPL #PremierLeague #FPLFamily #FPLTwitter\n\nFollow for the next one.",
-      "created_at": "2026-12-26T14:35:41.540178+00:00",
-      "auto": true
-    },
-    {
       "key": "status:61:2026-12-26T16:30:06.788154Z",
       "story": {
         "type": "status_change",
@@ -6073,7 +6052,8 @@
     "form_cold:5:939ccb40f21b",
     "sia_captains:17",
     "sia_differentials:17",
-    "deadline:17:24h"
+    "deadline:17:24h",
+    "injury_batch:1:a9334987ece7"
   ],
   "post_log": [
     {
