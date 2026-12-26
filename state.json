@@ -566,9 +566,9 @@
       "web_name": "Truffert",
       "team": "BOU",
       "now_cost": 54,
-      "status": "a",
-      "news": "",
-      "news_added": null
+      "status": "s",
+      "news": "Suspended until 2 Jan",
+      "news_added": "2026-12-26T16:30:06.788154Z"
     },
     "62": {
       "web_name": "Diakit\u00e9",
@@ -766,8 +766,8 @@
       "web_name": "Kelleher",
       "team": "BRE",
       "now_cost": 50,
-      "status": "s",
-      "news": "Suspended until 30 Dec",
+      "status": "a",
+      "news": "",
       "news_added": "2026-12-19T13:30:06.583768Z"
     },
     "83": {
@@ -2286,8 +2286,8 @@
       "web_name": "Garner",
       "team": "EVE",
       "now_cost": 60,
-      "status": "s",
-      "news": "Suspended until 29 Dec",
+      "status": "a",
+      "news": "",
       "news_added": "2026-12-20T15:00:06.435238Z"
     },
     "242": {
@@ -2414,8 +2414,8 @@
       "web_name": "Robinson",
       "team": "FUL",
       "now_cost": 43,
-      "status": "s",
-      "news": "Suspended until 30 Dec",
+      "status": "a",
+      "news": "",
       "news_added": "2026-12-19T16:00:06.510309Z"
     },
     "255": {
@@ -2558,8 +2558,8 @@
       "web_name": "Charles",
       "team": "FUL",
       "now_cost": 49,
-      "status": "s",
-      "news": "Suspended until 30 Dec",
+      "status": "a",
+      "news": "",
       "news_added": "2026-12-19T17:00:07.303262Z"
     },
     "610": {
@@ -2902,9 +2902,9 @@
       "web_name": "Mendy",
       "team": "HUL",
       "now_cost": 41,
-      "status": "a",
-      "news": "",
-      "news_added": "2026-12-04T18:30:06.286524Z"
+      "status": "d",
+      "news": "Thigh injury - 75% chance of playing",
+      "news_added": "2026-12-26T19:00:06.575674Z"
     },
     "589": {
       "web_name": "Gourna-Douath",
@@ -2942,9 +2942,9 @@
       "web_name": "Norton-Cuffy",
       "team": "HUL",
       "now_cost": 39,
-      "status": "a",
-      "news": "",
-      "news_added": "2026-12-03T20:00:06.462766Z"
+      "status": "s",
+      "news": "Suspended until 2 Jan",
+      "news_added": "2026-12-26T18:30:07.088281Z"
     },
     "642": {
       "web_name": "Thomas",
@@ -3350,8 +3350,8 @@
       "web_name": "Ampadu",
       "team": "LEE",
       "now_cost": 53,
-      "status": "s",
-      "news": "Suspended until 29 Dec",
+      "status": "a",
+      "news": "",
       "news_added": "2026-12-19T17:00:06.985867Z"
     },
     "339": {
@@ -3606,8 +3606,8 @@
       "web_name": "Leoni",
       "team": "LIV",
       "now_cost": 39,
-      "status": "d",
-      "news": "Knee injury - 50% chance of playing",
+      "status": "a",
+      "news": "",
       "news_added": "2026-07-23T12:01:23.596909Z"
     },
     "364": {
@@ -3638,9 +3638,9 @@
       "web_name": "Gakpo",
       "team": "LIV",
       "now_cost": 70,
-      "status": "a",
-      "news": "",
-      "news_added": "2026-11-22T16:30:05.520808Z"
+      "status": "d",
+      "news": "Unspecified injury - 75% chance of playing",
+      "news_added": "2026-12-26T17:30:06.817852Z"
     },
     "368": {
       "web_name": "Szoboszlai",
@@ -3782,9 +3782,9 @@
       "web_name": "Barcola",
       "team": "LIV",
       "now_cost": 80,
-      "status": "a",
-      "news": "",
-      "news_added": "2026-12-05T14:00:06.817305Z"
+      "status": "d",
+      "news": "Unspecified injury - 75% chance of playing",
+      "news_added": "2026-12-26T17:30:07.157574Z"
     },
     "678": {
       "web_name": "Chambers",
@@ -4414,8 +4414,8 @@
       "web_name": "Burn",
       "team": "NEW",
       "now_cost": 48,
-      "status": "d",
-      "news": "Ankle injury - 50% chance of playing",
+      "status": "a",
+      "news": "",
       "news_added": "2026-12-19T14:00:06.777294Z"
     },
     "449": {
@@ -4566,8 +4566,8 @@
       "web_name": "Dedi\u0107",
       "team": "NEW",
       "now_cost": 43,
-      "status": "d",
-      "news": "Hamstring injury - 75% chance of playing",
+      "status": "a",
+      "news": "",
       "news_added": "2026-12-19T21:30:07.421023Z"
     },
     "609": {
@@ -5398,9 +5398,9 @@
       "web_name": "N.Angulo",
       "team": "SUN",
       "now_cost": 49,
-      "status": "a",
-      "news": "",
-      "news_added": null
+      "status": "s",
+      "news": "Suspended until 2 Jan",
+      "news_added": "2026-12-26T16:00:06.739632Z"
     },
     "552": {
       "web_name": "Brobbey",
@@ -5491,7 +5491,7 @@
       "news_added": null
     }
   },
-  "last_snapshot_at": "2026-12-26T14:35:41.494750+00:00",
+  "last_snapshot_at": "2026-12-26T19:11:45.672031+00:00",
   "recapped_events": [
     1,
     2,
@@ -5529,6 +5529,94 @@
       "image_path": "assets/generated/injury_batch_1_a9334987ece7.png",
       "caption": "\ud83d\udea8 INJURY UPDATES (1):\n\n\ud83d\udea8 Alysson (AVL) - doubtful: \"Unspecified injury - 75% chance of playing\"\n\nTime for a transfer, or riding it out? #FPL #PremierLeague #FPLFamily #FPLTwitter\n\nFollow for the next one.",
       "created_at": "2026-12-26T14:35:41.540178+00:00",
+      "auto": true
+    },
+    {
+      "key": "status:61:2026-12-26T16:30:06.788154Z",
+      "story": {
+        "type": "status_change",
+        "key": "status:61:2026-12-26T16:30:06.788154Z",
+        "pid": "61",
+        "player": "Truffert",
+        "team": "BOU",
+        "status": "suspended",
+        "news": "Suspended until 2 Jan",
+        "category": "suspension"
+      },
+      "image_path": "assets/generated/status_61_2026-12-26T16_30_06.788154Z.png",
+      "caption": "\ud83d\udfe5 SUSPENDED: Truffert (BOU) is suspended.\n\"Suspended until 2 Jan\"\n\nWho's covering for him while he's out? #FPL #FantasyPremierLeague #PremierLeague #FantasyFootball\n\nFollow for the next one.",
+      "created_at": "2026-12-26T19:11:45.744956+00:00",
+      "auto": true
+    },
+    {
+      "key": "status:638:2026-12-26T18:30:07.088281Z",
+      "story": {
+        "type": "status_change",
+        "key": "status:638:2026-12-26T18:30:07.088281Z",
+        "pid": "638",
+        "player": "Norton-Cuffy",
+        "team": "HUL",
+        "status": "suspended",
+        "news": "Suspended until 2 Jan",
+        "category": "suspension"
+      },
+      "image_path": "assets/generated/status_638_2026-12-26T18_30_07.088281Z.png",
+      "caption": "\ud83d\udfe5 SUSPENDED: Norton-Cuffy (HUL) is suspended.\n\"Suspended until 2 Jan\"\n\nCostly ban, or no big loss for his side? #FPL #FPLTips #FPLTwitter #FantasyPremierLeague\n\nAsk SIA, our free AI FPL coach, about your team: fantasycoach.org",
+      "created_at": "2026-12-26T19:11:45.803976+00:00",
+      "auto": true
+    },
+    {
+      "key": "status:551:2026-12-26T16:00:06.739632Z",
+      "story": {
+        "type": "status_change",
+        "key": "status:551:2026-12-26T16:00:06.739632Z",
+        "pid": "551",
+        "player": "N.Angulo",
+        "team": "SUN",
+        "status": "suspended",
+        "news": "Suspended until 2 Jan",
+        "category": "suspension"
+      },
+      "image_path": "assets/generated/status_551_2026-12-26T16_00_06.739632Z.png",
+      "caption": "\ud83d\udfe5 SUSPENDED: N.Angulo (SUN) is suspended.\n\"Suspended until 2 Jan\"\n\nCostly ban, or no big loss for his side? #FPL #FPLTwitter #FantasyFootball #FPLCommunity\n\nTurn on notifications to catch these as they land.",
+      "created_at": "2026-12-26T19:11:45.864082+00:00",
+      "auto": true
+    },
+    {
+      "key": "injury_batch:3:d1a1994eaa15",
+      "story": {
+        "type": "injury_batch",
+        "key": "injury_batch:3:d1a1994eaa15",
+        "injuries": [
+          {
+            "pid": "627",
+            "player": "Barcola",
+            "team": "LIV",
+            "status": "doubtful",
+            "news": "Unspecified injury - 75% chance of playing",
+            "category": "injury"
+          },
+          {
+            "pid": "367",
+            "player": "Gakpo",
+            "team": "LIV",
+            "status": "doubtful",
+            "news": "Unspecified injury - 75% chance of playing",
+            "category": "injury"
+          },
+          {
+            "pid": "586",
+            "player": "Mendy",
+            "team": "HUL",
+            "status": "doubtful",
+            "news": "Thigh injury - 75% chance of playing",
+            "category": "injury"
+          }
+        ]
+      },
+      "image_path": "assets/generated/injury_batch_3_d1a1994eaa15.png",
+      "caption": "\ud83d\udea8 INJURY UPDATES (3):\n\n\ud83d\udea8 Barcola (LIV) - doubtful: \"Unspecified injury - 75% chance of playing\"\n\ud83d\udea8 Gakpo (LIV) - doubtful: \"Unspecified injury - 75% chance of playing\"\n\ud83d\udea8 Mendy (HUL) - doubtful: \"Thigh injury - 75% chance of playing\"\n\nTime for a transfer, or riding it out? #FPL #FantasyPremierLeague #FPLFamily #FPLTips\n\nFollow for the next one.",
+      "created_at": "2026-12-26T19:11:45.924684+00:00",
       "auto": true
     }
   ],
