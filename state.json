@@ -2278,9 +2278,9 @@
       "web_name": "Grealish",
       "team": "EVE",
       "now_cost": 65,
-      "status": "a",
-      "news": "",
-      "news_added": "2026-10-24T14:30:09.610430Z"
+      "status": "n",
+      "news": "Ineligible to face parent club - Expected back 1 Jan",
+      "news_added": "2026-12-26T22:30:05.992933Z"
     },
     "239": {
       "web_name": "Garner",
@@ -2910,9 +2910,9 @@
       "web_name": "Gourna-Douath",
       "team": "HUL",
       "now_cost": 49,
-      "status": "a",
-      "news": "",
-      "news_added": "2026-10-16T13:00:08.314070Z"
+      "status": "s",
+      "news": "Suspended until 2 Jan",
+      "news_added": "2026-12-26T19:30:06.574478Z"
     },
     "617": {
       "web_name": "Cho",
@@ -3110,9 +3110,9 @@
       "web_name": "Emersonn",
       "team": "IPS",
       "now_cost": 53,
-      "status": "a",
-      "news": "",
-      "news_added": "2026-08-31T09:30:08.306145Z"
+      "status": "d",
+      "news": "Unspecified injury - 75% chance of playing",
+      "news_added": "2026-12-26T20:30:06.695036Z"
     },
     "317": {
       "web_name": "Hirst",
@@ -3498,6 +3498,14 @@
       "news": "",
       "news_added": "2026-12-23T14:30:06.565602Z"
     },
+    "687": {
+      "web_name": "Mills",
+      "team": "LEE",
+      "now_cost": 45,
+      "status": "a",
+      "news": "",
+      "news_added": null
+    },
     "350": {
       "web_name": "A.Becker",
       "team": "LIV",
@@ -3566,9 +3574,9 @@
       "web_name": "Kerkez",
       "team": "LIV",
       "now_cost": 52,
-      "status": "a",
-      "news": "",
-      "news_added": null
+      "status": "s",
+      "news": "Suspended until 2 Jan",
+      "news_added": "2026-12-26T19:30:06.293423Z"
     },
     "359": {
       "web_name": "Gomez",
@@ -3774,8 +3782,8 @@
       "web_name": "Araujo",
       "team": "LIV",
       "now_cost": 55,
-      "status": "s",
-      "news": "Suspended until 30 Dec",
+      "status": "a",
+      "news": "",
       "news_added": "2026-12-19T19:30:06.705410Z"
     },
     "627": {
@@ -3798,6 +3806,14 @@
       "web_name": "Ndiaye",
       "team": "LIV",
       "now_cost": 40,
+      "status": "a",
+      "news": "",
+      "news_added": null
+    },
+    "688": {
+      "web_name": "Wright",
+      "team": "LIV",
+      "now_cost": 45,
       "status": "a",
       "news": "",
       "news_added": null
@@ -4526,8 +4542,8 @@
       "web_name": "Wissa",
       "team": "NEW",
       "now_cost": 57,
-      "status": "s",
-      "news": "Suspended until 30 Dec",
+      "status": "a",
+      "news": "",
       "news_added": "2026-12-19T15:30:06.535492Z"
     },
     "465": {
@@ -5210,6 +5226,14 @@
       "news": "",
       "news_added": null
     },
+    "689": {
+      "web_name": "Knightbridge",
+      "team": "TOT",
+      "now_cost": 40,
+      "status": "a",
+      "news": "",
+      "news_added": null
+    },
     "501": {
       "web_name": "Danso",
       "team": "SUN",
@@ -5318,9 +5342,9 @@
       "web_name": "Meunier",
       "team": "SUN",
       "now_cost": 44,
-      "status": "a",
-      "news": "",
-      "news_added": "2026-11-29T15:30:06.231871Z"
+      "status": "d",
+      "news": "Muscular injury - 25% chance of playing",
+      "news_added": "2026-12-26T20:30:06.863910Z"
     },
     "542": {
       "web_name": "E.Le F\u00e9e",
@@ -5491,7 +5515,7 @@
       "news_added": null
     }
   },
-  "last_snapshot_at": "2026-12-26T19:11:45.672031+00:00",
+  "last_snapshot_at": "2026-12-26T22:54:02.825062+00:00",
   "recapped_events": [
     1,
     2,
@@ -5617,6 +5641,86 @@
       "image_path": "assets/generated/injury_batch_3_d1a1994eaa15.png",
       "caption": "\ud83d\udea8 INJURY UPDATES (3):\n\n\ud83d\udea8 Barcola (LIV) - doubtful: \"Unspecified injury - 75% chance of playing\"\n\ud83d\udea8 Gakpo (LIV) - doubtful: \"Unspecified injury - 75% chance of playing\"\n\ud83d\udea8 Mendy (HUL) - doubtful: \"Thigh injury - 75% chance of playing\"\n\nTime for a transfer, or riding it out? #FPL #FantasyPremierLeague #FPLFamily #FPLTips\n\nFollow for the next one.",
       "created_at": "2026-12-26T19:11:45.924684+00:00",
+      "auto": true
+    },
+    {
+      "key": "status:238:2026-12-26T22:30:05.992933Z",
+      "story": {
+        "type": "status_change",
+        "key": "status:238:2026-12-26T22:30:05.992933Z",
+        "pid": "238",
+        "player": "Grealish",
+        "team": "EVE",
+        "status": "not in squad",
+        "news": "Ineligible to face parent club - Expected back 1 Jan",
+        "category": "availability"
+      },
+      "image_path": "assets/generated/status_238_2026-12-26T22_30_05.992933Z.png",
+      "caption": "\u2139\ufe0f AVAILABILITY UPDATE: Grealish (EVE) is not in squad.\n\"Ineligible to face parent club - Expected back 1 Jan\"\n\nBench him or bank on a late fitness call? #FPL #FPLCommunity #PremierLeague #FPLFamily\n\nFollowing along? Hit follow so you don't miss what's next.",
+      "created_at": "2026-12-26T22:54:02.898779+00:00",
+      "auto": true
+    },
+    {
+      "key": "status:589:2026-12-26T19:30:06.574478Z",
+      "story": {
+        "type": "status_change",
+        "key": "status:589:2026-12-26T19:30:06.574478Z",
+        "pid": "589",
+        "player": "Gourna-Douath",
+        "team": "HUL",
+        "status": "suspended",
+        "news": "Suspended until 2 Jan",
+        "category": "suspension"
+      },
+      "image_path": "assets/generated/status_589_2026-12-26T19_30_06.574478Z.png",
+      "caption": "\ud83d\udfe5 SUSPENDED: Gourna-Douath (HUL) is suspended.\n\"Suspended until 2 Jan\"\n\nCostly ban, or no big loss for his side? #FPL #FPLCommunity #PremierLeague #FantasyPremierLeague\n\nRate your FPL team out of 10, free: fantasycoach.org/rate-my-team",
+      "created_at": "2026-12-26T22:54:02.957123+00:00",
+      "auto": true
+    },
+    {
+      "key": "status:358:2026-12-26T19:30:06.293423Z",
+      "story": {
+        "type": "status_change",
+        "key": "status:358:2026-12-26T19:30:06.293423Z",
+        "pid": "358",
+        "player": "Kerkez",
+        "team": "LIV",
+        "status": "suspended",
+        "news": "Suspended until 2 Jan",
+        "category": "suspension"
+      },
+      "image_path": "assets/generated/status_358_2026-12-26T19_30_06.293423Z.png",
+      "caption": "\ud83d\udfe5 SUSPENDED: Kerkez (LIV) is suspended.\n\"Suspended until 2 Jan\"\n\nCostly ban, or no big loss for his side? #FPL #FantasyFootball #FPLFamily #FPLCommunity\n\nMore like this on the feed -- give us a follow.",
+      "created_at": "2026-12-26T22:54:03.016932+00:00",
+      "auto": true
+    },
+    {
+      "key": "injury_batch:2:b5c9970b7149",
+      "story": {
+        "type": "injury_batch",
+        "key": "injury_batch:2:b5c9970b7149",
+        "injuries": [
+          {
+            "pid": "316",
+            "player": "Emersonn",
+            "team": "IPS",
+            "status": "doubtful",
+            "news": "Unspecified injury - 75% chance of playing",
+            "category": "injury"
+          },
+          {
+            "pid": "541",
+            "player": "Meunier",
+            "team": "SUN",
+            "status": "doubtful",
+            "news": "Muscular injury - 25% chance of playing",
+            "category": "injury"
+          }
+        ]
+      },
+      "image_path": "assets/generated/injury_batch_2_b5c9970b7149.png",
+      "caption": "\ud83d\udea8 INJURY UPDATES (2):\n\n\ud83d\udea8 Emersonn (IPS) - doubtful: \"Unspecified injury - 75% chance of playing\"\n\ud83d\udea8 Meunier (SUN) - doubtful: \"Muscular injury - 25% chance of playing\"\n\nBench him or bank on a late fitness call? #FPL #FPLCommunity #FPLFamily #FantasyFootball\n\nFollowing along? Hit follow so you don't miss what's next.",
+      "created_at": "2026-12-26T22:54:03.076882+00:00",
       "auto": true
     }
   ],
