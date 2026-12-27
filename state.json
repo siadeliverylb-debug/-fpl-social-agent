@@ -1390,8 +1390,8 @@
       "web_name": "Colwill",
       "team": "CHE",
       "now_cost": 48,
-      "status": "s",
-      "news": "Suspended until 30 Dec",
+      "status": "a",
+      "news": "",
       "news_added": "2026-12-21T21:00:06.900717Z"
     },
     "150": {
@@ -1446,8 +1446,8 @@
       "web_name": "Gittens",
       "team": "CHE",
       "now_cost": 58,
-      "status": "d",
-      "news": "Unspecified injury - 75% chance of playing",
+      "status": "a",
+      "news": "",
       "news_added": "2026-12-21T19:00:07.036652Z"
     },
     "159": {
@@ -1486,9 +1486,9 @@
       "web_name": "Jo\u00e3o Pedro",
       "team": "CHE",
       "now_cost": 76,
-      "status": "a",
-      "news": "",
-      "news_added": "2026-10-24T16:30:09.687729Z"
+      "status": "d",
+      "news": "Unspecified injury - 75% chance of playing",
+      "news_added": "2026-12-27T15:30:06.955008Z"
     },
     "168": {
       "web_name": "Marc Guiu",
@@ -1702,8 +1702,8 @@
       "web_name": "Rudoni",
       "team": "COV",
       "now_cost": 50,
-      "status": "d",
-      "news": "Shoulder injury - 75% chance of playing",
+      "status": "a",
+      "news": "",
       "news_added": "2026-12-23T16:00:06.338678Z"
     },
     "184": {
@@ -1830,9 +1830,9 @@
       "web_name": "Yirenkyi",
       "team": "COV",
       "now_cost": 46,
-      "status": "a",
-      "news": "",
-      "news_added": "2026-11-19T19:00:05.972580Z"
+      "status": "s",
+      "news": "Suspended until 2 Jan",
+      "news_added": "2026-12-27T16:00:07.032676Z"
     },
     "584": {
       "web_name": "Hamer",
@@ -4814,8 +4814,8 @@
       "web_name": "McAtee",
       "team": "NFO",
       "now_cost": 55,
-      "status": "d",
-      "news": "Hamstring injury - 75% chance of playing",
+      "status": "a",
+      "news": "",
       "news_added": "2026-12-02T20:00:06.129898Z"
     },
     "487": {
@@ -5515,7 +5515,7 @@
       "news_added": null
     }
   },
-  "last_snapshot_at": "2026-12-27T09:04:39.119621+00:00",
+  "last_snapshot_at": "2026-12-27T16:24:58.154784+00:00",
   "recapped_events": [
     1,
     2,
@@ -5553,6 +5553,44 @@
       "image_path": "assets/generated/injury_batch_1_ac9c95776042.png",
       "caption": "\ud83d\udea8 INJURY UPDATES (1):\n\n\ud83d\udea8 Thiaw (NEW) - doubtful: \"Head injury - 75% chance of playing\"\n\nRisk it, or play it safe this week? #FPL #FPLTwitter #FPLFamily #FantasyFootball\n\nFollow for the next one.",
       "created_at": "2026-12-27T09:04:39.176687+00:00",
+      "auto": true
+    },
+    {
+      "key": "status:575:2026-12-27T16:00:07.032676Z",
+      "story": {
+        "type": "status_change",
+        "key": "status:575:2026-12-27T16:00:07.032676Z",
+        "pid": "575",
+        "player": "Yirenkyi",
+        "team": "COV",
+        "status": "suspended",
+        "news": "Suspended until 2 Jan",
+        "category": "suspension"
+      },
+      "image_path": "assets/generated/status_575_2026-12-27T16_00_07.032676Z.png",
+      "caption": "\ud83d\udfe5 SUSPENDED: Yirenkyi (COV) is suspended.\n\"Suspended until 2 Jan\"\n\nWho's covering for him while he's out? #FPL #FantasyPremierLeague #FantasyFootball #FPLFamily\n\nFollow for the next one.",
+      "created_at": "2026-12-27T16:24:58.212238+00:00",
+      "auto": true
+    },
+    {
+      "key": "injury_batch:1:74cbd2c215c2",
+      "story": {
+        "type": "injury_batch",
+        "key": "injury_batch:1:74cbd2c215c2",
+        "injuries": [
+          {
+            "pid": "165",
+            "player": "Jo\u00e3o Pedro",
+            "team": "CHE",
+            "status": "doubtful",
+            "news": "Unspecified injury - 75% chance of playing",
+            "category": "injury"
+          }
+        ]
+      },
+      "image_path": "assets/generated/injury_batch_1_74cbd2c215c2.png",
+      "caption": "\ud83d\udea8 INJURY UPDATES (1):\n\n\ud83d\udea8 Jo\u00e3o Pedro (CHE) - doubtful: \"Unspecified injury - 75% chance of playing\"\n\nBench him or bank on a late fitness call? #FPL #FantasyFootball #FPLTips #FPLFamily\n\nIs your team any good? Free AI rating: fantasycoach.org/rate-my-team",
+      "created_at": "2026-12-27T16:24:58.257019+00:00",
       "auto": true
     }
   ],
