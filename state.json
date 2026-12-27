@@ -5535,94 +5535,6 @@
   ],
   "pending": [
     {
-      "key": "status:61:2026-12-26T16:30:06.788154Z",
-      "story": {
-        "type": "status_change",
-        "key": "status:61:2026-12-26T16:30:06.788154Z",
-        "pid": "61",
-        "player": "Truffert",
-        "team": "BOU",
-        "status": "suspended",
-        "news": "Suspended until 2 Jan",
-        "category": "suspension"
-      },
-      "image_path": "assets/generated/status_61_2026-12-26T16_30_06.788154Z.png",
-      "caption": "\ud83d\udfe5 SUSPENDED: Truffert (BOU) is suspended.\n\"Suspended until 2 Jan\"\n\nWho's covering for him while he's out? #FPL #FantasyPremierLeague #PremierLeague #FantasyFootball\n\nFollow for the next one.",
-      "created_at": "2026-12-26T19:11:45.744956+00:00",
-      "auto": true
-    },
-    {
-      "key": "status:638:2026-12-26T18:30:07.088281Z",
-      "story": {
-        "type": "status_change",
-        "key": "status:638:2026-12-26T18:30:07.088281Z",
-        "pid": "638",
-        "player": "Norton-Cuffy",
-        "team": "HUL",
-        "status": "suspended",
-        "news": "Suspended until 2 Jan",
-        "category": "suspension"
-      },
-      "image_path": "assets/generated/status_638_2026-12-26T18_30_07.088281Z.png",
-      "caption": "\ud83d\udfe5 SUSPENDED: Norton-Cuffy (HUL) is suspended.\n\"Suspended until 2 Jan\"\n\nCostly ban, or no big loss for his side? #FPL #FPLTips #FPLTwitter #FantasyPremierLeague\n\nAsk SIA, our free AI FPL coach, about your team: fantasycoach.org",
-      "created_at": "2026-12-26T19:11:45.803976+00:00",
-      "auto": true
-    },
-    {
-      "key": "status:551:2026-12-26T16:00:06.739632Z",
-      "story": {
-        "type": "status_change",
-        "key": "status:551:2026-12-26T16:00:06.739632Z",
-        "pid": "551",
-        "player": "N.Angulo",
-        "team": "SUN",
-        "status": "suspended",
-        "news": "Suspended until 2 Jan",
-        "category": "suspension"
-      },
-      "image_path": "assets/generated/status_551_2026-12-26T16_00_06.739632Z.png",
-      "caption": "\ud83d\udfe5 SUSPENDED: N.Angulo (SUN) is suspended.\n\"Suspended until 2 Jan\"\n\nCostly ban, or no big loss for his side? #FPL #FPLTwitter #FantasyFootball #FPLCommunity\n\nTurn on notifications to catch these as they land.",
-      "created_at": "2026-12-26T19:11:45.864082+00:00",
-      "auto": true
-    },
-    {
-      "key": "injury_batch:3:d1a1994eaa15",
-      "story": {
-        "type": "injury_batch",
-        "key": "injury_batch:3:d1a1994eaa15",
-        "injuries": [
-          {
-            "pid": "627",
-            "player": "Barcola",
-            "team": "LIV",
-            "status": "doubtful",
-            "news": "Unspecified injury - 75% chance of playing",
-            "category": "injury"
-          },
-          {
-            "pid": "367",
-            "player": "Gakpo",
-            "team": "LIV",
-            "status": "doubtful",
-            "news": "Unspecified injury - 75% chance of playing",
-            "category": "injury"
-          },
-          {
-            "pid": "586",
-            "player": "Mendy",
-            "team": "HUL",
-            "status": "doubtful",
-            "news": "Thigh injury - 75% chance of playing",
-            "category": "injury"
-          }
-        ]
-      },
-      "image_path": "assets/generated/injury_batch_3_d1a1994eaa15.png",
-      "caption": "\ud83d\udea8 INJURY UPDATES (3):\n\n\ud83d\udea8 Barcola (LIV) - doubtful: \"Unspecified injury - 75% chance of playing\"\n\ud83d\udea8 Gakpo (LIV) - doubtful: \"Unspecified injury - 75% chance of playing\"\n\ud83d\udea8 Mendy (HUL) - doubtful: \"Thigh injury - 75% chance of playing\"\n\nTime for a transfer, or riding it out? #FPL #FantasyPremierLeague #FPLFamily #FPLTips\n\nFollow for the next one.",
-      "created_at": "2026-12-26T19:11:45.924684+00:00",
-      "auto": true
-    },
-    {
       "key": "status:238:2026-12-26T22:30:05.992933Z",
       "story": {
         "type": "status_change",
@@ -6053,7 +5965,11 @@
     "sia_captains:17",
     "sia_differentials:17",
     "deadline:17:24h",
-    "injury_batch:1:a9334987ece7"
+    "injury_batch:1:a9334987ece7",
+    "status:61:2026-12-26T16:30:06.788154Z",
+    "status:638:2026-12-26T18:30:07.088281Z",
+    "status:551:2026-12-26T16:00:06.739632Z",
+    "injury_batch:3:d1a1994eaa15"
   ],
   "post_log": [
     {
