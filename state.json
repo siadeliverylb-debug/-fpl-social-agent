@@ -5535,86 +5535,6 @@
   ],
   "pending": [
     {
-      "key": "status:238:2026-12-26T22:30:05.992933Z",
-      "story": {
-        "type": "status_change",
-        "key": "status:238:2026-12-26T22:30:05.992933Z",
-        "pid": "238",
-        "player": "Grealish",
-        "team": "EVE",
-        "status": "not in squad",
-        "news": "Ineligible to face parent club - Expected back 1 Jan",
-        "category": "availability"
-      },
-      "image_path": "assets/generated/status_238_2026-12-26T22_30_05.992933Z.png",
-      "caption": "\u2139\ufe0f AVAILABILITY UPDATE: Grealish (EVE) is not in squad.\n\"Ineligible to face parent club - Expected back 1 Jan\"\n\nBench him or bank on a late fitness call? #FPL #FPLCommunity #PremierLeague #FPLFamily\n\nFollowing along? Hit follow so you don't miss what's next.",
-      "created_at": "2026-12-26T22:54:02.898779+00:00",
-      "auto": true
-    },
-    {
-      "key": "status:589:2026-12-26T19:30:06.574478Z",
-      "story": {
-        "type": "status_change",
-        "key": "status:589:2026-12-26T19:30:06.574478Z",
-        "pid": "589",
-        "player": "Gourna-Douath",
-        "team": "HUL",
-        "status": "suspended",
-        "news": "Suspended until 2 Jan",
-        "category": "suspension"
-      },
-      "image_path": "assets/generated/status_589_2026-12-26T19_30_06.574478Z.png",
-      "caption": "\ud83d\udfe5 SUSPENDED: Gourna-Douath (HUL) is suspended.\n\"Suspended until 2 Jan\"\n\nCostly ban, or no big loss for his side? #FPL #FPLCommunity #PremierLeague #FantasyPremierLeague\n\nRate your FPL team out of 10, free: fantasycoach.org/rate-my-team",
-      "created_at": "2026-12-26T22:54:02.957123+00:00",
-      "auto": true
-    },
-    {
-      "key": "status:358:2026-12-26T19:30:06.293423Z",
-      "story": {
-        "type": "status_change",
-        "key": "status:358:2026-12-26T19:30:06.293423Z",
-        "pid": "358",
-        "player": "Kerkez",
-        "team": "LIV",
-        "status": "suspended",
-        "news": "Suspended until 2 Jan",
-        "category": "suspension"
-      },
-      "image_path": "assets/generated/status_358_2026-12-26T19_30_06.293423Z.png",
-      "caption": "\ud83d\udfe5 SUSPENDED: Kerkez (LIV) is suspended.\n\"Suspended until 2 Jan\"\n\nCostly ban, or no big loss for his side? #FPL #FantasyFootball #FPLFamily #FPLCommunity\n\nMore like this on the feed -- give us a follow.",
-      "created_at": "2026-12-26T22:54:03.016932+00:00",
-      "auto": true
-    },
-    {
-      "key": "injury_batch:2:b5c9970b7149",
-      "story": {
-        "type": "injury_batch",
-        "key": "injury_batch:2:b5c9970b7149",
-        "injuries": [
-          {
-            "pid": "316",
-            "player": "Emersonn",
-            "team": "IPS",
-            "status": "doubtful",
-            "news": "Unspecified injury - 75% chance of playing",
-            "category": "injury"
-          },
-          {
-            "pid": "541",
-            "player": "Meunier",
-            "team": "SUN",
-            "status": "doubtful",
-            "news": "Muscular injury - 25% chance of playing",
-            "category": "injury"
-          }
-        ]
-      },
-      "image_path": "assets/generated/injury_batch_2_b5c9970b7149.png",
-      "caption": "\ud83d\udea8 INJURY UPDATES (2):\n\n\ud83d\udea8 Emersonn (IPS) - doubtful: \"Unspecified injury - 75% chance of playing\"\n\ud83d\udea8 Meunier (SUN) - doubtful: \"Muscular injury - 25% chance of playing\"\n\nBench him or bank on a late fitness call? #FPL #FPLCommunity #FPLFamily #FantasyFootball\n\nFollowing along? Hit follow so you don't miss what's next.",
-      "created_at": "2026-12-26T22:54:03.076882+00:00",
-      "auto": true
-    },
-    {
       "key": "injury_batch:1:ac9c95776042",
       "story": {
         "type": "injury_batch",
@@ -5990,7 +5910,11 @@
     "status:61:2026-12-26T16:30:06.788154Z",
     "status:638:2026-12-26T18:30:07.088281Z",
     "status:551:2026-12-26T16:00:06.739632Z",
-    "injury_batch:3:d1a1994eaa15"
+    "injury_batch:3:d1a1994eaa15",
+    "status:238:2026-12-26T22:30:05.992933Z",
+    "status:589:2026-12-26T19:30:06.574478Z",
+    "status:358:2026-12-26T19:30:06.293423Z",
+    "injury_batch:2:b5c9970b7149"
   ],
   "post_log": [
     {
