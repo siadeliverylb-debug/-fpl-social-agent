@@ -5552,133 +5552,6 @@
   ],
   "pending": [
     {
-      "key": "sia_captains:18",
-      "story": {
-        "type": "sia_captains",
-        "key": "sia_captains:18",
-        "gw": 18,
-        "intro": "Haaland is the clear Gameweek 18 captain: he's the only player projected above 6.5 points, and he scored again at Newcastle on Boxing Day. If you want a differential, Manchester United and Newcastle both play at home with an easy fixture rating of 2. Brighton's De Cuyper is the best-value option for anyone looking beyond attackers.",
-        "picks": [
-          {
-            "element": 411,
-            "web_name": "Haaland",
-            "team_short": "MCI",
-            "position": "FWD",
-            "price_m": 15.9,
-            "opponent": "at Everton (A)",
-            "reason": "He has 16 league goals and a form rating of 9.0, the best of anyone here. He also tops the Gameweek 18 projections at an estimated 6.8 points, even with a middling away fixture rated 3."
-          },
-          {
-            "element": 426,
-            "web_name": "B.Fernandes",
-            "team_short": "MUN",
-            "position": "MID",
-            "price_m": 11.7,
-            "opponent": "vs Sunderland (H)",
-            "reason": "He's on 7 goals and 5 assists with a form rating of 7.5. Sunderland at home is rated an easy 2, which helps push his projection to an estimated 6.0 points."
-          },
-          {
-            "element": 115,
-            "web_name": "De Cuyper",
-            "team_short": "BHA",
-            "position": "DEF",
-            "price_m": 5.8,
-            "opponent": "at Spurs (A)",
-            "reason": "He projects an estimated 6.3 points, the second-highest of any player this week, at just \u00a35.8m. He gets attacking returns as well as clean-sheet points, with 7 assists and 2 goals so far."
-          },
-          {
-            "element": 453,
-            "web_name": "Barnes",
-            "team_short": "NEW",
-            "position": "MID",
-            "price_m": 6.7,
-            "opponent": "vs Nott'm Forest (H)",
-            "reason": "He has 8 goals and 4 assists, and his form rating of 8.2 is second only to Haaland among these picks. Forest at home is rated an easy 2, giving him an estimated 5.6 points at only 26.8% ownership."
-          },
-          {
-            "element": 346,
-            "web_name": "Calvert-Lewin",
-            "team_short": "LEE",
-            "position": "FWD",
-            "price_m": 6.5,
-            "opponent": "at Hull City (A)",
-            "reason": "He has 9 league goals and is getting good chances, with an expected goals total of 10.19. That earns the \u00a36.5m striker an estimated 5.2 points at Hull, whose fixture is rated 3."
-          }
-        ],
-        "url": "https://fantasycoach.org/captain-picks"
-      },
-      "image_path": "assets/generated/sia_captains_18.png",
-      "caption": "\ud83e\udde0 SIA's GW18 captain picks, backed by the stats:\n\n1. Haaland (MCI, at Everton (A)) - He has 16 league goals and a form rating of 9.0, the best of anyone here. He also tops the Gameweek 18 projections at an estimated 6.8 points, even with a middling away fixture rated 3.\n\n2. B.Fernandes (MUN, vs Sunderland (H)) - He's on 7 goals and 5 assists with a form rating of 7.5. Sunderland at home is rated an easy 2, which helps push his projection to an estimated 6.0 points.\n\n3. De Cuyper (BHA, at Spurs (A)) - He projects an estimated 6.3 points, the second-highest of any player this week, at just \u00a35.8m. He gets attacking returns as well as clean-sheet points, with 7 assists and 2 goals so far.\n\n4. Barnes (NEW, vs Nott'm Forest (H)) - He has 8 goals and 4 assists, and his form rating of 8.2 is second only to Haaland among these picks. Forest at home is rated an easy 2, giving him an estimated 5.6 points at only 26.8% ownership.\n\n5. Calvert-Lewin (LEE, at Hull City (A)) - He has 9 league goals and is getting good chances, with an expected goals total of 10.19. That earns the \u00a36.5m striker an estimated 5.2 points at Hull, whose fixture is rated 3.\n\nFree AI advice for your own squad: https://fantasycoach.org/captain-picks\n\nWho's getting your armband? #FPL #FPLTips #FPLCommunity #FPLTwitter #GW18\n\nTurn on notifications to catch these as they land.",
-      "created_at": "2026-12-28T07:05:43.531588+00:00",
-      "auto": true
-    },
-    {
-      "key": "sia_differentials:18",
-      "story": {
-        "type": "sia_differentials",
-        "key": "sia_differentials:18",
-        "gw": 18,
-        "intro": "Gameweek 18 has no blanks or doubles, and most of the highest projections belong to heavily owned Brighton and Bournemouth players. Below 10% ownership, the best options are a goal-threat Bournemouth defender, Brighton's in-form Diego Gomez and some cheap attackers with good underlying numbers.",
-        "picks": [
-          {
-            "element": 566,
-            "web_name": "Silva",
-            "team_short": "BOU",
-            "position": "DEF",
-            "price_m": 5.3,
-            "ownership_percent": 7.8,
-            "opponent": "vs Crystal Palace (A)",
-            "reason": "His 5.1 projected points are the highest of any player owned by under 10% this week, and 2.81 xG is a lot of goal threat for a \u00a35.3m defender. He's on four yellows, so another booking before the end of Gameweek 19 brings a one-match ban."
-          },
-          {
-            "element": 127,
-            "web_name": "Gomez",
-            "team_short": "BHA",
-            "position": "MID",
-            "price_m": 5.1,
-            "ownership_percent": 7.0,
-            "opponent": "vs Spurs (A)",
-            "reason": "He's in strong form (6.2) with 4 goals and 5 assists, and he projects 4.9 points at Spurs. He's also the cheapest way into Brighton's attack without the suspension risk hanging over Gross."
-          },
-          {
-            "element": 86,
-            "web_name": "Lewis-Potter",
-            "team_short": "BRE",
-            "position": "MID",
-            "price_m": 5.7,
-            "ownership_percent": 4.7,
-            "opponent": "vs Coventry (A)",
-            "reason": "Owned by just 4.7%, he has 5 goals and 2.15 xA this season and projects 4.6 points against Coventry."
-          },
-          {
-            "element": 236,
-            "web_name": "Dewsbury-Hall",
-            "team_short": "EVE",
-            "position": "MID",
-            "price_m": 6.6,
-            "ownership_percent": 6.1,
-            "opponent": "vs Man City (H)",
-            "reason": "He still projects 4.6 points even though City are the opponents. That comes from 1,501 minutes so far and 13 bonus points, one of the best bonus tallies in this group."
-          },
-          {
-            "element": 183,
-            "web_name": "Rudoni",
-            "team_short": "COV",
-            "position": "MID",
-            "price_m": 5.0,
-            "ownership_percent": 3.4,
-            "opponent": "vs Brentford (H)",
-            "reason": "For \u00a35.0m he has 6.3 combined xG and xA and an ICT index of 113.5, and he projects 4.2 points at home to Brentford. Coventry play Chelsea on 27 Dec, so check for any knock from that game before buying."
-          }
-        ],
-        "url": "https://fantasycoach.org/differentials"
-      },
-      "image_path": "assets/generated/sia_differentials_18.png",
-      "caption": "\ud83d\udc8e SIA's GW18 differentials -- under 10% owned, strong numbers:\n\n1. Silva (BOU, vs Crystal Palace (A), 7.8% owned) - His 5.1 projected points are the highest of any player owned by under 10% this week, and 2.81 xG is a lot of goal threat for a \u00a35.3m defender. He's on four yellows, so another booking before the end of Gameweek 19 brings a one-match ban.\n\n2. Gomez (BHA, vs Spurs (A), 7.0% owned) - He's in strong form (6.2) with 4 goals and 5 assists, and he projects 4.9 points at Spurs. He's also the cheapest way into Brighton's attack without the suspension risk hanging over Gross.\n\n3. Lewis-Potter (BRE, vs Coventry (A), 4.7% owned) - Owned by just 4.7%, he has 5 goals and 2.15 xA this season and projects 4.6 points against Coventry.\n\n4. Dewsbury-Hall (EVE, vs Man City (H), 6.1% owned) - He still projects 4.6 points even though City are the opponents. That comes from 1,501 minutes so far and 13 bonus points, one of the best bonus tallies in this group.\n\n5. Rudoni (COV, vs Brentford (H), 3.4% owned) - For \u00a35.0m he has 6.3 combined xG and xA and an ICT index of 113.5, and he projects 4.2 points at home to Brentford. Coventry play Chelsea on 27 Dec, so check for any knock from that game before buying.\n\nFree AI advice for your own squad: https://fantasycoach.org/differentials\n\nBrave enough to go against the crowd? #FPL #FPLCommunity #FPLFamily #FPLTips #GW18\n\nFollow for the next one.",
-      "created_at": "2026-12-28T07:05:43.579977+00:00",
-      "auto": true
-    },
-    {
       "key": "injury_batch:3:dd9c59bfc556",
       "story": {
         "type": "injury_batch",
@@ -6093,7 +5966,9 @@
     "injury_batch:1:ac9c95776042",
     "status:575:2026-12-27T16:00:07.032676Z",
     "injury_batch:1:74cbd2c215c2",
-    "injury_batch:3:e9751b2a0fe2"
+    "injury_batch:3:e9751b2a0fe2",
+    "sia_captains:18",
+    "sia_differentials:18"
   ],
   "post_log": [
     {
