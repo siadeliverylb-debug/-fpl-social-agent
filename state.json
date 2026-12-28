@@ -5551,43 +5551,6 @@
   ],
   "pending": [
     {
-      "key": "injury_batch:3:e9751b2a0fe2",
-      "story": {
-        "type": "injury_batch",
-        "key": "injury_batch:3:e9751b2a0fe2",
-        "injuries": [
-          {
-            "pid": "428",
-            "player": "Cunha",
-            "team": "MUN",
-            "status": "doubtful",
-            "news": "Unspecified injury - 75% chance of playing",
-            "category": "injury"
-          },
-          {
-            "pid": "415",
-            "player": "Dorgu",
-            "team": "MUN",
-            "status": "doubtful",
-            "news": "Knock - 75% chance of playing",
-            "category": "injury"
-          },
-          {
-            "pid": "165",
-            "player": "Jo\u00e3o Pedro",
-            "team": "CHE",
-            "status": "doubtful",
-            "news": "Knee injury - 75% chance of playing",
-            "category": "injury"
-          }
-        ]
-      },
-      "image_path": "assets/generated/injury_batch_3_e9751b2a0fe2.png",
-      "caption": "\ud83d\udea8 INJURY UPDATES (3):\n\n\ud83d\udea8 Cunha (MUN) - doubtful: \"Unspecified injury - 75% chance of playing\"\n\ud83d\udea8 Dorgu (MUN) - doubtful: \"Knock - 75% chance of playing\"\n\ud83d\udea8 Jo\u00e3o Pedro (CHE) - doubtful: \"Knee injury - 75% chance of playing\"\n\nBench him or bank on a late fitness call? #FPL #FantasyFootball #FPLTips #FPLTwitter\n\nFollowing along? Hit follow so you don't miss what's next.",
-      "created_at": "2026-12-27T20:50:14.655457+00:00",
-      "auto": true
-    },
-    {
       "key": "sia_captains:18",
       "story": {
         "type": "sia_captains",
@@ -6076,7 +6039,8 @@
     "injury_batch:2:b5c9970b7149",
     "injury_batch:1:ac9c95776042",
     "status:575:2026-12-27T16:00:07.032676Z",
-    "injury_batch:1:74cbd2c215c2"
+    "injury_batch:1:74cbd2c215c2",
+    "injury_batch:3:e9751b2a0fe2"
   ],
   "post_log": [
     {
