@@ -95,7 +95,7 @@
       "team": "ARS",
       "now_cost": 94,
       "status": "i",
-      "news": "Thigh injury - Expected back 30 Dec",
+      "news": "Thigh injury - Expected back 2 Jan",
       "news_added": "2026-10-21T20:30:09.540957Z"
     },
     "13": {
@@ -2702,8 +2702,8 @@
       "web_name": "Coyle",
       "team": "HUL",
       "now_cost": 40,
-      "status": "i",
-      "news": "Concussion - Expected back 29 Dec",
+      "status": "d",
+      "news": "Concussion - 25% chance of playing",
       "news_added": "2026-12-23T12:00:06.636171Z"
     },
     "281": {
@@ -4678,9 +4678,9 @@
       "web_name": "Mu\u00f1oz",
       "team": "NFO",
       "now_cost": 52,
-      "status": "a",
-      "news": "",
-      "news_added": null
+      "status": "d",
+      "news": "Knee injury - 75% chance of playing",
+      "news_added": "2026-12-28T16:00:06.571461Z"
     },
     "467": {
       "web_name": "Sels",
@@ -4742,9 +4742,9 @@
       "web_name": "Jair Cunha",
       "team": "NFO",
       "now_cost": 44,
-      "status": "a",
-      "news": "",
-      "news_added": "2026-09-12T14:00:09.724349Z"
+      "status": "d",
+      "news": "Knee injury - 75% chance of playing",
+      "news_added": "2026-12-28T11:00:07.441291Z"
     },
     "475": {
       "web_name": "Savona",
@@ -4886,9 +4886,9 @@
       "web_name": "Schlager",
       "team": "NFO",
       "now_cost": 49,
-      "status": "a",
-      "news": "",
-      "news_added": "2026-11-15T17:00:06.045512Z"
+      "status": "d",
+      "news": "Knee injury - 75% chance of playing",
+      "news_added": "2026-12-28T16:00:06.987772Z"
     },
     "581": {
       "web_name": "Diomande",
@@ -4982,9 +4982,9 @@
       "web_name": "Dubravka",
       "team": "TOT",
       "now_cost": 38,
-      "status": "a",
-      "news": "",
-      "news_added": null
+      "status": "i",
+      "news": "Unspecified injury - Expected back 3 Jan",
+      "news_added": "2026-12-28T16:00:06.892853Z"
     },
     "498": {
       "web_name": "Senesi",
@@ -5531,7 +5531,7 @@
       "news_added": null
     }
   },
-  "last_snapshot_at": "2026-12-28T07:05:43.471176+00:00",
+  "last_snapshot_at": "2026-12-28T17:59:02.532766+00:00",
   "recapped_events": [
     1,
     2,
@@ -5547,7 +5547,8 @@
     12,
     13,
     14,
-    15
+    15,
+    16
   ],
   "pending": [
     {
@@ -5675,6 +5676,58 @@
       "image_path": "assets/generated/sia_differentials_18.png",
       "caption": "\ud83d\udc8e SIA's GW18 differentials -- under 10% owned, strong numbers:\n\n1. Silva (BOU, vs Crystal Palace (A), 7.8% owned) - His 5.1 projected points are the highest of any player owned by under 10% this week, and 2.81 xG is a lot of goal threat for a \u00a35.3m defender. He's on four yellows, so another booking before the end of Gameweek 19 brings a one-match ban.\n\n2. Gomez (BHA, vs Spurs (A), 7.0% owned) - He's in strong form (6.2) with 4 goals and 5 assists, and he projects 4.9 points at Spurs. He's also the cheapest way into Brighton's attack without the suspension risk hanging over Gross.\n\n3. Lewis-Potter (BRE, vs Coventry (A), 4.7% owned) - Owned by just 4.7%, he has 5 goals and 2.15 xA this season and projects 4.6 points against Coventry.\n\n4. Dewsbury-Hall (EVE, vs Man City (H), 6.1% owned) - He still projects 4.6 points even though City are the opponents. That comes from 1,501 minutes so far and 13 bonus points, one of the best bonus tallies in this group.\n\n5. Rudoni (COV, vs Brentford (H), 3.4% owned) - For \u00a35.0m he has 6.3 combined xG and xA and an ICT index of 113.5, and he projects 4.2 points at home to Brentford. Coventry play Chelsea on 27 Dec, so check for any knock from that game before buying.\n\nFree AI advice for your own squad: https://fantasycoach.org/differentials\n\nBrave enough to go against the crowd? #FPL #FPLCommunity #FPLFamily #FPLTips #GW18\n\nFollow for the next one.",
       "created_at": "2026-12-28T07:05:43.579977+00:00",
+      "auto": true
+    },
+    {
+      "key": "injury_batch:3:dd9c59bfc556",
+      "story": {
+        "type": "injury_batch",
+        "key": "injury_batch:3:dd9c59bfc556",
+        "injuries": [
+          {
+            "pid": "497",
+            "player": "Dubravka",
+            "team": "TOT",
+            "status": "injured",
+            "news": "Unspecified injury - Expected back 3 Jan",
+            "category": "injury"
+          },
+          {
+            "pid": "201",
+            "player": "Mu\u00f1oz",
+            "team": "NFO",
+            "status": "doubtful",
+            "news": "Knee injury - 75% chance of playing",
+            "category": "injury"
+          },
+          {
+            "pid": "558",
+            "player": "Schlager",
+            "team": "NFO",
+            "status": "doubtful",
+            "news": "Knee injury - 75% chance of playing",
+            "category": "injury"
+          }
+        ]
+      },
+      "image_path": "assets/generated/injury_batch_3_dd9c59bfc556.png",
+      "caption": "\ud83d\udea8 INJURY UPDATES (3):\n\n\ud83d\udea8 Dubravka (TOT) - injured: \"Unspecified injury - Expected back 3 Jan\"\n\ud83d\udea8 Mu\u00f1oz (NFO) - doubtful: \"Knee injury - 75% chance of playing\"\n\ud83d\udea8 Schlager (NFO) - doubtful: \"Knee injury - 75% chance of playing\"\n\nRisk it, or play it safe this week? #FPL #FPLCommunity #FPLFamily #FPLTwitter\n\nMore like this on the feed -- give us a follow.",
+      "created_at": "2026-12-28T17:59:02.608919+00:00",
+      "auto": true
+    },
+    {
+      "key": "recap:17",
+      "story": {
+        "type": "gw_recap",
+        "key": "recap:17",
+        "gw": 17,
+        "most_captained": "Haaland",
+        "highest_score": 136,
+        "most_selected": "Haaland"
+      },
+      "image_path": "assets/generated/recap_17.png",
+      "caption": "\ud83d\udd25 GW17 is in the books. Top score: 136 pts. Most captained: Haaland.\n\nBeat it, matched it, or fell short? #FPL #PremierLeague #FPLCommunity #FPLFamily\n\nFree AI advice for your own squad: fantasycoach.org",
+      "created_at": "2026-12-28T17:59:02.674023+00:00",
       "auto": true
     }
   ],
