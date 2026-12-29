@@ -5552,74 +5552,6 @@
   ],
   "pending": [
     {
-      "key": "recap:17",
-      "story": {
-        "type": "gw_recap",
-        "key": "recap:17",
-        "gw": 17,
-        "most_captained": "Haaland",
-        "highest_score": 136,
-        "most_selected": "Haaland"
-      },
-      "image_path": "assets/generated/recap_17.png",
-      "caption": "\ud83d\udd25 GW17 is in the books. Top score: 136 pts. Most captained: Haaland.\n\nBeat it, matched it, or fell short? #FPL #PremierLeague #FPLCommunity #FPLFamily\n\nFree AI advice for your own squad: fantasycoach.org",
-      "created_at": "2026-12-28T17:59:02.674023+00:00",
-      "auto": true
-    },
-    {
-      "key": "injury_batch:5:81b822fb9c8b",
-      "story": {
-        "type": "injury_batch",
-        "key": "injury_batch:5:81b822fb9c8b",
-        "injuries": [
-          {
-            "pid": "495",
-            "player": "Austin",
-            "team": "TOT",
-            "status": "injured",
-            "news": "Calf injury - Unknown return date",
-            "category": "injury"
-          },
-          {
-            "pid": "97",
-            "player": "Jensen",
-            "team": "BRE",
-            "status": "injured",
-            "news": "Knock - Unknown return date",
-            "category": "injury"
-          },
-          {
-            "pid": "430",
-            "player": "Mount",
-            "team": "MUN",
-            "status": "doubtful",
-            "news": "Unspecified injury - 75% chance of playing",
-            "category": "injury"
-          },
-          {
-            "pid": "152",
-            "player": "Palestra",
-            "team": "CHE",
-            "status": "injured",
-            "news": "Unspecified injury - Unknown return date",
-            "category": "injury"
-          },
-          {
-            "pid": "440",
-            "player": "Zirkzee",
-            "team": "MUN",
-            "status": "doubtful",
-            "news": "Illness - 75% chance of playing",
-            "category": "injury"
-          }
-        ]
-      },
-      "image_path": "assets/generated/injury_batch_5_81b822fb9c8b.png",
-      "caption": "\ud83d\udea8 INJURY UPDATES (5):\n\n\ud83d\udea8 Austin (TOT) - injured: \"Calf injury - Unknown return date\"\n\ud83d\udea8 Jensen (BRE) - injured: \"Knock - Unknown return date\"\n\ud83d\udea8 Mount (MUN) - doubtful: \"Unspecified injury - 75% chance of playing\"\n\ud83d\udea8 Palestra (CHE) - injured: \"Unspecified injury - Unknown return date\"\n\ud83d\udea8 Zirkzee (MUN) - doubtful: \"Illness - 75% chance of playing\"\n\nDoes this wreck your GW plan? #FPL #FantasyPremierLeague #FPLCommunity #FPLTips\n\nFollow for the next one.",
-      "created_at": "2026-12-29T16:52:04.563799+00:00",
-      "auto": true
-    },
-    {
       "key": "status:401:2026-12-29T22:00:07.320463Z",
       "story": {
         "type": "status_change",
@@ -6033,7 +5965,9 @@
     "sia_differentials:18",
     "injury_batch:3:dd9c59bfc556",
     "deadline:18:24h",
-    "deadline:18:2h"
+    "deadline:18:2h",
+    "recap:17",
+    "injury_batch:5:81b822fb9c8b"
   ],
   "post_log": [
     {
