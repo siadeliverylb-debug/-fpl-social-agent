@@ -5552,43 +5552,6 @@
   ],
   "pending": [
     {
-      "key": "injury_batch:3:dd9c59bfc556",
-      "story": {
-        "type": "injury_batch",
-        "key": "injury_batch:3:dd9c59bfc556",
-        "injuries": [
-          {
-            "pid": "497",
-            "player": "Dubravka",
-            "team": "TOT",
-            "status": "injured",
-            "news": "Unspecified injury - Expected back 3 Jan",
-            "category": "injury"
-          },
-          {
-            "pid": "201",
-            "player": "Mu\u00f1oz",
-            "team": "NFO",
-            "status": "doubtful",
-            "news": "Knee injury - 75% chance of playing",
-            "category": "injury"
-          },
-          {
-            "pid": "558",
-            "player": "Schlager",
-            "team": "NFO",
-            "status": "doubtful",
-            "news": "Knee injury - 75% chance of playing",
-            "category": "injury"
-          }
-        ]
-      },
-      "image_path": "assets/generated/injury_batch_3_dd9c59bfc556.png",
-      "caption": "\ud83d\udea8 INJURY UPDATES (3):\n\n\ud83d\udea8 Dubravka (TOT) - injured: \"Unspecified injury - Expected back 3 Jan\"\n\ud83d\udea8 Mu\u00f1oz (NFO) - doubtful: \"Knee injury - 75% chance of playing\"\n\ud83d\udea8 Schlager (NFO) - doubtful: \"Knee injury - 75% chance of playing\"\n\nRisk it, or play it safe this week? #FPL #FPLCommunity #FPLFamily #FPLTwitter\n\nMore like this on the feed -- give us a follow.",
-      "created_at": "2026-12-28T17:59:02.608919+00:00",
-      "auto": true
-    },
-    {
       "key": "recap:17",
       "story": {
         "type": "gw_recap",
@@ -5982,7 +5945,8 @@
     "injury_batch:1:74cbd2c215c2",
     "injury_batch:3:e9751b2a0fe2",
     "sia_captains:18",
-    "sia_differentials:18"
+    "sia_differentials:18",
+    "injury_batch:3:dd9c59bfc556"
   ],
   "post_log": [
     {
