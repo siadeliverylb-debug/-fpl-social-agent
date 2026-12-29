@@ -5618,20 +5618,6 @@
       "caption": "\ud83d\udea8 INJURY UPDATES (5):\n\n\ud83d\udea8 Austin (TOT) - injured: \"Calf injury - Unknown return date\"\n\ud83d\udea8 Jensen (BRE) - injured: \"Knock - Unknown return date\"\n\ud83d\udea8 Mount (MUN) - doubtful: \"Unspecified injury - 75% chance of playing\"\n\ud83d\udea8 Palestra (CHE) - injured: \"Unspecified injury - Unknown return date\"\n\ud83d\udea8 Zirkzee (MUN) - doubtful: \"Illness - 75% chance of playing\"\n\nDoes this wreck your GW plan? #FPL #FantasyPremierLeague #FPLCommunity #FPLTips\n\nFollow for the next one.",
       "created_at": "2026-12-29T16:52:04.563799+00:00",
       "auto": true
-    },
-    {
-      "key": "deadline:18:2h",
-      "story": {
-        "type": "deadline_reminder",
-        "key": "deadline:18:2h",
-        "gw": 18,
-        "bucket": "2h",
-        "hours_until": 1.1
-      },
-      "image_path": "assets/generated/deadline_18_2h.png",
-      "caption": "\u23f0 GW18 deadline in 2h! Last chance to make your move.\n\n#FPL #FPLTips #FPLTwitter #FPLCommunity\n\nTurn on notifications to catch these as they land.",
-      "created_at": "2026-12-29T16:52:04.611244+00:00",
-      "auto": true
     }
   ],
   "handled_keys": [
@@ -6000,7 +5986,8 @@
     "sia_captains:18",
     "sia_differentials:18",
     "injury_batch:3:dd9c59bfc556",
-    "deadline:18:24h"
+    "deadline:18:24h",
+    "deadline:18:2h"
   ],
   "post_log": [
     {
