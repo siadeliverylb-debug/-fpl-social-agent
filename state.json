@@ -2150,8 +2150,8 @@
       "web_name": "Chilwell",
       "team": "CRY",
       "now_cost": 43,
-      "status": "i",
-      "news": "Calf injury - Unknown return date",
+      "status": "d",
+      "news": "Calf injury - 50% chance of playing",
       "news_added": "2026-12-20T16:00:07.509779Z"
     },
     "644": {
@@ -2294,8 +2294,8 @@
       "web_name": "Grealish",
       "team": "EVE",
       "now_cost": 65,
-      "status": "n",
-      "news": "Ineligible to face parent club - Expected back 1 Jan",
+      "status": "a",
+      "news": "",
       "news_added": "2026-12-26T22:30:05.992933Z"
     },
     "239": {
@@ -2718,8 +2718,8 @@
       "web_name": "Giles",
       "team": "HUL",
       "now_cost": 40,
-      "status": "d",
-      "news": "Calf injury - 50% chance of playing",
+      "status": "a",
+      "news": "",
       "news_added": "2026-12-17T22:00:06.258956Z"
     },
     "283": {
@@ -2926,8 +2926,8 @@
       "web_name": "Gourna-Douath",
       "team": "HUL",
       "now_cost": 49,
-      "status": "s",
-      "news": "Suspended until 2 Jan",
+      "status": "a",
+      "news": "",
       "news_added": "2026-12-26T19:30:06.574478Z"
     },
     "617": {
@@ -2958,8 +2958,8 @@
       "web_name": "Norton-Cuffy",
       "team": "HUL",
       "now_cost": 39,
-      "status": "s",
-      "news": "Suspended until 2 Jan",
+      "status": "a",
+      "news": "",
       "news_added": "2026-12-26T18:30:07.088281Z"
     },
     "642": {
@@ -3310,8 +3310,8 @@
       "web_name": "Gudmundsson",
       "team": "LEE",
       "now_cost": 45,
-      "status": "d",
-      "news": "Groin injury - 50% chance of playing",
+      "status": "a",
+      "news": "",
       "news_added": "2026-12-23T14:30:06.427147Z"
     },
     "332": {
@@ -3342,8 +3342,8 @@
       "web_name": "Stach",
       "team": "LEE",
       "now_cost": 59,
-      "status": "d",
-      "news": "Knock - 50% chance of playing",
+      "status": "a",
+      "news": "",
       "news_added": "2026-12-23T14:30:06.433985Z"
     },
     "336": {
@@ -4934,9 +4934,9 @@
       "web_name": "Marmoush",
       "team": "TOT",
       "now_cost": 70,
-      "status": "a",
-      "news": "",
-      "news_added": "2026-10-19T22:30:08.721497Z"
+      "status": "n",
+      "news": "Ineligible to face parent club - Expected back 6 Jan",
+      "news_added": "2026-12-29T22:00:07.320463Z"
     },
     "403": {
       "web_name": "S\u00e1vio",
@@ -4950,9 +4950,9 @@
       "web_name": "Tonali",
       "team": "TOT",
       "now_cost": 51,
-      "status": "a",
-      "news": "",
-      "news_added": "2026-12-14T20:30:05.733564Z"
+      "status": "d",
+      "news": "Illness - 75% chance of playing",
+      "news_added": "2026-12-29T19:00:06.689901Z"
     },
     "494": {
       "web_name": "Vicario",
@@ -5086,9 +5086,9 @@
       "web_name": "Kudus",
       "team": "TOT",
       "now_cost": 64,
-      "status": "a",
-      "news": "",
-      "news_added": "2026-07-23T12:01:23.848657Z"
+      "status": "d",
+      "news": "Knee injury - 75% chance of playing",
+      "news_added": "2026-12-29T19:00:06.755876Z"
     },
     "513": {
       "web_name": "Xavi",
@@ -5531,7 +5531,7 @@
       "news_added": null
     }
   },
-  "last_snapshot_at": "2026-12-29T16:52:04.503891+00:00",
+  "last_snapshot_at": "2026-12-29T22:30:53.040678+00:00",
   "recapped_events": [
     1,
     2,
@@ -5617,6 +5617,52 @@
       "image_path": "assets/generated/injury_batch_5_81b822fb9c8b.png",
       "caption": "\ud83d\udea8 INJURY UPDATES (5):\n\n\ud83d\udea8 Austin (TOT) - injured: \"Calf injury - Unknown return date\"\n\ud83d\udea8 Jensen (BRE) - injured: \"Knock - Unknown return date\"\n\ud83d\udea8 Mount (MUN) - doubtful: \"Unspecified injury - 75% chance of playing\"\n\ud83d\udea8 Palestra (CHE) - injured: \"Unspecified injury - Unknown return date\"\n\ud83d\udea8 Zirkzee (MUN) - doubtful: \"Illness - 75% chance of playing\"\n\nDoes this wreck your GW plan? #FPL #FantasyPremierLeague #FPLCommunity #FPLTips\n\nFollow for the next one.",
       "created_at": "2026-12-29T16:52:04.563799+00:00",
+      "auto": true
+    },
+    {
+      "key": "status:401:2026-12-29T22:00:07.320463Z",
+      "story": {
+        "type": "status_change",
+        "key": "status:401:2026-12-29T22:00:07.320463Z",
+        "pid": "401",
+        "player": "Marmoush",
+        "team": "TOT",
+        "status": "not in squad",
+        "news": "Ineligible to face parent club - Expected back 6 Jan",
+        "category": "availability"
+      },
+      "image_path": "assets/generated/status_401_2026-12-29T22_00_07.320463Z.png",
+      "caption": "\u2139\ufe0f AVAILABILITY UPDATE: Marmoush (TOT) is not in squad.\n\"Ineligible to face parent club - Expected back 6 Jan\"\n\nBench him or bank on a late fitness call? #FPL #FantasyPremierLeague #FPLCommunity #FPLTips\n\nMore like this on the feed -- give us a follow.",
+      "created_at": "2026-12-29T22:30:53.108825+00:00",
+      "auto": true
+    },
+    {
+      "key": "injury_batch:2:99dd5b3c22ec",
+      "story": {
+        "type": "injury_batch",
+        "key": "injury_batch:2:99dd5b3c22ec",
+        "injuries": [
+          {
+            "pid": "512",
+            "player": "Kudus",
+            "team": "TOT",
+            "status": "doubtful",
+            "news": "Knee injury - 75% chance of playing",
+            "category": "injury"
+          },
+          {
+            "pid": "455",
+            "player": "Tonali",
+            "team": "TOT",
+            "status": "doubtful",
+            "news": "Illness - 75% chance of playing",
+            "category": "injury"
+          }
+        ]
+      },
+      "image_path": "assets/generated/injury_batch_2_99dd5b3c22ec.png",
+      "caption": "\ud83d\udea8 INJURY UPDATES (2):\n\n\ud83d\udea8 Kudus (TOT) - doubtful: \"Knee injury - 75% chance of playing\"\n\ud83d\udea8 Tonali (TOT) - doubtful: \"Illness - 75% chance of playing\"\n\nHow are you covering this one? #FPL #FPLTips #FPLTwitter #FPLCommunity\n\nFollow for the next one.",
+      "created_at": "2026-12-29T22:30:53.160828+00:00",
       "auto": true
     }
   ],
