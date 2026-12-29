@@ -294,8 +294,8 @@
       "web_name": "Lindel\u00f6f",
       "team": "AVL",
       "now_cost": 45,
-      "status": "i",
-      "news": "Hamstring injury - Expected back 2 Jan",
+      "status": "d",
+      "news": "Hamstring injury - 50% chance of playing",
       "news_added": "2026-12-13T18:00:05.153898Z"
     },
     "38": {
@@ -878,9 +878,9 @@
       "web_name": "Jensen",
       "team": "BRE",
       "now_cost": 54,
-      "status": "a",
-      "news": "",
-      "news_added": "2026-08-30T12:30:08.176795Z"
+      "status": "i",
+      "news": "Knock - Unknown return date",
+      "news_added": "2026-12-29T14:30:06.694813Z"
     },
     "98": {
       "web_name": "Janelt",
@@ -1414,9 +1414,9 @@
       "web_name": "Palestra",
       "team": "CHE",
       "now_cost": 52,
-      "status": "a",
-      "news": "",
-      "news_added": "2026-08-24T18:30:07.421239Z"
+      "status": "i",
+      "news": "Unspecified injury - Unknown return date",
+      "news_added": "2026-12-29T14:00:06.433547Z"
     },
     "154": {
       "web_name": "Palmer",
@@ -2702,8 +2702,8 @@
       "web_name": "Coyle",
       "team": "HUL",
       "now_cost": 40,
-      "status": "d",
-      "news": "Concussion - 25% chance of playing",
+      "status": "i",
+      "news": "Concussion - Expected back 2 Jan",
       "news_added": "2026-12-23T12:00:06.636171Z"
     },
     "281": {
@@ -3126,8 +3126,8 @@
       "web_name": "Emersonn",
       "team": "IPS",
       "now_cost": 53,
-      "status": "d",
-      "news": "Unspecified injury - 75% chance of playing",
+      "status": "a",
+      "news": "",
       "news_added": "2026-12-26T20:30:06.695036Z"
     },
     "317": {
@@ -3575,7 +3575,7 @@
       "team": "LIV",
       "now_cost": 64,
       "status": "d",
-      "news": "Knee injury - 25% chance of playing",
+      "news": "Knee injury - 50% chance of playing",
       "news_added": "2026-12-10T07:00:06.082425Z"
     },
     "357": {
@@ -4191,7 +4191,7 @@
       "team": "MUN",
       "now_cost": 48,
       "status": "d",
-      "news": "Unspecified injury - 50% chance of playing",
+      "news": "Unspecified injury - 75% chance of playing",
       "news_added": "2026-12-07T15:00:06.115927Z"
     },
     "420": {
@@ -4263,7 +4263,7 @@
       "team": "MUN",
       "now_cost": 77,
       "status": "d",
-      "news": "Unspecified injury - 75% chance of playing",
+      "news": "Unspecified injury - 50% chance of playing",
       "news_added": "2026-12-27T16:30:06.882567Z"
     },
     "429": {
@@ -4278,9 +4278,9 @@
       "web_name": "Mount",
       "team": "MUN",
       "now_cost": 54,
-      "status": "a",
-      "news": "",
-      "news_added": "2026-08-15T16:00:07.879135Z"
+      "status": "d",
+      "news": "Unspecified injury - 75% chance of playing",
+      "news_added": "2026-12-29T16:30:06.227838Z"
     },
     "431": {
       "web_name": "Amad",
@@ -4358,9 +4358,9 @@
       "web_name": "Zirkzee",
       "team": "MUN",
       "now_cost": 53,
-      "status": "a",
-      "news": "",
-      "news_added": null
+      "status": "d",
+      "news": "Illness - 75% chance of playing",
+      "news_added": "2026-12-29T16:30:06.259275Z"
     },
     "441": {
       "web_name": "Obi",
@@ -4966,9 +4966,9 @@
       "web_name": "Austin",
       "team": "TOT",
       "now_cost": 40,
-      "status": "a",
-      "news": "",
-      "news_added": null
+      "status": "i",
+      "news": "Calf injury - Unknown return date",
+      "news_added": "2026-12-29T16:30:06.346531Z"
     },
     "496": {
       "web_name": "Kinsky",
@@ -5415,7 +5415,7 @@
       "team": "SUN",
       "now_cost": 47,
       "status": "d",
-      "news": "Unspecified injury - 75% chance of playing",
+      "news": "Unspecified injury - 50% chance of playing",
       "news_added": "2026-12-17T06:00:06.941588Z"
     },
     "549": {
@@ -5531,7 +5531,7 @@
       "news_added": null
     }
   },
-  "last_snapshot_at": "2026-12-29T08:55:33.828953+00:00",
+  "last_snapshot_at": "2026-12-29T16:52:04.503891+00:00",
   "recapped_events": [
     1,
     2,
@@ -5564,6 +5564,73 @@
       "image_path": "assets/generated/recap_17.png",
       "caption": "\ud83d\udd25 GW17 is in the books. Top score: 136 pts. Most captained: Haaland.\n\nBeat it, matched it, or fell short? #FPL #PremierLeague #FPLCommunity #FPLFamily\n\nFree AI advice for your own squad: fantasycoach.org",
       "created_at": "2026-12-28T17:59:02.674023+00:00",
+      "auto": true
+    },
+    {
+      "key": "injury_batch:5:81b822fb9c8b",
+      "story": {
+        "type": "injury_batch",
+        "key": "injury_batch:5:81b822fb9c8b",
+        "injuries": [
+          {
+            "pid": "495",
+            "player": "Austin",
+            "team": "TOT",
+            "status": "injured",
+            "news": "Calf injury - Unknown return date",
+            "category": "injury"
+          },
+          {
+            "pid": "97",
+            "player": "Jensen",
+            "team": "BRE",
+            "status": "injured",
+            "news": "Knock - Unknown return date",
+            "category": "injury"
+          },
+          {
+            "pid": "430",
+            "player": "Mount",
+            "team": "MUN",
+            "status": "doubtful",
+            "news": "Unspecified injury - 75% chance of playing",
+            "category": "injury"
+          },
+          {
+            "pid": "152",
+            "player": "Palestra",
+            "team": "CHE",
+            "status": "injured",
+            "news": "Unspecified injury - Unknown return date",
+            "category": "injury"
+          },
+          {
+            "pid": "440",
+            "player": "Zirkzee",
+            "team": "MUN",
+            "status": "doubtful",
+            "news": "Illness - 75% chance of playing",
+            "category": "injury"
+          }
+        ]
+      },
+      "image_path": "assets/generated/injury_batch_5_81b822fb9c8b.png",
+      "caption": "\ud83d\udea8 INJURY UPDATES (5):\n\n\ud83d\udea8 Austin (TOT) - injured: \"Calf injury - Unknown return date\"\n\ud83d\udea8 Jensen (BRE) - injured: \"Knock - Unknown return date\"\n\ud83d\udea8 Mount (MUN) - doubtful: \"Unspecified injury - 75% chance of playing\"\n\ud83d\udea8 Palestra (CHE) - injured: \"Unspecified injury - Unknown return date\"\n\ud83d\udea8 Zirkzee (MUN) - doubtful: \"Illness - 75% chance of playing\"\n\nDoes this wreck your GW plan? #FPL #FantasyPremierLeague #FPLCommunity #FPLTips\n\nFollow for the next one.",
+      "created_at": "2026-12-29T16:52:04.563799+00:00",
+      "auto": true
+    },
+    {
+      "key": "deadline:18:2h",
+      "story": {
+        "type": "deadline_reminder",
+        "key": "deadline:18:2h",
+        "gw": 18,
+        "bucket": "2h",
+        "hours_until": 1.1
+      },
+      "image_path": "assets/generated/deadline_18_2h.png",
+      "caption": "\u23f0 GW18 deadline in 2h! Last chance to make your move.\n\n#FPL #FPLTips #FPLTwitter #FPLCommunity\n\nTurn on notifications to catch these as they land.",
+      "created_at": "2026-12-29T16:52:04.611244+00:00",
       "auto": true
     }
   ],
