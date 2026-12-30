@@ -5558,54 +5558,7 @@
     15,
     16
   ],
-  "pending": [
-    {
-      "key": "status:401:2026-12-29T22:00:07.320463Z",
-      "story": {
-        "type": "status_change",
-        "key": "status:401:2026-12-29T22:00:07.320463Z",
-        "pid": "401",
-        "player": "Marmoush",
-        "team": "TOT",
-        "status": "not in squad",
-        "news": "Ineligible to face parent club - Expected back 6 Jan",
-        "category": "availability"
-      },
-      "image_path": "assets/generated/status_401_2026-12-29T22_00_07.320463Z.png",
-      "caption": "\u2139\ufe0f AVAILABILITY UPDATE: Marmoush (TOT) is not in squad.\n\"Ineligible to face parent club - Expected back 6 Jan\"\n\nBench him or bank on a late fitness call? #FPL #FantasyPremierLeague #FPLCommunity #FPLTips\n\nMore like this on the feed -- give us a follow.",
-      "created_at": "2026-12-29T22:30:53.108825+00:00",
-      "auto": true
-    },
-    {
-      "key": "injury_batch:2:99dd5b3c22ec",
-      "story": {
-        "type": "injury_batch",
-        "key": "injury_batch:2:99dd5b3c22ec",
-        "injuries": [
-          {
-            "pid": "512",
-            "player": "Kudus",
-            "team": "TOT",
-            "status": "doubtful",
-            "news": "Knee injury - 75% chance of playing",
-            "category": "injury"
-          },
-          {
-            "pid": "455",
-            "player": "Tonali",
-            "team": "TOT",
-            "status": "doubtful",
-            "news": "Illness - 75% chance of playing",
-            "category": "injury"
-          }
-        ]
-      },
-      "image_path": "assets/generated/injury_batch_2_99dd5b3c22ec.png",
-      "caption": "\ud83d\udea8 INJURY UPDATES (2):\n\n\ud83d\udea8 Kudus (TOT) - doubtful: \"Knee injury - 75% chance of playing\"\n\ud83d\udea8 Tonali (TOT) - doubtful: \"Illness - 75% chance of playing\"\n\nHow are you covering this one? #FPL #FPLTips #FPLTwitter #FPLCommunity\n\nFollow for the next one.",
-      "created_at": "2026-12-29T22:30:53.160828+00:00",
-      "auto": true
-    }
-  ],
+  "pending": [],
   "handled_keys": [
     "status:269:2026-09-14T11:30:07.403957Z",
     "recap:3",
@@ -5975,7 +5928,9 @@
     "deadline:18:24h",
     "deadline:18:2h",
     "recap:17",
-    "injury_batch:5:81b822fb9c8b"
+    "injury_batch:5:81b822fb9c8b",
+    "status:401:2026-12-29T22:00:07.320463Z",
+    "injury_batch:2:99dd5b3c22ec"
   ],
   "post_log": [
     {
