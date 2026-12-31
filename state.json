@@ -654,9 +654,9 @@
       "web_name": "Gannon-Doak",
       "team": "BOU",
       "now_cost": 47,
-      "status": "a",
-      "news": "",
-      "news_added": "2026-11-27T15:30:06.231137Z"
+      "status": "i",
+      "news": "Concussion - Expected back 5 Jan",
+      "news_added": "2026-12-31T16:00:06.890055Z"
     },
     "73": {
       "web_name": "Adams",
@@ -2158,16 +2158,16 @@
       "web_name": "Chilwell",
       "team": "CRY",
       "now_cost": 43,
-      "status": "d",
-      "news": "Calf injury - 50% chance of playing",
+      "status": "i",
+      "news": "Calf injury - Expected back 24 Jan",
       "news_added": "2026-12-20T16:00:07.509779Z"
     },
     "644": {
       "web_name": "Timber",
       "team": "CRY",
       "now_cost": 48,
-      "status": "i",
-      "news": "Ankle injury - Expected back 2 Jan",
+      "status": "d",
+      "news": "Ankle injury - 50% chance of playing",
       "news_added": "2026-12-18T15:00:07.016936Z"
     },
     "647": {
@@ -2710,8 +2710,8 @@
       "web_name": "Coyle",
       "team": "HUL",
       "now_cost": 40,
-      "status": "i",
-      "news": "Concussion - Expected back 2 Jan",
+      "status": "d",
+      "news": "Concussion - 75% chance of playing",
       "news_added": "2026-12-23T12:00:06.636171Z"
     },
     "281": {
@@ -4734,9 +4734,9 @@
       "web_name": "Milenkovi\u0107",
       "team": "NFO",
       "now_cost": 54,
-      "status": "a",
-      "news": "",
-      "news_added": "2026-12-02T19:30:06.130822Z"
+      "status": "d",
+      "news": "Ankle injury - 75% chance of playing",
+      "news_added": "2026-12-31T15:30:07.132035Z"
     },
     "472": {
       "web_name": "Murillo",
@@ -5563,7 +5563,7 @@
       "news_added": null
     }
   },
-  "last_snapshot_at": "2026-12-31T12:34:01.374654+00:00",
+  "last_snapshot_at": "2026-12-31T20:18:14.739221+00:00",
   "recapped_events": [
     1,
     2,
@@ -5580,7 +5580,8 @@
     13,
     14,
     15,
-    16
+    16,
+    17
   ],
   "pending": [
     {
@@ -5708,6 +5709,64 @@
       "image_path": "assets/generated/sia_differentials_19.png",
       "caption": "\ud83d\udc8e SIA's GW19 differentials -- under 10% owned, strong numbers:\n\n1. Gomez (BHA, vs Man Utd (H), 7.5% owned) - He's a cheap way into Brighton's attack for a home game against Man Utd, rated difficulty 2. His form is 6.3 and he has 4 goals and 5 assists, and his 5.2 projected points put him in the top 15 players overall for the week.\n\n2. Silva (BOU, vs Aston Villa (H), 8.0% owned) - He projects 5.2 points, the third-highest of any defender this week and level with Bogle (12.9% owned). He also has 2.81 xG, which is a lot of attacking threat for a defender.\n\n3. Lewis-Potter (BRE, vs Crystal Palace (H), 4.9% owned) - Brentford host Palace, rated difficulty 2, and his 4.7 projected points are the most of any midfielder owned by under 10%, apart from Gomez. He has already scored 5 goals this season.\n\n4. Justin (LEE, vs Everton (H), 3.5% owned) - At \u00a34.6m he's the cheapest way to get Leeds' defence for their home game against Everton. He projects 4.6 points and already has 87 points and 2 goals this season.\n\n5. Mukiele (SUN, vs Hull (H), 1.7% owned) - Only 1.7% of managers own him, but he projects 4.3 points at home to Hull, the same as Liverpool's Jacquet against Coventry. His form is 4.8 and FPL gives him a 100% chance of playing.\n\nFree AI advice for your own squad: https://fantasycoach.org/differentials\n\nBrave enough to go against the crowd? #FPL #PremierLeague #FPLTips #FantasyFootball #GW19\n\nMore like this on the feed -- give us a follow.",
       "created_at": "2026-12-31T12:34:01.516109+00:00",
+      "auto": true
+    },
+    {
+      "key": "injury_batch:2:ec2168001f0c",
+      "story": {
+        "type": "injury_batch",
+        "key": "injury_batch:2:ec2168001f0c",
+        "injuries": [
+          {
+            "pid": "72",
+            "player": "Gannon-Doak",
+            "team": "BOU",
+            "status": "injured",
+            "news": "Concussion - Expected back 5 Jan",
+            "category": "injury"
+          },
+          {
+            "pid": "471",
+            "player": "Milenkovi\u0107",
+            "team": "NFO",
+            "status": "doubtful",
+            "news": "Ankle injury - 75% chance of playing",
+            "category": "injury"
+          }
+        ]
+      },
+      "image_path": "assets/generated/injury_batch_2_ec2168001f0c.png",
+      "caption": "\ud83d\udea8 INJURY UPDATES (2):\n\n\ud83d\udea8 Gannon-Doak (BOU) - injured: \"Concussion - Expected back 5 Jan\"\n\ud83d\udea8 Milenkovi\u0107 (NFO) - doubtful: \"Ankle injury - 75% chance of playing\"\n\nTime for a transfer, or riding it out? #FPL #FantasyPremierLeague #FPLCommunity #PremierLeague\n\nTurn on notifications to catch these as they land.",
+      "created_at": "2026-12-31T20:18:14.805376+00:00",
+      "auto": true
+    },
+    {
+      "key": "deadline:19:24h",
+      "story": {
+        "type": "deadline_reminder",
+        "key": "deadline:19:24h",
+        "gw": 19,
+        "bucket": "24h",
+        "hours_until": 22.2
+      },
+      "image_path": "assets/generated/deadline_19_24h.png",
+      "caption": "\u23f0 GW19 deadline in 24h! Transfers, captain, chip calls -- lock it in NOW.\n\n#FPL #FantasyFootball #FPLTwitter #FantasyPremierLeague\n\nTurn on notifications to catch these as they land.",
+      "created_at": "2026-12-31T20:18:14.859462+00:00",
+      "auto": true
+    },
+    {
+      "key": "recap:18",
+      "story": {
+        "type": "gw_recap",
+        "key": "recap:18",
+        "gw": 18,
+        "most_captained": "Haaland",
+        "highest_score": 140,
+        "most_selected": "Haaland"
+      },
+      "image_path": "assets/generated/recap_18.png",
+      "caption": "\ud83d\udd25 GW18 is in the books. Top score: 140 pts. Most captained: Haaland.\n\nDid YOU beat the top score? #FPL #FantasyPremierLeague #FantasyFootball #PremierLeague\n\nFollow for the next one.",
+      "created_at": "2026-12-31T20:18:14.916651+00:00",
       "auto": true
     }
   ],
