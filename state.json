@@ -61,7 +61,7 @@
     "8": {
       "web_name": "Calafiori",
       "team": "ARS",
-      "now_cost": 55,
+      "now_cost": 54,
       "status": "a",
       "news": "",
       "news_added": "2026-10-24T18:30:08.735545Z"
@@ -397,7 +397,7 @@
     "53": {
       "web_name": "Manzambi",
       "team": "AVL",
-      "now_cost": 63,
+      "now_cost": 64,
       "status": "a",
       "news": "",
       "news_added": "2026-11-12T13:00:05.872260Z"
@@ -621,7 +621,7 @@
     "68": {
       "web_name": "Tavernier",
       "team": "BOU",
-      "now_cost": 67,
+      "now_cost": 66,
       "status": "a",
       "news": "",
       "news_added": null
@@ -1485,7 +1485,7 @@
     "165": {
       "web_name": "Jo\u00e3o Pedro",
       "team": "CHE",
-      "now_cost": 77,
+      "now_cost": 78,
       "status": "a",
       "news": "",
       "news_added": "2026-12-27T15:30:06.955008Z"
@@ -2573,7 +2573,7 @@
     "570": {
       "web_name": "Palacios",
       "team": "FUL",
-      "now_cost": 52,
+      "now_cost": 51,
       "status": "a",
       "news": "",
       "news_added": null
@@ -2829,7 +2829,7 @@
     "295": {
       "web_name": "McBurnie",
       "team": "HUL",
-      "now_cost": 55,
+      "now_cost": 54,
       "status": "i",
       "news": "Thigh injury - Unknown return date",
       "news_added": "2026-12-14T21:30:06.231567Z"
@@ -3045,7 +3045,7 @@
     "304": {
       "web_name": "O'Shea",
       "team": "IPS",
-      "now_cost": 39,
+      "now_cost": 38,
       "status": "a",
       "news": "",
       "news_added": null
@@ -3469,7 +3469,7 @@
     "385": {
       "web_name": "Trafford",
       "team": "LEE",
-      "now_cost": 52,
+      "now_cost": 53,
       "status": "a",
       "news": "",
       "news_added": null
@@ -3821,7 +3821,7 @@
     "627": {
       "web_name": "Barcola",
       "team": "LIV",
-      "now_cost": 80,
+      "now_cost": 79,
       "status": "d",
       "news": "Leg injury - 75% chance of playing",
       "news_added": "2026-12-30T22:00:07.108686Z"
@@ -4373,7 +4373,7 @@
     "440": {
       "web_name": "Zirkzee",
       "team": "MUN",
-      "now_cost": 53,
+      "now_cost": 52,
       "status": "a",
       "news": "",
       "news_added": "2026-12-29T16:30:06.259275Z"
@@ -4493,7 +4493,7 @@
     "453": {
       "web_name": "Barnes",
       "team": "NEW",
-      "now_cost": 67,
+      "now_cost": 68,
       "status": "a",
       "news": "",
       "news_added": null
@@ -5101,7 +5101,7 @@
     "512": {
       "web_name": "Kudus",
       "team": "TOT",
-      "now_cost": 64,
+      "now_cost": 63,
       "status": "d",
       "news": "Knee injury - 75% chance of playing",
       "news_added": "2026-12-29T19:00:06.755876Z"
@@ -5563,7 +5563,7 @@
       "news_added": null
     }
   },
-  "last_snapshot_at": "2026-12-30T23:50:52.422149+00:00",
+  "last_snapshot_at": "2026-12-31T04:12:11.741876+00:00",
   "recapped_events": [
     1,
     2,
