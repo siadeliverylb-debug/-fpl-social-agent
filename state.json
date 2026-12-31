@@ -4823,7 +4823,7 @@
       "team": "NFO",
       "now_cost": 54,
       "status": "d",
-      "news": "Thigh injury - 75% chance of playing",
+      "news": "Thigh injury - 25% chance of playing",
       "news_added": "2026-12-30T20:00:07.158787Z"
     },
     "484": {
@@ -5563,7 +5563,7 @@
       "news_added": null
     }
   },
-  "last_snapshot_at": "2026-12-31T04:12:11.741876+00:00",
+  "last_snapshot_at": "2026-12-31T12:34:01.374654+00:00",
   "recapped_events": [
     1,
     2,
@@ -5582,7 +5582,135 @@
     15,
     16
   ],
-  "pending": [],
+  "pending": [
+    {
+      "key": "sia_captains:19",
+      "story": {
+        "type": "sia_captains",
+        "key": "sia_captains:19",
+        "gw": 19,
+        "intro": "Haaland is the top captain for GW19. He leads all players at 6.9 projected points for Man City's home game against Spurs. Brighton's home game against Man Utd (difficulty 2) puts three of their players close behind. Reports on 30 Dec raised talk of Haaland being rested, so check team news before the 1 Jan 18:30 UTC deadline.",
+        "picks": [
+          {
+            "element": 411,
+            "web_name": "Haaland",
+            "team_short": "MCI",
+            "position": "FWD",
+            "price_m": 15.9,
+            "opponent": "vs Spurs (H)",
+            "reason": "He projects 6.9 points, the highest of any player this week. He has 16 goals and 25 bonus points this season, with form of 7.8. FPL lists him 100% fit, but reports on 30 Dec mentioned he could be rested, so check the lineup news."
+          },
+          {
+            "element": 115,
+            "web_name": "De Cuyper",
+            "team_short": "BHA",
+            "position": "DEF",
+            "price_m": 5.9,
+            "opponent": "vs Man Utd (H)",
+            "reason": "He projects 6.7 points at home in a difficulty-2 fixture, just behind Haaland. That gives him a clean sheet chance as well as attacking returns: 2 goals and 7 assists so far, with form of 6.5. At \u00a35.9m, he's the cheapest strong captain choice."
+          },
+          {
+            "element": 124,
+            "web_name": "Gro\u00df",
+            "team_short": "BHA",
+            "position": "MID",
+            "price_m": 6.4,
+            "opponent": "vs Man Utd (H)",
+            "reason": "He projects 6.2 points, the best of any midfielder this week. He has 6 goals and 7 assists this season and averages 6.0 points per game."
+          },
+          {
+            "element": 366,
+            "web_name": "Wirtz",
+            "team_short": "LIV",
+            "position": "MID",
+            "price_m": 8.0,
+            "opponent": "vs Coventry (H)",
+            "reason": "Liverpool host Coventry in a difficulty-2 fixture. He projects 5.7 points, with 10 assists and form of 6.3. He was reportedly dropped to the bench recently, so make sure he starts."
+          },
+          {
+            "element": 426,
+            "web_name": "B.Fernandes",
+            "team_short": "MUN",
+            "position": "MID",
+            "price_m": 11.8,
+            "opponent": "vs Brighton (A)",
+            "reason": "His form of 8.5 is the second-best in the game, with 8 goals and 5 assists so far. He still projects 5.4 points despite a tough away game at Brighton (difficulty 4). Pick him if you want to go against the crowd."
+          }
+        ],
+        "url": "https://fantasycoach.org/captain-picks"
+      },
+      "image_path": "assets/generated/sia_captains_19.png",
+      "caption": "\ud83e\udde0 SIA's GW19 captain picks, backed by the stats:\n\n1. Haaland (MCI, vs Spurs (H)) - He projects 6.9 points, the highest of any player this week. He has 16 goals and 25 bonus points this season, with form of 7.8. FPL lists him 100% fit, but reports on 30 Dec mentioned he could be rested, so check the lineup news.\n\n2. De Cuyper (BHA, vs Man Utd (H)) - He projects 6.7 points at home in a difficulty-2 fixture, just behind Haaland. That gives him a clean sheet chance as well as attacking returns: 2 goals and 7 assists so far, with form of 6.5. At \u00a35.9m, he's the cheapest strong captain choice.\n\n3. Gro\u00df (BHA, vs Man Utd (H)) - He projects 6.2 points, the best of any midfielder this week. He has 6 goals and 7 assists this season and averages 6.0 points per game.\n\n4. Wirtz (LIV, vs Coventry (H)) - Liverpool host Coventry in a difficulty-2 fixture. He projects 5.7 points, with 10 assists and form of 6.3. He was reportedly dropped to the bench recently, so make sure he starts.\n\n5. B.Fernandes (MUN, vs Brighton (A)) - His form of 8.5 is the second-best in the game, with 8 goals and 5 assists so far. He still projects 5.4 points despite a tough away game at Brighton (difficulty 4). Pick him if you want to go against the crowd.\n\nFree AI advice for your own squad: https://fantasycoach.org/captain-picks\n\nWho's getting your armband? #FPL #FantasyPremierLeague #PremierLeague #FantasyFootball #GW19\n\nMore like this on the feed -- give us a follow.",
+      "created_at": "2026-12-31T12:34:01.452901+00:00",
+      "auto": true
+    },
+    {
+      "key": "sia_differentials:19",
+      "story": {
+        "type": "sia_differentials",
+        "key": "sia_differentials:19",
+        "gw": 19,
+        "intro": "Brighton at home to Man Utd and Leeds at home to Everton are the best fixtures to target in GW19. All five picks below are owned by under 10% of managers and are projected for at least 4.3 points (an estimate from the FPL data). Please check late team news before the 1 Jan 18:30 UTC deadline.",
+        "picks": [
+          {
+            "element": 127,
+            "web_name": "Gomez",
+            "team_short": "BHA",
+            "position": "MID",
+            "price_m": 5.1,
+            "ownership_percent": 7.5,
+            "opponent": "vs Man Utd (H)",
+            "reason": "He's a cheap way into Brighton's attack for a home game against Man Utd, rated difficulty 2. His form is 6.3 and he has 4 goals and 5 assists, and his 5.2 projected points put him in the top 15 players overall for the week."
+          },
+          {
+            "element": 566,
+            "web_name": "Silva",
+            "team_short": "BOU",
+            "position": "DEF",
+            "price_m": 5.3,
+            "ownership_percent": 8.0,
+            "opponent": "vs Aston Villa (H)",
+            "reason": "He projects 5.2 points, the third-highest of any defender this week and level with Bogle (12.9% owned). He also has 2.81 xG, which is a lot of attacking threat for a defender."
+          },
+          {
+            "element": 86,
+            "web_name": "Lewis-Potter",
+            "team_short": "BRE",
+            "position": "MID",
+            "price_m": 5.7,
+            "ownership_percent": 4.9,
+            "opponent": "vs Crystal Palace (H)",
+            "reason": "Brentford host Palace, rated difficulty 2, and his 4.7 projected points are the most of any midfielder owned by under 10%, apart from Gomez. He has already scored 5 goals this season."
+          },
+          {
+            "element": 332,
+            "web_name": "Justin",
+            "team_short": "LEE",
+            "position": "DEF",
+            "price_m": 4.6,
+            "ownership_percent": 3.5,
+            "opponent": "vs Everton (H)",
+            "reason": "At \u00a34.6m he's the cheapest way to get Leeds' defence for their home game against Everton. He projects 4.6 points and already has 87 points and 2 goals this season."
+          },
+          {
+            "element": 533,
+            "web_name": "Mukiele",
+            "team_short": "SUN",
+            "position": "DEF",
+            "price_m": 5.3,
+            "ownership_percent": 1.7,
+            "opponent": "vs Hull (H)",
+            "reason": "Only 1.7% of managers own him, but he projects 4.3 points at home to Hull, the same as Liverpool's Jacquet against Coventry. His form is 4.8 and FPL gives him a 100% chance of playing."
+          }
+        ],
+        "url": "https://fantasycoach.org/differentials"
+      },
+      "image_path": "assets/generated/sia_differentials_19.png",
+      "caption": "\ud83d\udc8e SIA's GW19 differentials -- under 10% owned, strong numbers:\n\n1. Gomez (BHA, vs Man Utd (H), 7.5% owned) - He's a cheap way into Brighton's attack for a home game against Man Utd, rated difficulty 2. His form is 6.3 and he has 4 goals and 5 assists, and his 5.2 projected points put him in the top 15 players overall for the week.\n\n2. Silva (BOU, vs Aston Villa (H), 8.0% owned) - He projects 5.2 points, the third-highest of any defender this week and level with Bogle (12.9% owned). He also has 2.81 xG, which is a lot of attacking threat for a defender.\n\n3. Lewis-Potter (BRE, vs Crystal Palace (H), 4.9% owned) - Brentford host Palace, rated difficulty 2, and his 4.7 projected points are the most of any midfielder owned by under 10%, apart from Gomez. He has already scored 5 goals this season.\n\n4. Justin (LEE, vs Everton (H), 3.5% owned) - At \u00a34.6m he's the cheapest way to get Leeds' defence for their home game against Everton. He projects 4.6 points and already has 87 points and 2 goals this season.\n\n5. Mukiele (SUN, vs Hull (H), 1.7% owned) - Only 1.7% of managers own him, but he projects 4.3 points at home to Hull, the same as Liverpool's Jacquet against Coventry. His form is 4.8 and FPL gives him a 100% chance of playing.\n\nFree AI advice for your own squad: https://fantasycoach.org/differentials\n\nBrave enough to go against the crowd? #FPL #PremierLeague #FPLTips #FantasyFootball #GW19\n\nMore like this on the feed -- give us a follow.",
+      "created_at": "2026-12-31T12:34:01.516109+00:00",
+      "auto": true
+    }
+  ],
   "handled_keys": [
     "status:269:2026-09-14T11:30:07.403957Z",
     "recap:3",
