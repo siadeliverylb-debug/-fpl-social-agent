@@ -5585,64 +5585,6 @@
   ],
   "pending": [
     {
-      "key": "recap:18",
-      "story": {
-        "type": "gw_recap",
-        "key": "recap:18",
-        "gw": 18,
-        "most_captained": "Haaland",
-        "highest_score": 140,
-        "most_selected": "Haaland"
-      },
-      "image_path": "assets/generated/recap_18.png",
-      "caption": "\ud83d\udd25 GW18 is in the books. Top score: 140 pts. Most captained: Haaland.\n\nDid YOU beat the top score? #FPL #FantasyPremierLeague #FantasyFootball #PremierLeague\n\nFollow for the next one.",
-      "created_at": "2026-12-31T20:18:14.916651+00:00",
-      "auto": true
-    },
-    {
-      "key": "injury_batch:2:b0543a0b97f4",
-      "story": {
-        "type": "injury_batch",
-        "key": "injury_batch:2:b0543a0b97f4",
-        "injuries": [
-          {
-            "pid": "77",
-            "player": "Adli",
-            "team": "BOU",
-            "status": "doubtful",
-            "news": "Illness - 75% chance of playing",
-            "category": "injury"
-          },
-          {
-            "pid": "358",
-            "player": "Kerkez",
-            "team": "LIV",
-            "status": "doubtful",
-            "news": "Illness - 75% chance of playing",
-            "category": "injury"
-          }
-        ]
-      },
-      "image_path": "assets/generated/injury_batch_2_b0543a0b97f4.png",
-      "caption": "\ud83d\udea8 INJURY UPDATES (2):\n\n\ud83d\udea8 Adli (BOU) - doubtful: \"Illness - 75% chance of playing\"\n\ud83d\udea8 Kerkez (LIV) - doubtful: \"Illness - 75% chance of playing\"\n\nDoes this wreck your GW plan? #FPL #FantasyFootball #FPLTips #FPLTwitter\n\nTurn on notifications to catch these as they land.",
-      "created_at": "2027-01-01T16:59:09.547440+00:00",
-      "auto": true
-    },
-    {
-      "key": "deadline:19:2h",
-      "story": {
-        "type": "deadline_reminder",
-        "key": "deadline:19:2h",
-        "gw": 19,
-        "bucket": "2h",
-        "hours_until": 1.5
-      },
-      "image_path": "assets/generated/deadline_19_2h.png",
-      "caption": "\u23f0 GW19 deadline in 2h! Transfers, captain, chip calls -- lock it in NOW.\n\n#FPL #FPLTips #FantasyFootball #FantasyPremierLeague\n\nFollow for the next one.",
-      "created_at": "2027-01-01T16:59:09.588480+00:00",
-      "auto": true
-    },
-    {
       "key": "status:233:2027-01-01T21:30:06.390793Z",
       "story": {
         "type": "status_change",
@@ -6089,7 +6031,10 @@
     "sia_captains:19",
     "sia_differentials:19",
     "deadline:19:24h",
-    "injury_batch:2:ec2168001f0c"
+    "injury_batch:2:ec2168001f0c",
+    "recap:18",
+    "injury_batch:2:b0543a0b97f4",
+    "deadline:19:2h"
   ],
   "post_log": [
     {
