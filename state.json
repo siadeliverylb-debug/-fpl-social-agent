@@ -213,7 +213,7 @@
     "31": {
       "web_name": "Konsa",
       "team": "ARS",
-      "now_cost": 45,
+      "now_cost": 44,
       "status": "a",
       "news": "",
       "news_added": "2026-11-05T20:30:09.025008Z"
@@ -1301,7 +1301,7 @@
     "40": {
       "web_name": "Rogers",
       "team": "CHE",
-      "now_cost": 81,
+      "now_cost": 82,
       "status": "a",
       "news": "",
       "news_added": null
@@ -1661,7 +1661,7 @@
     "176": {
       "web_name": "Dasilva",
       "team": "COV",
-      "now_cost": 40,
+      "now_cost": 39,
       "status": "a",
       "news": "",
       "news_added": null
@@ -2149,7 +2149,7 @@
     "633": {
       "web_name": "Ahanor",
       "team": "CRY",
-      "now_cost": 45,
+      "now_cost": 44,
       "status": "i",
       "news": "Hamstring injury - Expected back 6 Jan",
       "news_added": "2026-12-18T15:00:06.993291Z"
@@ -2477,7 +2477,7 @@
     "261": {
       "web_name": "Iwobi",
       "team": "FUL",
-      "now_cost": 54,
+      "now_cost": 53,
       "status": "a",
       "news": "",
       "news_added": null
@@ -2533,7 +2533,7 @@
     "269": {
       "web_name": "Sessegnon",
       "team": "FUL",
-      "now_cost": 43,
+      "now_cost": 42,
       "status": "i",
       "news": "Thigh injury - Unknown return date",
       "news_added": "2026-12-06T14:30:06.458086Z"
@@ -3053,7 +3053,7 @@
     "305": {
       "web_name": "Davis",
       "team": "IPS",
-      "now_cost": 39,
+      "now_cost": 38,
       "status": "a",
       "news": "",
       "news_added": "2026-12-20T15:00:06.505920Z"
@@ -3317,7 +3317,7 @@
     "330": {
       "web_name": "Bogle",
       "team": "LEE",
-      "now_cost": 49,
+      "now_cost": 50,
       "status": "a",
       "news": "",
       "news_added": "2026-11-28T16:30:05.673310Z"
@@ -3349,7 +3349,7 @@
     "334": {
       "web_name": "Muharemovi\u0107",
       "team": "LEE",
-      "now_cost": 55,
+      "now_cost": 56,
       "status": "a",
       "news": "",
       "news_added": null
@@ -3477,7 +3477,7 @@
     "598": {
       "web_name": "Elvedi",
       "team": "LEE",
-      "now_cost": 45,
+      "now_cost": 46,
       "status": "a",
       "news": "",
       "news_added": "2026-10-25T17:00:10.080582Z"
@@ -3509,7 +3509,7 @@
     "629": {
       "web_name": "Zetterer",
       "team": "LEE",
-      "now_cost": 40,
+      "now_cost": 39,
       "status": "a",
       "news": "",
       "news_added": null
@@ -3589,7 +3589,7 @@
     "356": {
       "web_name": "Virgil",
       "team": "LIV",
-      "now_cost": 64,
+      "now_cost": 63,
       "status": "d",
       "news": "Knee injury - 50% chance of playing",
       "news_added": "2026-12-10T07:00:06.082425Z"
@@ -3637,7 +3637,7 @@
     "362": {
       "web_name": "Jacquet",
       "team": "LIV",
-      "now_cost": 53,
+      "now_cost": 54,
       "status": "a",
       "news": "",
       "news_added": "2026-10-06T00:30:10.323830Z"
@@ -3669,7 +3669,7 @@
     "366": {
       "web_name": "Wirtz",
       "team": "LIV",
-      "now_cost": 80,
+      "now_cost": 81,
       "status": "a",
       "news": "",
       "news_added": "2026-10-25T17:00:09.888666Z"
@@ -3773,7 +3773,7 @@
     "379": {
       "web_name": "Isak",
       "team": "LIV",
-      "now_cost": 91,
+      "now_cost": 90,
       "status": "a",
       "news": "",
       "news_added": "2026-09-27T10:30:09.051435Z"
@@ -4277,7 +4277,7 @@
     "428": {
       "web_name": "Cunha",
       "team": "MUN",
-      "now_cost": 77,
+      "now_cost": 76,
       "status": "d",
       "news": "Unspecified injury - 50% chance of playing",
       "news_added": "2026-12-27T16:30:06.882567Z"
@@ -4613,7 +4613,7 @@
     "593": {
       "web_name": "Dedi\u0107",
       "team": "NEW",
-      "now_cost": 43,
+      "now_cost": 42,
       "status": "a",
       "news": "",
       "news_added": "2026-12-19T21:30:07.421023Z"
@@ -5173,7 +5173,7 @@
     "521": {
       "web_name": "Kulusevski",
       "team": "TOT",
-      "now_cost": 65,
+      "now_cost": 64,
       "status": "a",
       "news": "",
       "news_added": "2026-07-23T12:01:23.895175Z"
@@ -5563,7 +5563,7 @@
       "news_added": null
     }
   },
-  "last_snapshot_at": "2026-12-31T20:18:14.739221+00:00",
+  "last_snapshot_at": "2027-01-01T01:28:59.680450+00:00",
   "recapped_events": [
     1,
     2,
