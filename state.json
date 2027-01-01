@@ -2246,9 +2246,9 @@
       "web_name": "Branthwaite",
       "team": "EVE",
       "now_cost": 55,
-      "status": "a",
-      "news": "",
-      "news_added": "2026-11-05T16:57:40.272082Z"
+      "status": "d",
+      "news": "Leg injury - 75% chance of playing",
+      "news_added": "2027-01-01T21:30:06.382611Z"
     },
     "231": {
       "web_name": "Keane",
@@ -2270,9 +2270,9 @@
       "web_name": "Mykolenko",
       "team": "EVE",
       "now_cost": 44,
-      "status": "a",
-      "news": "",
-      "news_added": "2026-10-24T19:00:09.907289Z"
+      "status": "s",
+      "news": "Suspended until 16 Jan",
+      "news_added": "2027-01-01T21:30:06.390793Z"
     },
     "234": {
       "web_name": "Patterson",
@@ -2334,9 +2334,9 @@
       "web_name": "Armstrong",
       "team": "EVE",
       "now_cost": 50,
-      "status": "a",
-      "news": "",
-      "news_added": "2026-09-17T08:30:08.942299Z"
+      "status": "s",
+      "news": "Suspended until 16 Jan",
+      "news_added": "2027-01-01T22:00:07.060722Z"
     },
     "245": {
       "web_name": "Dibling",
@@ -2358,9 +2358,9 @@
       "web_name": "Hackney",
       "team": "EVE",
       "now_cost": 52,
-      "status": "a",
-      "news": "",
-      "news_added": "2026-12-18T13:30:15.119958Z"
+      "status": "d",
+      "news": "Achilles injury - 75% chance of playing",
+      "news_added": "2027-01-01T22:00:07.074261Z"
     },
     "248": {
       "web_name": "Beto",
@@ -5563,7 +5563,7 @@
       "news_added": null
     }
   },
-  "last_snapshot_at": "2027-01-01T16:59:09.495803+00:00",
+  "last_snapshot_at": "2027-01-01T22:32:46.672765+00:00",
   "recapped_events": [
     1,
     2,
@@ -5640,6 +5640,69 @@
       "image_path": "assets/generated/deadline_19_2h.png",
       "caption": "\u23f0 GW19 deadline in 2h! Transfers, captain, chip calls -- lock it in NOW.\n\n#FPL #FPLTips #FantasyFootball #FantasyPremierLeague\n\nFollow for the next one.",
       "created_at": "2027-01-01T16:59:09.588480+00:00",
+      "auto": true
+    },
+    {
+      "key": "status:233:2027-01-01T21:30:06.390793Z",
+      "story": {
+        "type": "status_change",
+        "key": "status:233:2027-01-01T21:30:06.390793Z",
+        "pid": "233",
+        "player": "Mykolenko",
+        "team": "EVE",
+        "status": "suspended",
+        "news": "Suspended until 16 Jan",
+        "category": "suspension"
+      },
+      "image_path": "assets/generated/status_233_2027-01-01T21_30_06.390793Z.png",
+      "caption": "\ud83d\udfe5 SUSPENDED: Mykolenko (EVE) is suspended.\n\"Suspended until 16 Jan\"\n\nDoes this change your captaincy plans? #FPL #FPLCommunity #FPLTwitter #FPLFamily\n\nFollow for the next one.",
+      "created_at": "2027-01-01T22:32:46.726244+00:00",
+      "auto": true
+    },
+    {
+      "key": "status:244:2027-01-01T22:00:07.060722Z",
+      "story": {
+        "type": "status_change",
+        "key": "status:244:2027-01-01T22:00:07.060722Z",
+        "pid": "244",
+        "player": "Armstrong",
+        "team": "EVE",
+        "status": "suspended",
+        "news": "Suspended until 16 Jan",
+        "category": "suspension"
+      },
+      "image_path": "assets/generated/status_244_2027-01-01T22_00_07.060722Z.png",
+      "caption": "\ud83d\udfe5 SUSPENDED: Armstrong (EVE) is suspended.\n\"Suspended until 16 Jan\"\n\nDoes this change your captaincy plans? #FPL #FPLFamily #FantasyFootball #FPLTwitter\n\nMore like this on the feed -- give us a follow.",
+      "created_at": "2027-01-01T22:32:46.769502+00:00",
+      "auto": true
+    },
+    {
+      "key": "injury_batch:2:93640edea237",
+      "story": {
+        "type": "injury_batch",
+        "key": "injury_batch:2:93640edea237",
+        "injuries": [
+          {
+            "pid": "230",
+            "player": "Branthwaite",
+            "team": "EVE",
+            "status": "doubtful",
+            "news": "Leg injury - 75% chance of playing",
+            "category": "injury"
+          },
+          {
+            "pid": "247",
+            "player": "Hackney",
+            "team": "EVE",
+            "status": "doubtful",
+            "news": "Achilles injury - 75% chance of playing",
+            "category": "injury"
+          }
+        ]
+      },
+      "image_path": "assets/generated/injury_batch_2_93640edea237.png",
+      "caption": "\ud83d\udea8 INJURY UPDATES (2):\n\n\ud83d\udea8 Branthwaite (EVE) - doubtful: \"Leg injury - 75% chance of playing\"\n\ud83d\udea8 Hackney (EVE) - doubtful: \"Achilles injury - 75% chance of playing\"\n\nTime for a transfer, or riding it out? #FPL #FPLFamily #FPLTips #PremierLeague\n\nFollow @fantasycoachai so you don't miss the next update.",
+      "created_at": "2027-01-01T22:32:46.813149+00:00",
       "auto": true
     }
   ],
