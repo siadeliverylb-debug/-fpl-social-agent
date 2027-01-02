@@ -94,8 +94,8 @@
       "web_name": "Saka",
       "team": "ARS",
       "now_cost": 94,
-      "status": "i",
-      "news": "Thigh injury - Expected back 2 Jan",
+      "status": "d",
+      "news": "Thigh injury - 50% chance of playing",
       "news_added": "2026-10-21T20:30:09.540957Z"
     },
     "13": {
@@ -557,7 +557,7 @@
     "60": {
       "web_name": "Hill",
       "team": "BOU",
-      "now_cost": 60,
+      "now_cost": 59,
       "status": "d",
       "news": "Head injury - 75% chance of playing",
       "news_added": "2026-12-30T20:30:06.130549Z"
@@ -621,7 +621,7 @@
     "68": {
       "web_name": "Tavernier",
       "team": "BOU",
-      "now_cost": 66,
+      "now_cost": 65,
       "status": "a",
       "news": "",
       "news_added": null
@@ -709,7 +709,7 @@
     "79": {
       "web_name": "Evanilson",
       "team": "BOU",
-      "now_cost": 65,
+      "now_cost": 64,
       "status": "a",
       "news": "",
       "news_added": null
@@ -1141,7 +1141,7 @@
     "129": {
       "web_name": "Ayari",
       "team": "BHA",
-      "now_cost": 52,
+      "now_cost": 51,
       "status": "a",
       "news": "",
       "news_added": "2026-08-30T18:00:07.935334Z"
@@ -1190,8 +1190,8 @@
       "web_name": "Tzimas",
       "team": "BHA",
       "now_cost": 54,
-      "status": "d",
-      "news": "Lack of match fitness - 50% chance of playing",
+      "status": "i",
+      "news": "Lack of match fitness - Expected back 5 Jan",
       "news_added": "2026-07-23T12:01:23.432796Z"
     },
     "138": {
@@ -1485,7 +1485,7 @@
     "165": {
       "web_name": "Jo\u00e3o Pedro",
       "team": "CHE",
-      "now_cost": 78,
+      "now_cost": 79,
       "status": "a",
       "news": "",
       "news_added": "2026-12-27T15:30:06.955008Z"
@@ -1725,7 +1725,7 @@
     "184": {
       "web_name": "Grimes",
       "team": "COV",
-      "now_cost": 47,
+      "now_cost": 46,
       "status": "a",
       "news": "",
       "news_added": null
@@ -2247,7 +2247,7 @@
       "team": "EVE",
       "now_cost": 55,
       "status": "d",
-      "news": "Leg injury - 75% chance of playing",
+      "news": "Knee injury - 75% chance of playing",
       "news_added": "2027-01-01T21:30:06.382611Z"
     },
     "231": {
@@ -2293,7 +2293,7 @@
     "236": {
       "web_name": "Dewsbury-Hall",
       "team": "EVE",
-      "now_cost": 66,
+      "now_cost": 65,
       "status": "a",
       "news": "",
       "news_added": null
@@ -2445,7 +2445,7 @@
     "255": {
       "web_name": "J.Cuenca",
       "team": "FUL",
-      "now_cost": 44,
+      "now_cost": 43,
       "status": "a",
       "news": "",
       "news_added": null
@@ -2757,7 +2757,7 @@
     "286": {
       "web_name": "Belloumi",
       "team": "HUL",
-      "now_cost": 50,
+      "now_cost": 49,
       "status": "a",
       "news": "",
       "news_added": "2026-11-10T19:00:09.431074Z"
@@ -3669,7 +3669,7 @@
     "366": {
       "web_name": "Wirtz",
       "team": "LIV",
-      "now_cost": 81,
+      "now_cost": 82,
       "status": "a",
       "news": "",
       "news_added": "2026-10-25T17:00:09.888666Z"
@@ -3861,7 +3861,7 @@
     "237": {
       "web_name": "Ndiaye",
       "team": "MCI",
-      "now_cost": 56,
+      "now_cost": 55,
       "status": "a",
       "news": "",
       "news_added": null
@@ -4109,7 +4109,7 @@
     "653": {
       "web_name": "Samba",
       "team": "MCI",
-      "now_cost": 44,
+      "now_cost": 43,
       "status": "a",
       "news": "",
       "news_added": null
@@ -4685,7 +4685,7 @@
     "167": {
       "web_name": "Delap",
       "team": "NFO",
-      "now_cost": 53,
+      "now_cost": 54,
       "status": "a",
       "news": "",
       "news_added": "2026-12-02T21:00:06.141878Z"
@@ -4693,7 +4693,7 @@
     "201": {
       "web_name": "Mu\u00f1oz",
       "team": "NFO",
-      "now_cost": 52,
+      "now_cost": 51,
       "status": "d",
       "news": "Knee injury - 75% chance of playing",
       "news_added": "2026-12-28T16:00:06.571461Z"
@@ -5390,8 +5390,8 @@
       "web_name": "Diarra",
       "team": "SUN",
       "now_cost": 53,
-      "status": "d",
-      "news": "Unspecified injury - 50% chance of playing",
+      "status": "i",
+      "news": "Unspecified injury - Unknown return date",
       "news_added": "2026-12-30T19:00:07.609742Z"
     },
     "544": {
@@ -5493,7 +5493,7 @@
     "646": {
       "web_name": "Fofana",
       "team": "SUN",
-      "now_cost": 53,
+      "now_cost": 52,
       "status": "a",
       "news": "",
       "news_added": null
@@ -5563,7 +5563,7 @@
       "news_added": null
     }
   },
-  "last_snapshot_at": "2027-01-01T22:32:46.672765+00:00",
+  "last_snapshot_at": "2027-01-02T02:58:59.908827+00:00",
   "recapped_events": [
     1,
     2,
@@ -5645,6 +5645,27 @@
       "image_path": "assets/generated/injury_batch_2_93640edea237.png",
       "caption": "\ud83d\udea8 INJURY UPDATES (2):\n\n\ud83d\udea8 Branthwaite (EVE) - doubtful: \"Leg injury - 75% chance of playing\"\n\ud83d\udea8 Hackney (EVE) - doubtful: \"Achilles injury - 75% chance of playing\"\n\nTime for a transfer, or riding it out? #FPL #FPLFamily #FPLTips #PremierLeague\n\nFollow @fantasycoachai so you don't miss the next update.",
       "created_at": "2027-01-01T22:32:46.813149+00:00",
+      "auto": true
+    },
+    {
+      "key": "injury_batch:1:2815f6b98b7a",
+      "story": {
+        "type": "injury_batch",
+        "key": "injury_batch:1:2815f6b98b7a",
+        "injuries": [
+          {
+            "pid": "230",
+            "player": "Branthwaite",
+            "team": "EVE",
+            "status": "doubtful",
+            "news": "Knee injury - 75% chance of playing",
+            "category": "injury"
+          }
+        ]
+      },
+      "image_path": "assets/generated/injury_batch_1_2815f6b98b7a.png",
+      "caption": "\ud83d\udea8 INJURY UPDATES (1):\n\n\ud83d\udea8 Branthwaite (EVE) - doubtful: \"Knee injury - 75% chance of playing\"\n\nTime for a transfer, or riding it out? #FPL #FantasyPremierLeague #FPLTwitter #FantasyFootball\n\nIs your team any good? Free AI rating: fantasycoach.org/rate-my-team",
+      "created_at": "2027-01-02T02:58:59.993077+00:00",
       "auto": true
     }
   ],
