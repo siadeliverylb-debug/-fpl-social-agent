@@ -54,9 +54,9 @@
       "web_name": "Lewis-Skelly",
       "team": "ARS",
       "now_cost": 52,
-      "status": "a",
-      "news": "",
-      "news_added": null
+      "status": "d",
+      "news": "Unspecified injury - 75% chance of playing",
+      "news_added": "2027-01-02T15:00:07.184746Z"
     },
     "8": {
       "web_name": "Calafiori",
@@ -70,9 +70,9 @@
       "web_name": "Hincapie",
       "team": "ARS",
       "now_cost": 52,
-      "status": "a",
-      "news": "",
-      "news_added": "2026-10-12T15:00:07.550884Z"
+      "status": "d",
+      "news": "Foot injury - 75% chance of playing",
+      "news_added": "2027-01-02T15:00:07.201875Z"
     },
     "10": {
       "web_name": "White",
@@ -94,8 +94,8 @@
       "web_name": "Saka",
       "team": "ARS",
       "now_cost": 94,
-      "status": "d",
-      "news": "Thigh injury - 50% chance of playing",
+      "status": "a",
+      "news": "",
       "news_added": "2026-10-21T20:30:09.540957Z"
     },
     "13": {
@@ -294,8 +294,8 @@
       "web_name": "Lindel\u00f6f",
       "team": "AVL",
       "now_cost": 45,
-      "status": "d",
-      "news": "Hamstring injury - 50% chance of playing",
+      "status": "a",
+      "news": "",
       "news_added": "2026-12-13T18:00:05.153898Z"
     },
     "38": {
@@ -558,8 +558,8 @@
       "web_name": "Hill",
       "team": "BOU",
       "now_cost": 59,
-      "status": "d",
-      "news": "Head injury - 75% chance of playing",
+      "status": "a",
+      "news": "",
       "news_added": "2026-12-30T20:30:06.130549Z"
     },
     "61": {
@@ -694,8 +694,8 @@
       "web_name": "Adli",
       "team": "BOU",
       "now_cost": 48,
-      "status": "d",
-      "news": "Illness - 75% chance of playing",
+      "status": "a",
+      "news": "",
       "news_added": "2027-01-01T16:30:06.937651Z"
     },
     "78": {
@@ -1798,8 +1798,8 @@
       "web_name": "Wright",
       "team": "COV",
       "now_cost": 53,
-      "status": "i",
-      "news": "Lack of match fitness - Unknown return date",
+      "status": "a",
+      "news": "",
       "news_added": "2026-08-14T22:00:07.214508Z"
     },
     "194": {
@@ -2846,8 +2846,8 @@
       "web_name": "Gyabi",
       "team": "HUL",
       "now_cost": 44,
-      "status": "d",
-      "news": "Thigh injury - 75% chance of playing",
+      "status": "a",
+      "news": "",
       "news_added": "2026-08-04T18:30:11.027155Z"
     },
     "298": {
@@ -3606,8 +3606,8 @@
       "web_name": "Kerkez",
       "team": "LIV",
       "now_cost": 52,
-      "status": "d",
-      "news": "Illness - 75% chance of playing",
+      "status": "a",
+      "news": "",
       "news_added": "2027-01-01T16:30:07.225323Z"
     },
     "359": {
@@ -3758,8 +3758,8 @@
       "web_name": "Munoz",
       "team": "LIV",
       "now_cost": 64,
-      "status": "d",
-      "news": "Illness - 75% chance of playing",
+      "status": "a",
+      "news": "",
       "news_added": "2026-12-30T19:30:06.537013Z"
     },
     "378": {
@@ -3822,8 +3822,8 @@
       "web_name": "Barcola",
       "team": "LIV",
       "now_cost": 79,
-      "status": "d",
-      "news": "Leg injury - 75% chance of playing",
+      "status": "a",
+      "news": "",
       "news_added": "2026-12-30T22:00:07.108686Z"
     },
     "678": {
@@ -4118,9 +4118,9 @@
       "web_name": "Tielemans",
       "team": "MUN",
       "now_cost": 55,
-      "status": "a",
-      "news": "",
-      "news_added": "2026-07-23T12:01:23.321726Z"
+      "status": "d",
+      "news": "Knee injury - 75% chance of playing",
+      "news_added": "2027-01-02T14:30:06.951504Z"
     },
     "131": {
       "web_name": "Baleba",
@@ -4134,8 +4134,8 @@
       "web_name": "Andrey Santos",
       "team": "MUN",
       "now_cost": 46,
-      "status": "s",
-      "news": "Suspended until 7 Jan",
+      "status": "a",
+      "news": "",
       "news_added": "2026-12-30T21:00:06.591518Z"
     },
     "325": {
@@ -4206,8 +4206,8 @@
       "web_name": "Martinez",
       "team": "MUN",
       "now_cost": 48,
-      "status": "d",
-      "news": "Unspecified injury - 75% chance of playing",
+      "status": "a",
+      "news": "",
       "news_added": "2026-12-07T15:00:06.115927Z"
     },
     "420": {
@@ -4222,9 +4222,9 @@
       "web_name": "Heaven",
       "team": "MUN",
       "now_cost": 42,
-      "status": "a",
-      "news": "",
-      "news_added": "2026-12-13T20:30:06.295758Z"
+      "status": "d",
+      "news": "Illness - 75% chance of playing",
+      "news_added": "2027-01-02T12:30:07.425005Z"
     },
     "422": {
       "web_name": "Mazraoui",
@@ -4238,9 +4238,9 @@
       "web_name": "Shaw",
       "team": "MUN",
       "now_cost": 42,
-      "status": "a",
-      "news": "",
-      "news_added": "2026-12-05T22:30:06.051830Z"
+      "status": "d",
+      "news": "Illness - 75% chance of playing",
+      "news_added": "2027-01-02T12:30:07.440243Z"
     },
     "424": {
       "web_name": "Amass",
@@ -4694,8 +4694,8 @@
       "web_name": "Mu\u00f1oz",
       "team": "NFO",
       "now_cost": 51,
-      "status": "d",
-      "news": "Knee injury - 75% chance of playing",
+      "status": "a",
+      "news": "",
       "news_added": "2026-12-28T16:00:06.571461Z"
     },
     "467": {
@@ -4910,8 +4910,8 @@
       "web_name": "Diomande",
       "team": "NFO",
       "now_cost": 53,
-      "status": "d",
-      "news": "Illness - 75% chance of playing",
+      "status": "a",
+      "news": "",
       "news_added": "2026-12-30T21:00:07.162914Z"
     },
     "590": {
@@ -5374,8 +5374,8 @@
       "web_name": "Meunier",
       "team": "SUN",
       "now_cost": 44,
-      "status": "d",
-      "news": "Muscular injury - 50% chance of playing",
+      "status": "a",
+      "news": "",
       "news_added": "2026-12-26T20:30:06.863910Z"
     },
     "542": {
@@ -5422,16 +5422,16 @@
       "web_name": "Mundle",
       "team": "SUN",
       "now_cost": 48,
-      "status": "d",
-      "news": "Knee injury - 50% chance of playing",
+      "status": "a",
+      "news": "",
       "news_added": "2026-09-09T14:00:08.462705Z"
     },
     "548": {
       "web_name": "Rigg",
       "team": "SUN",
       "now_cost": 47,
-      "status": "d",
-      "news": "Unspecified injury - 75% chance of playing",
+      "status": "a",
+      "news": "",
       "news_added": "2026-12-17T06:00:06.941588Z"
     },
     "549": {
@@ -5563,7 +5563,7 @@
       "news_added": null
     }
   },
-  "last_snapshot_at": "2027-01-02T09:55:24.694843+00:00",
+  "last_snapshot_at": "2027-01-02T16:41:54.824991+00:00",
   "recapped_events": [
     1,
     2,
@@ -5583,7 +5583,61 @@
     16,
     17
   ],
-  "pending": [],
+  "pending": [
+    {
+      "key": "injury_batch:5:641ba48d1c07",
+      "story": {
+        "type": "injury_batch",
+        "key": "injury_batch:5:641ba48d1c07",
+        "injuries": [
+          {
+            "pid": "421",
+            "player": "Heaven",
+            "team": "MUN",
+            "status": "doubtful",
+            "news": "Illness - 75% chance of playing",
+            "category": "injury"
+          },
+          {
+            "pid": "9",
+            "player": "Hincapie",
+            "team": "ARS",
+            "status": "doubtful",
+            "news": "Foot injury - 75% chance of playing",
+            "category": "injury"
+          },
+          {
+            "pid": "7",
+            "player": "Lewis-Skelly",
+            "team": "ARS",
+            "status": "doubtful",
+            "news": "Unspecified injury - 75% chance of playing",
+            "category": "injury"
+          },
+          {
+            "pid": "423",
+            "player": "Shaw",
+            "team": "MUN",
+            "status": "doubtful",
+            "news": "Illness - 75% chance of playing",
+            "category": "injury"
+          },
+          {
+            "pid": "43",
+            "player": "Tielemans",
+            "team": "MUN",
+            "status": "doubtful",
+            "news": "Knee injury - 75% chance of playing",
+            "category": "injury"
+          }
+        ]
+      },
+      "image_path": "assets/generated/injury_batch_5_641ba48d1c07.png",
+      "caption": "\ud83d\udea8 INJURY UPDATES (5):\n\n\ud83d\udea8 Heaven (MUN) - doubtful: \"Illness - 75% chance of playing\"\n\ud83d\udea8 Hincapie (ARS) - doubtful: \"Foot injury - 75% chance of playing\"\n\ud83d\udea8 Lewis-Skelly (ARS) - doubtful: \"Unspecified injury - 75% chance of playing\"\n\ud83d\udea8 Shaw (MUN) - doubtful: \"Illness - 75% chance of playing\"\n\ud83d\udea8 Tielemans (MUN) - doubtful: \"Knee injury - 75% chance of playing\"\n\nHow are you covering this one? #FPL #FantasyPremierLeague #FantasyFootball #FPLTips\n\nFollow @fantasycoachai so you don't miss the next update.",
+      "created_at": "2027-01-02T16:41:54.885190+00:00",
+      "auto": true
+    }
+  ],
   "handled_keys": [
     "status:269:2026-09-14T11:30:07.403957Z",
     "recap:3",
