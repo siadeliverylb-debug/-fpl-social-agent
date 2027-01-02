@@ -5583,92 +5583,7 @@
     16,
     17
   ],
-  "pending": [
-    {
-      "key": "status:233:2027-01-01T21:30:06.390793Z",
-      "story": {
-        "type": "status_change",
-        "key": "status:233:2027-01-01T21:30:06.390793Z",
-        "pid": "233",
-        "player": "Mykolenko",
-        "team": "EVE",
-        "status": "suspended",
-        "news": "Suspended until 16 Jan",
-        "category": "suspension"
-      },
-      "image_path": "assets/generated/status_233_2027-01-01T21_30_06.390793Z.png",
-      "caption": "\ud83d\udfe5 SUSPENDED: Mykolenko (EVE) is suspended.\n\"Suspended until 16 Jan\"\n\nDoes this change your captaincy plans? #FPL #FPLCommunity #FPLTwitter #FPLFamily\n\nFollow for the next one.",
-      "created_at": "2027-01-01T22:32:46.726244+00:00",
-      "auto": true
-    },
-    {
-      "key": "status:244:2027-01-01T22:00:07.060722Z",
-      "story": {
-        "type": "status_change",
-        "key": "status:244:2027-01-01T22:00:07.060722Z",
-        "pid": "244",
-        "player": "Armstrong",
-        "team": "EVE",
-        "status": "suspended",
-        "news": "Suspended until 16 Jan",
-        "category": "suspension"
-      },
-      "image_path": "assets/generated/status_244_2027-01-01T22_00_07.060722Z.png",
-      "caption": "\ud83d\udfe5 SUSPENDED: Armstrong (EVE) is suspended.\n\"Suspended until 16 Jan\"\n\nDoes this change your captaincy plans? #FPL #FPLFamily #FantasyFootball #FPLTwitter\n\nMore like this on the feed -- give us a follow.",
-      "created_at": "2027-01-01T22:32:46.769502+00:00",
-      "auto": true
-    },
-    {
-      "key": "injury_batch:2:93640edea237",
-      "story": {
-        "type": "injury_batch",
-        "key": "injury_batch:2:93640edea237",
-        "injuries": [
-          {
-            "pid": "230",
-            "player": "Branthwaite",
-            "team": "EVE",
-            "status": "doubtful",
-            "news": "Leg injury - 75% chance of playing",
-            "category": "injury"
-          },
-          {
-            "pid": "247",
-            "player": "Hackney",
-            "team": "EVE",
-            "status": "doubtful",
-            "news": "Achilles injury - 75% chance of playing",
-            "category": "injury"
-          }
-        ]
-      },
-      "image_path": "assets/generated/injury_batch_2_93640edea237.png",
-      "caption": "\ud83d\udea8 INJURY UPDATES (2):\n\n\ud83d\udea8 Branthwaite (EVE) - doubtful: \"Leg injury - 75% chance of playing\"\n\ud83d\udea8 Hackney (EVE) - doubtful: \"Achilles injury - 75% chance of playing\"\n\nTime for a transfer, or riding it out? #FPL #FPLFamily #FPLTips #PremierLeague\n\nFollow @fantasycoachai so you don't miss the next update.",
-      "created_at": "2027-01-01T22:32:46.813149+00:00",
-      "auto": true
-    },
-    {
-      "key": "injury_batch:1:2815f6b98b7a",
-      "story": {
-        "type": "injury_batch",
-        "key": "injury_batch:1:2815f6b98b7a",
-        "injuries": [
-          {
-            "pid": "230",
-            "player": "Branthwaite",
-            "team": "EVE",
-            "status": "doubtful",
-            "news": "Knee injury - 75% chance of playing",
-            "category": "injury"
-          }
-        ]
-      },
-      "image_path": "assets/generated/injury_batch_1_2815f6b98b7a.png",
-      "caption": "\ud83d\udea8 INJURY UPDATES (1):\n\n\ud83d\udea8 Branthwaite (EVE) - doubtful: \"Knee injury - 75% chance of playing\"\n\nTime for a transfer, or riding it out? #FPL #FantasyPremierLeague #FPLTwitter #FantasyFootball\n\nIs your team any good? Free AI rating: fantasycoach.org/rate-my-team",
-      "created_at": "2027-01-02T02:58:59.993077+00:00",
-      "auto": true
-    }
-  ],
+  "pending": [],
   "handled_keys": [
     "status:269:2026-09-14T11:30:07.403957Z",
     "recap:3",
@@ -6055,7 +5970,11 @@
     "injury_batch:2:ec2168001f0c",
     "recap:18",
     "injury_batch:2:b0543a0b97f4",
-    "deadline:19:2h"
+    "deadline:19:2h",
+    "status:233:2027-01-01T21:30:06.390793Z",
+    "status:244:2027-01-01T22:00:07.060722Z",
+    "injury_batch:2:93640edea237",
+    "injury_batch:1:2815f6b98b7a"
   ],
   "post_log": [
     {
